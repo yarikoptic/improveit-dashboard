@@ -1,6 +1,6 @@
 # Insufficient Data Repositories
 
-*Last updated: 2026-11-25 01:48 UTC*
+*Last updated: 2026-11-29 04:45 UTC*
 
 [< Back to Dashboard](../../README.md)
 
@@ -889,6 +889,7 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) | [#14454](https://github.com/argoproj/argo-workflows/pull/14454) | draft | codespell | 12h | > > * Sign DCO > > done Thanks > > * ... |
 | [brainlife/abcd-spec](https://github.com/brainlife/abcd-spec) | [#34](https://github.com/brainlife/abcd-spec/pull/34) | merged | codespell | - | - |
 | [gbook/squirrel](https://github.com/gbook/squirrel) | [#2](https://github.com/gbook/squirrel/pull/2) | closed | codespell | - | - |
 | [Genentech/exohub](https://github.com/Genentech/exohub) | [#12](https://github.com/Genentech/exohub/pull/12) | open | codespell | - | - |
@@ -938,7 +939,6 @@
 | [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) | [#10393](https://github.com/seaweedfs/seaweedfs/pull/10393) | merged | codespell | - | - |
 | [marimo-team/marimo](https://github.com/marimo-team/marimo) | [#10265](https://github.com/marimo-team/marimo/pull/10265) | merged | codespell | 11h | thanks! |
 | [renatopp/liac-arff](https://github.com/renatopp/liac-arff) | [#123](https://github.com/renatopp/liac-arff/pull/123) | closed | codespell | - | - |
-| [google/snappy](https://github.com/google/snappy) | [#170](https://github.com/google/snappy/pull/170) | closed | codespell | - | - |
 
 *Showing 50 of 872 PRs*
 

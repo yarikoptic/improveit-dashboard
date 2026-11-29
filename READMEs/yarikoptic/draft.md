@@ -1,6 +1,6 @@
 # Draft PRs by yarikoptic
 
-*Last updated: 2026-09-04 01:21 UTC*
+*Last updated: 2026-11-29 04:45 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
@@ -8,8 +8,8 @@
 
 | Repository | PR | Title | Tool | Created | Files | Comments | Response | CI | Conflicts | Automation | Last Comment |
 |------------|----|----|------|---------|-------|----------|----------|----|-----------|-----------| --------------|
+| [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) | [#14454](https://github.com/argoproj/argo-workflows/pull/14454) | Add codespell support (config, workfl... | codespell | 2025-05-06 | 69 | 5 (2) | Maintainer | CI:... Main:OK | Yes | codespell-config, github-actions | > > * Sign DCO > > done Thanks > > * We'd need ... |
 | [nipy/nipype](https://github.com/nipy/nipype) | [#3550](https://github.com/nipy/nipype/pull/3550) | Add github action to shellcheck maste... | shellcheck | 2023-03-09 | 15 | 2 (1) | You (897d) | CI:FAIL Main:OK | Yes | circleci, github-actions, shellcheck-config | @yarikoptic Reran so you can check the output. |
-| [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) | [#14454](https://github.com/argoproj/argo-workflows/pull/14454) | Add codespell support (config, workfl... | codespell | 2025-05-06 | 69 | 4 (2) | Maintainer | CI:... | Yes | codespell-config, github-actions | > > * Sign DCO > > done Thanks > > * We'd need ... |
 | [zenodo/zenodo-rdm](https://github.com/zenodo/zenodo-rdm) | [#1237](https://github.com/zenodo/zenodo-rdm/pull/1237) | Add codespell support (config, workfl... | codespell | 2025-09-04 | 16 | 0 (0) | No response | CI:... | Yes | github-actions | - |
 | [readthedocs/readthedocs.org](https://github.com/readthedocs/readthedocs.org) | [#11195](https://github.com/readthedocs/readthedocs.org/pull/11195) | Add codespell: config + action (to de... | codespell | 2024-03-07 | 51 | 10 (3) | You (405d) | CI:FAIL Main:FAIL | Yes | codespell-config | > There is an odd "variable" `syntaxt` which I ... |
 | [rclone/rclone](https://github.com/rclone/rclone) | [#7516](https://github.com/rclone/rclone/pull/7516) | Add codespell: config, workflow (to a... | codespell | 2023-12-18 | 44 | 2 (1) | Maintainer | CI:OK | - | codespell-config, github-actions | I guess this is the same tool as have been some... |
