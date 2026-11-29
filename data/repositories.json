@@ -1,19 +1,19 @@
 {
   "meta": {
     "version": "1.0",
-    "last_updated": "2026-11-29T04:45:51.221537Z",
+    "last_updated": "2026-11-29T14:49:55.505624Z",
     "last_run": {
-      "started_at": "2026-11-29T04:42:44.420689+00:00",
-      "completed_at": "2026-11-29T04:45:51.221389+00:00",
+      "started_at": "2026-11-29T14:46:52.527227+00:00",
+      "completed_at": "2026-11-29T14:49:55.505522+00:00",
       "mode": "normal",
       "new_repositories": 0,
       "new_prs": 0,
-      "updated_prs": 1,
+      "updated_prs": 0,
       "newly_merged_prs": 0,
       "newly_closed_prs": 0,
-      "total_processed": 1,
-      "api_calls_made": 11,
-      "rate_limit_remaining": 4965,
+      "total_processed": 0,
+      "api_calls_made": 3,
+      "rate_limit_remaining": 29,
       "errors": []
     }
   },
