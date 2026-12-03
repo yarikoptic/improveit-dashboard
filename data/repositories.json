@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": "1.0",
-    "last_updated": "2026-12-02T09:50:51.717883Z",
+    "last_updated": "2026-12-03T14:12:49.944932Z",
     "last_run": {
-      "started_at": "2026-12-02T09:47:45.638303+00:00",
-      "completed_at": "2026-12-02T09:50:51.717747+00:00",
+      "started_at": "2026-12-03T14:09:43.674091+00:00",
+      "completed_at": "2026-12-03T14:12:49.944810+00:00",
       "mode": "normal",
       "new_repositories": 0,
       "new_prs": 0,
@@ -13,7 +13,7 @@
       "newly_closed_prs": 0,
       "total_processed": 1,
       "api_calls_made": 11,
-      "rate_limit_remaining": 4935,
+      "rate_limit_remaining": 4899,
       "errors": []
     }
   },
@@ -64559,7 +64559,7 @@
       "full_name": "postalserver/postal",
       "url": "https://github.com/postalserver/postal",
       "accessible": true,
-      "last_checked_at": "2026-10-17T02:16:52.145938+00:00",
+      "last_checked_at": "2026-12-03T14:12:47.597203+00:00",
       "repository_updated_at": null,
       "codespell_prs": [
         3576
@@ -64568,7 +64568,7 @@
       "other_prs": [],
       "avg_time_to_first_response_hours": null,
       "pr_acceptance_rate": 0.0,
-      "avg_engagement_level": 3.0,
+      "avg_engagement_level": 4.0,
       "behavior_category": "insufficient_data",
       "prs": {
         "3576": {
@@ -64580,7 +64580,7 @@
           "title": "Add codespell support with configuration and fixes",
           "author": "yarikoptic",
           "created_at": "2026-05-28T21:44:35+00:00",
-          "updated_at": "2026-10-17T01:42:52+00:00",
+          "updated_at": "2026-12-03T10:40:58+00:00",
           "merged_at": null,
           "closed_at": null,
           "status": "open",
@@ -64592,18 +64592,18 @@
             "github-actions"
           ],
           "adoption_level": "full_automation",
-          "total_comments": 3,
+          "total_comments": 4,
           "submitter_comments": 0,
           "maintainer_comments": 0,
-          "bot_comments": 3,
+          "bot_comments": 4,
           "last_comment_author": "github-actions[bot]",
           "last_comment_is_maintainer": false,
           "last_maintainer_comment_at": null,
           "time_to_first_response_hours": null,
           "days_awaiting_submitter": null,
           "response_status": "awaiting_maintainer",
-          "etag": "\"96cbd116b5adae587d4be509854bdb8c96fd839ad50ca8ee85961c863957dab7\"",
-          "last_fetched_at": "2026-10-17T02:16:52.145938+00:00",
+          "etag": "\"fc098f8eb2a3265bd4df0e6dae821b7d092fe8a5a31fdef6d29f61e793575871\"",
+          "last_fetched_at": "2026-12-03T14:12:47.597203+00:00",
           "last_developer_comment_body": null,
           "has_conflicts": false,
           "ci_status": "pending",
