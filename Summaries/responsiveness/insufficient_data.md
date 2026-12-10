@@ -1,12 +1,12 @@
 # Insufficient Data Repositories
 
-*Last updated: 2026-12-03 14:12 UTC*
+*Last updated: 2026-12-10 12:12 UTC*
 
 [< Back to Dashboard](../../README.md)
 
 **Category**: Insufficient Data
 **Description**: Not enough PRs to categorize reliably
-**Count**: 872 repositories
+**Count**: 873 repositories
 
 ## Repositories
 
@@ -295,6 +295,7 @@
 | [fangfufu/Linux-Fake-Background-Webcam](https://github.com/fangfufu/Linux-Fake-Background-Webcam) | 1 | 1 | 0 | 100% | - |
 | [FantasticFiasco/action-update-license-year](https://github.com/FantasticFiasco/action-update-license-year) | 1 | 0 | 1 | 0% | 7.9d |
 | [fastapi/sqlmodel](https://github.com/fastapi/sqlmodel) | 1 | 0 | 1 | 0% | 1104.8d |
+| [fastplotlib/fastplotlib](https://github.com/fastplotlib/fastplotlib) | 1 | 0 | 0 | - | - |
 | [fedbiomed/fedbiomed](https://github.com/fedbiomed/fedbiomed) | 1 | 1 | 0 | 100% | - |
 | [feilong/hyperalignment](https://github.com/feilong/hyperalignment) | 1 | 0 | 1 | 0% | 12h |
 | [ferdium/ferdium-app](https://github.com/ferdium/ferdium-app) | 1 | 1 | 0 | 100% | - |
@@ -889,6 +890,7 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [fastplotlib/fastplotlib](https://github.com/fastplotlib/fastplotlib) | [#1110](https://github.com/fastplotlib/fastplotlib/pull/1110) | open | codespell | - | - |
 | [postalserver/postal](https://github.com/postalserver/postal) | [#3576](https://github.com/postalserver/postal/pull/3576) | open | codespell | - | - |
 | [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) | [#14454](https://github.com/argoproj/argo-workflows/pull/14454) | draft | codespell | 12h | > > * Sign DCO > > done Thanks > > * ... |
 | [brainlife/abcd-spec](https://github.com/brainlife/abcd-spec) | [#34](https://github.com/brainlife/abcd-spec/pull/34) | merged | codespell | - | - |
@@ -938,7 +940,6 @@
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | [#123](https://github.com/K-Dense-AI/scientific-agent-skills/pull/123) | closed | codespell | 110.1d | Thanks for this, and sorry for the sl... |
 | [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) | [#10393](https://github.com/seaweedfs/seaweedfs/pull/10393) | merged | codespell | - | - |
 | [marimo-team/marimo](https://github.com/marimo-team/marimo) | [#10265](https://github.com/marimo-team/marimo/pull/10265) | merged | codespell | 11h | thanks! |
-| [renatopp/liac-arff](https://github.com/renatopp/liac-arff) | [#123](https://github.com/renatopp/liac-arff/pull/123) | closed | codespell | - | - |
 
-*Showing 50 of 872 PRs*
+*Showing 50 of 873 PRs*
 

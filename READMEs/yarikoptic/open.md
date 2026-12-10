@@ -1,13 +1,14 @@
 # Open PRs by yarikoptic
 
-*Last updated: 2026-12-03 14:12 UTC*
+*Last updated: 2026-12-10 12:12 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
-**Total**: 235 PRs
+**Total**: 236 PRs
 
 | Repository | PR | Title | Tool | Created | Files | Comments | Response | CI | Conflicts | Automation | Last Comment |
 |------------|----|----|------|---------|-------|----------|----------|----|-----------|-----------| --------------|
+| [fastplotlib/fastplotlib](https://github.com/fastplotlib/fastplotlib) | [#1110](https://github.com/fastplotlib/fastplotlib/pull/1110) | Add codespell support with configurat... | codespell | 2026-12-10 | 35 | 0 (0) | No response | CI:... | - | github-actions | - |
 | [postalserver/postal](https://github.com/postalserver/postal) | [#3576](https://github.com/postalserver/postal/pull/3576) | Add codespell support with configurat... | codespell | 2026-05-28 | 27 | 4 (0) | Maintainer | CI:... | - | codespell-config, github-actions | - |
 | [Genentech/exohub](https://github.com/Genentech/exohub) | [#12](https://github.com/Genentech/exohub/pull/12) | Add codespell support with configurat... | codespell | 2026-11-11 | 7 | 0 (0) | No response | CI:... | - | codespell-config, github-actions, pre-commit | - |
 | [mantidproject/mantid](https://github.com/mantidproject/mantid) | [#42543](https://github.com/mantidproject/mantid/pull/42543) | Add codespell support (starting with ... | codespell | 2026-10-21 | 35 | 8 (4) | Maintainer | CI:OK Main:OK | - | github-actions, pre-commit | Thanks for your submission, yarikoptic. Tests c... |

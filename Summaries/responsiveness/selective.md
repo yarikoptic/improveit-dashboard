@@ -1,6 +1,6 @@
 # Selective Repositories
 
-*Last updated: 2026-09-04 01:21 UTC*
+*Last updated: 2026-12-10 12:12 UTC*
 
 [< Back to Dashboard](../../README.md)
 
@@ -60,7 +60,7 @@
 | [jshttp/mime-db](https://github.com/jshttp/mime-db) | 2 | 1 | 1 | 50% | 685.3d |
 | [koknat/callGraph](https://github.com/koknat/callGraph) | 2 | 2 | 0 | 100% | - |
 | [lamyj/dicomifier](https://github.com/lamyj/dicomifier) | 3 | 2 | 1 | 67% | - |
-| [lamyj/odil](https://github.com/lamyj/odil) | 3 | 2 | 0 | 100% | - |
+| [lamyj/odil](https://github.com/lamyj/odil) | 3 | 2 | 1 | 67% | - |
 | [libexpat/libexpat](https://github.com/libexpat/libexpat) | 2 | 2 | 0 | 100% | - |
 | [LINCnil/pia](https://github.com/LINCnil/pia) | 4 | 3 | 1 | 75% | 124.0d |
 | [linkml/linkml](https://github.com/linkml/linkml) | 3 | 2 | 1 | 67% | 11h |
@@ -125,6 +125,7 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [lamyj/odil](https://github.com/lamyj/odil) | [#95](https://github.com/lamyj/odil/pull/95) | closed | codespell | - | - |
 | [obophenotype/uberon](https://github.com/obophenotype/uberon) | [#3762](https://github.com/obophenotype/uberon/pull/3762) | open | codespell | - | - |
 | [obophenotype/uberon](https://github.com/obophenotype/uberon) | [#3759](https://github.com/obophenotype/uberon/pull/3759) | merged | codespell | 1.1d | Thanks @yarikoptic! Still shilling fo... |
 | [pynapple-org/pynapple](https://github.com/pynapple-org/pynapple) | [#624](https://github.com/pynapple-org/pynapple/pull/624) | merged | codespell | 8.0d | Thank you Yaroslav. It looks good. I ... |
@@ -174,7 +175,6 @@
 | [datalad/datalad-fuse](https://github.com/datalad/datalad-fuse) | [#120](https://github.com/datalad/datalad-fuse/pull/120) | merged | codespell | - | - |
 | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | [#31277](https://github.com/scikit-learn/scikit-learn/pull/31277) | merged | codespell | - | - |
 | [talmolab/sleap-io](https://github.com/talmolab/sleap-io) | [#168](https://github.com/talmolab/sleap-io/pull/168) | merged | codespell | - | - |
-| [talmolab/sleap-io](https://github.com/talmolab/sleap-io) | [#70](https://github.com/talmolab/sleap-io/pull/70) | closed | codespell | - | - |
 
 *Showing 50 of 331 PRs*
 

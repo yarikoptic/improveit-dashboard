@@ -1,10 +1,10 @@
 # Open PRs by DimitriPapadopoulos
 
-*Last updated: 2026-09-04 01:21 UTC*
+*Last updated: 2026-12-10 12:12 UTC*
 
 [< Back to DimitriPapadopoulos summary](../DimitriPapadopoulos.md) | [< Back to Dashboard](../../README.md)
 
-**Total**: 23 PRs
+**Total**: 22 PRs
 
 | Repository | PR | Title | Tool | Created | Files | Comments | Response | CI | Conflicts | Automation | Last Comment |
 |------------|----|----|------|---------|-------|----------|----------|----|-----------|-----------| --------------|
@@ -15,7 +15,6 @@
 | [planetmarshall/pillow-jpls](https://github.com/planetmarshall/pillow-jpls) | [#18](https://github.com/planetmarshall/pillow-jpls/pull/18) | Fix typos found by codespell | codespell | 2023-10-13 | 2 | 0 (0) | No response | CI:... | - | - | - |
 | [rustyrussell/ccan](https://github.com/rustyrussell/ccan) | [#99](https://github.com/rustyrussell/ccan/pull/99) | Fix typos detected by codespell | codespell | 2021-12-22 | 55 | 0 (0) | No response | CI:... | Yes | - | - |
 | [geteduroam/apple-app](https://github.com/geteduroam/apple-app) | [#160](https://github.com/geteduroam/apple-app/pull/160) | Fix typos found by codespell | codespell | 2025-06-25 | 1 | 0 (0) | No response | CI:... Main:OK | - | - | - |
-| [lamyj/odil](https://github.com/lamyj/odil) | [#95](https://github.com/lamyj/odil/pull/95) | Fix typos found by codespell | codespell | 2024-10-31 | 5 | 0 (0) | No response | CI:... | - | - | - |
 | [UbuntuForums/system-info](https://github.com/UbuntuForums/system-info) | [#4](https://github.com/UbuntuForums/system-info/pull/4) | Fix typos found by codespell | codespell | 2021-11-27 | 2 | 8 (1) | Maintainer | CI:... | - | - | I did a push today to fix some bugs, and looked... |
 | [spm/DAiSS](https://github.com/spm/DAiSS) | [#4](https://github.com/spm/DAiSS/pull/4) | Fix typos found by codespell | codespell | 2024-06-17 | 14 | 0 (0) | No response | CI:... | - | - | - |
 | [cea-sec/sanzu](https://github.com/cea-sec/sanzu) | [#280](https://github.com/cea-sec/sanzu/pull/280) | Fix typos found by codespell | codespell | 2024-03-18 | 16 | 0 (0) | No response | CI:... | - | - | - |

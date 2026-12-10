@@ -1,15 +1,15 @@
 # PRs by DimitriPapadopoulos
 
-*Last updated: 2026-09-04 01:21 UTC*
+*Last updated: 2026-12-10 12:12 UTC*
 
 [< Back to Dashboard](../README.md)
 
 ## Summary
 
 - **Draft**: 0 PRs
-- **[Open](DimitriPapadopoulos/open.md)**: 23 PRs
+- **[Open](DimitriPapadopoulos/open.md)**: 22 PRs
 - **[Merged](DimitriPapadopoulos/merged.md)**: 426 PRs
-- **[Closed](DimitriPapadopoulos/closed.md)**: 89 PRs
+- **[Closed](DimitriPapadopoulos/closed.md)**: 90 PRs
 - **Total**: 538 PRs
 
 ## Needs Your Response

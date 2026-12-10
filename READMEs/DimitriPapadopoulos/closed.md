@@ -1,13 +1,14 @@
 # Closed PRs by DimitriPapadopoulos
 
-*Last updated: 2026-09-04 01:21 UTC*
+*Last updated: 2026-12-10 12:12 UTC*
 
 [< Back to DimitriPapadopoulos summary](../DimitriPapadopoulos.md) | [< Back to Dashboard](../../README.md)
 
-**Total**: 89 PRs
+**Total**: 90 PRs
 
 | Repository | PR | Title | Tool | Created | Closed | Closed By | Files | Last Comment |
 |------------|----|----|------|---------|--------|----------|-------|--------------|
+| [lamyj/odil](https://github.com/lamyj/odil) | [#95](https://github.com/lamyj/odil/pull/95) | Fix typos found by codespell | codespell | 2024-10-31 | 2026-12-10 | - | 5 | - |
 | [ProtonMail/proton-bridge](https://github.com/ProtonMail/proton-bridge) | [#414](https://github.com/ProtonMail/proton-bridge/pull/414) | Fix residual typos found by codespell | codespell | 2023-07-27 | 2026-08-04 | - | 31 | - |
 | [lamyj/dicomifier](https://github.com/lamyj/dicomifier) | [#58](https://github.com/lamyj/dicomifier/pull/58) | Fix typos found by codespell | codespell | 2024-09-23 | 2026-08-04 | - | 3 | - |
 | [renatopp/liac-arff](https://github.com/renatopp/liac-arff) | [#123](https://github.com/renatopp/liac-arff/pull/123) | Fix typos found by codespell | codespell | 2023-05-31 | 2026-07-21 | - | 3 | - |
