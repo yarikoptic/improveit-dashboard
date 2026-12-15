@@ -1,6 +1,6 @@
 # Insufficient Data Repositories
 
-*Last updated: 2026-12-10 12:12 UTC*
+*Last updated: 2026-12-15 18:04 UTC*
 
 [< Back to Dashboard](../../README.md)
 
@@ -890,6 +890,7 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [yte-template-engine/yte](https://github.com/yte-template-engine/yte) | [#72](https://github.com/yte-template-engine/yte/pull/72) | open | codespell | - | - |
 | [fastplotlib/fastplotlib](https://github.com/fastplotlib/fastplotlib) | [#1110](https://github.com/fastplotlib/fastplotlib/pull/1110) | open | codespell | - | - |
 | [postalserver/postal](https://github.com/postalserver/postal) | [#3576](https://github.com/postalserver/postal/pull/3576) | open | codespell | - | - |
 | [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) | [#14454](https://github.com/argoproj/argo-workflows/pull/14454) | draft | codespell | 12h | > > * Sign DCO > > done Thanks > > * ... |
@@ -939,7 +940,6 @@
 | [capmar/sxml](https://github.com/capmar/sxml) | [#3](https://github.com/capmar/sxml/pull/3) | open | codespell | - | - |
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | [#123](https://github.com/K-Dense-AI/scientific-agent-skills/pull/123) | closed | codespell | 110.1d | Thanks for this, and sorry for the sl... |
 | [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) | [#10393](https://github.com/seaweedfs/seaweedfs/pull/10393) | merged | codespell | - | - |
-| [marimo-team/marimo](https://github.com/marimo-team/marimo) | [#10265](https://github.com/marimo-team/marimo/pull/10265) | merged | codespell | 11h | thanks! |
 
 *Showing 50 of 873 PRs*
 

@@ -1,6 +1,6 @@
 # Open PRs by yarikoptic
 
-*Last updated: 2026-12-10 12:12 UTC*
+*Last updated: 2026-12-15 18:04 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
@@ -8,6 +8,7 @@
 
 | Repository | PR | Title | Tool | Created | Files | Comments | Response | CI | Conflicts | Automation | Last Comment |
 |------------|----|----|------|---------|-------|----------|----------|----|-----------|-----------| --------------|
+| [yte-template-engine/yte](https://github.com/yte-template-engine/yte) | [#72](https://github.com/yte-template-engine/yte/pull/72) | chore: add codespell support (config,... | codespell | 2026-04-20 | 3 | 0 (0) | No response | CI:OK | - | github-actions | - |
 | [fastplotlib/fastplotlib](https://github.com/fastplotlib/fastplotlib) | [#1110](https://github.com/fastplotlib/fastplotlib/pull/1110) | Add codespell support with configurat... | codespell | 2026-12-10 | 35 | 0 (0) | No response | CI:... | - | github-actions | - |
 | [postalserver/postal](https://github.com/postalserver/postal) | [#3576](https://github.com/postalserver/postal/pull/3576) | Add codespell support with configurat... | codespell | 2026-05-28 | 27 | 4 (0) | Maintainer | CI:... | - | codespell-config, github-actions | - |
 | [Genentech/exohub](https://github.com/Genentech/exohub) | [#12](https://github.com/Genentech/exohub/pull/12) | Add codespell support with configurat... | codespell | 2026-11-11 | 7 | 0 (0) | No response | CI:... | - | codespell-config, github-actions, pre-commit | - |
@@ -65,7 +66,6 @@
 | [google/styleguide](https://github.com/google/styleguide) | [#951](https://github.com/google/styleguide/pull/951) | Add codespell support (config, workfl... | codespell | 2025-11-14 | 7 | 4 (3) | You (196d) | CI:OK | - | codespell-config, github-actions | i've queued up fixes internally for the various... |
 | [DCAN-Labs/SLURM_wrappers](https://github.com/DCAN-Labs/SLURM_wrappers) | [#25](https://github.com/DCAN-Labs/SLURM_wrappers/pull/25) | Add codespell support with configurat... | codespell | 2026-04-24 | 8 | 0 (0) | No response | CI:... | - | codespell-config, github-actions | - |
 | [facebookincubator/submitit](https://github.com/facebookincubator/submitit) | [#1815](https://github.com/facebookincubator/submitit/pull/1815) | Add codespell support with configurat... | codespell | 2026-04-13 | 17 | 2 (0) | Maintainer | CI:OK | - | github-actions, pre-commit | - |
-| [yte-template-engine/yte](https://github.com/yte-template-engine/yte) | [#72](https://github.com/yte-template-engine/yte/pull/72) | chore: add codespell support (config,... | codespell | 2026-04-20 | 3 | 0 (0) | No response | CI:FAIL | - | github-actions | - |
 | [Persistent-Hardware-Descriptor-Project/imaging-phd](https://github.com/Persistent-Hardware-Descriptor-Project/imaging-phd) | [#3](https://github.com/Persistent-Hardware-Descriptor-Project/imaging-phd/pull/3) | Add codespell support with configurat... | codespell | 2026-04-20 | 4 | 0 (0) | No response | CI:... | Yes | codespell-config, github-actions | - |
 | [psf/requests](https://github.com/psf/requests) | [#6400](https://github.com/psf/requests/pull/6400) | Codespell: workflow, config + 1 typo ... | codespell | 2023-04-04 | 3 | 1 (0) | Maintainer | CI:... | Yes | github-actions, pre-commit | - |
 | [amq92/simple_slurm](https://github.com/amq92/simple_slurm) | [#50](https://github.com/amq92/simple_slurm/pull/50) | Add codespell support (config, workfl... | codespell | 2026-04-13 | 3 | 0 (0) | No response | CI:... | - | codespell-config, github-actions | - |
