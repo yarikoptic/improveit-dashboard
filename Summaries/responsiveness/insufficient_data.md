@@ -1,12 +1,12 @@
 # Insufficient Data Repositories
 
-*Last updated: 2026-12-15 18:04 UTC*
+*Last updated: 2026-12-16 10:41 UTC*
 
 [< Back to Dashboard](../../README.md)
 
 **Category**: Insufficient Data
 **Description**: Not enough PRs to categorize reliably
-**Count**: 873 repositories
+**Count**: 874 repositories
 
 ## Repositories
 
@@ -353,6 +353,7 @@
 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | 1 | 0 | 1 | 0% | 16h |
 | [gold-standard-phantoms/bids-pydantic](https://github.com/gold-standard-phantoms/bids-pydantic) | 1 | 0 | 0 | - | - |
 | [google-deepmind/alphafold](https://github.com/google-deepmind/alphafold) | 1 | 0 | 1 | 0% | 576.8d |
+| [Google-Health/medsiglip](https://github.com/Google-Health/medsiglip) | 1 | 0 | 0 | - | - |
 | [google/snappy](https://github.com/google/snappy) | 1 | 0 | 1 | 0% | - |
 | [google/spatial-media](https://github.com/google/spatial-media) | 1 | 0 | 0 | - | - |
 | [google/styleguide](https://github.com/google/styleguide) | 1 | 0 | 0 | - | 0h |
@@ -890,6 +891,7 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [Google-Health/medsiglip](https://github.com/Google-Health/medsiglip) | [#28](https://github.com/Google-Health/medsiglip/pull/28) | open | codespell | - | - |
 | [yte-template-engine/yte](https://github.com/yte-template-engine/yte) | [#72](https://github.com/yte-template-engine/yte/pull/72) | open | codespell | - | - |
 | [fastplotlib/fastplotlib](https://github.com/fastplotlib/fastplotlib) | [#1110](https://github.com/fastplotlib/fastplotlib/pull/1110) | open | codespell | - | - |
 | [postalserver/postal](https://github.com/postalserver/postal) | [#3576](https://github.com/postalserver/postal/pull/3576) | open | codespell | - | - |
@@ -939,7 +941,6 @@
 | [WheelockLab/NetworkLevelAnalysis](https://github.com/WheelockLab/NetworkLevelAnalysis) | [#125](https://github.com/WheelockLab/NetworkLevelAnalysis/pull/125) | open | codespell | - | - |
 | [capmar/sxml](https://github.com/capmar/sxml) | [#3](https://github.com/capmar/sxml/pull/3) | open | codespell | - | - |
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | [#123](https://github.com/K-Dense-AI/scientific-agent-skills/pull/123) | closed | codespell | 110.1d | Thanks for this, and sorry for the sl... |
-| [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) | [#10393](https://github.com/seaweedfs/seaweedfs/pull/10393) | merged | codespell | - | - |
 
-*Showing 50 of 873 PRs*
+*Showing 50 of 874 PRs*
 

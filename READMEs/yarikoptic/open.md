@@ -1,13 +1,14 @@
 # Open PRs by yarikoptic
 
-*Last updated: 2026-12-15 18:04 UTC*
+*Last updated: 2026-12-16 10:41 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
-**Total**: 236 PRs
+**Total**: 237 PRs
 
 | Repository | PR | Title | Tool | Created | Files | Comments | Response | CI | Conflicts | Automation | Last Comment |
 |------------|----|----|------|---------|-------|----------|----------|----|-----------|-----------| --------------|
+| [Google-Health/medsiglip](https://github.com/Google-Health/medsiglip) | [#28](https://github.com/Google-Health/medsiglip/pull/28) | Add codespell support with configurat... | codespell | 2026-11-23 | 19 | 2 (0) | Maintainer | CI:FAIL | - | codespell-config, github-actions | - |
 | [yte-template-engine/yte](https://github.com/yte-template-engine/yte) | [#72](https://github.com/yte-template-engine/yte/pull/72) | chore: add codespell support (config,... | codespell | 2026-04-20 | 3 | 0 (0) | No response | CI:OK | - | github-actions | - |
 | [fastplotlib/fastplotlib](https://github.com/fastplotlib/fastplotlib) | [#1110](https://github.com/fastplotlib/fastplotlib/pull/1110) | Add codespell support with configurat... | codespell | 2026-12-10 | 35 | 0 (0) | No response | CI:... | - | github-actions | - |
 | [postalserver/postal](https://github.com/postalserver/postal) | [#3576](https://github.com/postalserver/postal/pull/3576) | Add codespell support with configurat... | codespell | 2026-05-28 | 27 | 4 (0) | Maintainer | CI:... | - | codespell-config, github-actions | - |
