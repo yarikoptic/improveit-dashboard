@@ -2,6 +2,8 @@
 
 *Generated 2026-12-17 from `data/repositories.json`, with the state of every PR touched in 2026 refreshed live from the GitHub API (the dashboard's own snapshot dated from September 2026 for most PRs). Renamed/moved repositories (e.g. google/A2UI → a2ui-project/a2ui) are counted once.*
 
+**@yarikoptic did not approve since I think there is a problem with discovery now**
+
 [< Back to Dashboard](../../README.md) · [yarikoptic report](../../READMEs/yarikoptic.md)
 
 ## One-sentence summary
@@ -45,6 +47,10 @@ In 2026 yarikoptic opened 136 codespell/shellcheck PRs across 129 repositories, 
 | 2026-11   | 2      | 1       | 0       | 1           | 5                | 11               |
 | 2026-12   | 1      | 0       | 0       | 1           | 2                | 3                |
 | **Total** | 136    | 52      | 33      | 51          | 64               | 70               |
+
+@yarikoptic looked at numbers and said 
+
+> nah -- there were more than that open, so we must be missing some
 
 The spring was busy (March to May: 60 PRs) with a second burst in August (23). From September on only 8 new PRs went out while maintainers kept closing the backlog (23 closes in Sep–Dec, 14 merges).
 
