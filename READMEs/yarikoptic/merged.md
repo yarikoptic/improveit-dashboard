@@ -1,13 +1,14 @@
 # Merged PRs by yarikoptic
 
-*Last updated: 2026-11-25 01:48 UTC*
+*Last updated: 2026-12-18 03:20 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
-**Total**: 529 PRs
+**Total**: 530 PRs
 
 | Repository | PR | Title | Tool | Created | Merged | Merged By | Commits | Files | Automation | Last Comment |
 |------------|----|----|------|---------|--------|----------|---------|-------|------------|--------------|
+| [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | [#1411](https://github.com/khoj-ai/khoj/pull/1411) | Add codespell support with configurat... | codespell | 2026-08-23 | 2026-12-18 | @debanjum | 9 | 17 | github-actions, pre-commit | - |
 | [brainlife/abcd-spec](https://github.com/brainlife/abcd-spec) | [#34](https://github.com/brainlife/abcd-spec/pull/34) | Add codespell support (config, workfl... | codespell | 2024-04-18 | 2026-11-25 | @francopestilli | 3 | 8 | codespell-config, github-actions | - |
 | [brainbench-org/ibl-bwb](https://github.com/brainbench-org/ibl-bwb) | [#1](https://github.com/brainbench-org/ibl-bwb/pull/1) | chore: add codespell spell-checking | codespell | 2026-09-29 | 2026-10-03 | @AlexandreAndr | 6 | 6 | github-actions, pre-commit | That is already amayzing! |
 | [hartwork/git-delete-merged-branches](https://github.com/hartwork/git-delete-merged-branches) | [#323](https://github.com/hartwork/git-delete-merged-branches/pull/323) | Add codespell support (config, workfl... | codespell | 2026-09-02 | 2026-09-04 | @hartwork | 2 | 2 | pre-commit | > that commit is actually non-AI, original scri... |

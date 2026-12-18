@@ -1,10 +1,10 @@
 # Open PRs by yarikoptic
 
-*Last updated: 2026-12-16 10:41 UTC*
+*Last updated: 2026-12-18 03:20 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
-**Total**: 237 PRs
+**Total**: 236 PRs
 
 | Repository | PR | Title | Tool | Created | Files | Comments | Response | CI | Conflicts | Automation | Last Comment |
 |------------|----|----|------|---------|-------|----------|----------|----|-----------|-----------| --------------|
@@ -25,7 +25,6 @@
 | [INCATools/odkcore](https://github.com/INCATools/odkcore) | [#21](https://github.com/INCATools/odkcore/pull/21) | Add codespell support with configurat... | codespell | 2026-08-28 | 15 | 0 (0) | No response | CI:... | - | github-actions | - |
 | [aplbrain/BBQS-EMBER-docs](https://github.com/aplbrain/BBQS-EMBER-docs) | [#26](https://github.com/aplbrain/BBQS-EMBER-docs/pull/26) | Add codespell config, CI workflow, an... | codespell | 2026-08-27 | 7 | 0 (0) | No response | CI:OK | - | github-actions | - |
 | [rave-ieeg/ravecore](https://github.com/rave-ieeg/ravecore) | [#2](https://github.com/rave-ieeg/ravecore/pull/2) | Introduce codespell: config, GitHub A... | codespell | 2026-08-24 | 20 | 0 (0) | No response | CI:... | - | codespell-config, github-actions | - |
-| [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | [#1411](https://github.com/khoj-ai/khoj/pull/1411) | Add codespell support with configurat... | codespell | 2026-08-23 | 17 | 0 (0) | No response | CI:OK | - | github-actions, pre-commit | - |
 | [oras-project/oras-py](https://github.com/oras-project/oras-py) | [#220](https://github.com/oras-project/oras-py/pull/220) | Add codespell support (config, workfl... | codespell | 2025-09-23 | 8 | 1 (0) | Maintainer | CI:OK | - | github-actions, pre-commit | - |
 | [harbor-framework/terminal-bench-science](https://github.com/harbor-framework/terminal-bench-science) | [#1542](https://github.com/harbor-framework/terminal-bench-science/pull/1542) | Add codespell CI (infra only, no task... | codespell | 2026-08-21 | 3 | 1 (0) | Maintainer | CI:OK | - | codespell-config, github-actions | - |
 | [codeocean/codeocean-sdk-python](https://github.com/codeocean/codeocean-sdk-python) | [#76](https://github.com/codeocean/codeocean-sdk-python/pull/76) | Add codespell support (config, workfl... | codespell | 2026-08-21 | 3 | 0 (0) | No response | CI:OK Main:OK | - | github-actions | - |

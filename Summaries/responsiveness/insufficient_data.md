@@ -1,6 +1,6 @@
 # Insufficient Data Repositories
 
-*Last updated: 2026-12-16 10:41 UTC*
+*Last updated: 2026-12-18 03:20 UTC*
 
 [< Back to Dashboard](../../README.md)
 
@@ -452,7 +452,7 @@
 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | 1 | 1 | 0 | 100% | 21h |
 | [kevin1024/vcrpy](https://github.com/kevin1024/vcrpy) | 1 | 1 | 0 | 100% | 1h |
 | [khanlab/snakebids](https://github.com/khanlab/snakebids) | 1 | 1 | 0 | 100% | 2h |
-| [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | 1 | 0 | 0 | - | - |
+| [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | 1 | 1 | 0 | 100% | - |
 | [kleinerm/Psychtoolbox-3](https://github.com/kleinerm/Psychtoolbox-3) | 1 | 1 | 0 | 100% | 1.3d |
 | [knorrie/python-btrfs](https://github.com/knorrie/python-btrfs) | 1 | 0 | 1 | 0% | 10.1d |
 | [knuedd/datalad-slurm](https://github.com/knuedd/datalad-slurm) | 1 | 1 | 0 | 100% | 15.8d |
@@ -891,6 +891,7 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | [#1411](https://github.com/khoj-ai/khoj/pull/1411) | merged | codespell | - | - |
 | [Google-Health/medsiglip](https://github.com/Google-Health/medsiglip) | [#28](https://github.com/Google-Health/medsiglip/pull/28) | open | codespell | - | - |
 | [yte-template-engine/yte](https://github.com/yte-template-engine/yte) | [#72](https://github.com/yte-template-engine/yte/pull/72) | open | codespell | - | - |
 | [fastplotlib/fastplotlib](https://github.com/fastplotlib/fastplotlib) | [#1110](https://github.com/fastplotlib/fastplotlib/pull/1110) | open | codespell | - | - |
@@ -919,7 +920,6 @@
 | [ondratu/formiko](https://github.com/ondratu/formiko) | [#62](https://github.com/ondratu/formiko/pull/62) | merged | codespell | 6h | Thank you! |
 | [rave-ieeg/rave-pipelines](https://github.com/rave-ieeg/rave-pipelines) | [#189](https://github.com/rave-ieeg/rave-pipelines/pull/189) | merged | codespell | 16h | Thanks for the contribution @yarikopt... |
 | [rave-ieeg/ravecore](https://github.com/rave-ieeg/ravecore) | [#2](https://github.com/rave-ieeg/ravecore/pull/2) | open | codespell | - | - |
-| [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | [#1411](https://github.com/khoj-ai/khoj/pull/1411) | open | codespell | - | - |
 | [con/eval-under](https://github.com/con/eval-under) | [#3](https://github.com/con/eval-under/pull/3) | merged | codespell | - | - |
 | [oras-project/oras-py](https://github.com/oras-project/oras-py) | [#220](https://github.com/oras-project/oras-py/pull/220) | open | codespell | - | - |
 | [codeocean/codeocean-sdk-python](https://github.com/codeocean/codeocean-sdk-python) | [#76](https://github.com/codeocean/codeocean-sdk-python/pull/76) | open | codespell | - | - |

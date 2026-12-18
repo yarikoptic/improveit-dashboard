@@ -1,19 +1,19 @@
 {
   "meta": {
     "version": "1.0",
-    "last_updated": "2026-12-17T21:41:10.789395Z",
+    "last_updated": "2026-12-18T03:20:52.471845Z",
     "last_run": {
-      "started_at": "2026-12-17T21:38:07.609179+00:00",
-      "completed_at": "2026-12-17T21:41:10.789295+00:00",
+      "started_at": "2026-12-18T03:17:48.318845+00:00",
+      "completed_at": "2026-12-18T03:20:52.471696+00:00",
       "mode": "normal",
       "new_repositories": 0,
       "new_prs": 0,
-      "updated_prs": 0,
-      "newly_merged_prs": 0,
+      "updated_prs": 1,
+      "newly_merged_prs": 1,
       "newly_closed_prs": 0,
-      "total_processed": 0,
-      "api_calls_made": 3,
-      "rate_limit_remaining": 29,
+      "total_processed": 1,
+      "api_calls_made": 6,
+      "rate_limit_remaining": 4998,
       "errors": []
     }
   },
@@ -46654,7 +46654,7 @@
       "full_name": "khoj-ai/khoj",
       "url": "https://github.com/khoj-ai/khoj",
       "accessible": true,
-      "last_checked_at": "2026-09-04T01:14:45.177973+00:00",
+      "last_checked_at": "2026-12-18T03:20:51.900009+00:00",
       "repository_updated_at": null,
       "codespell_prs": [
         1411
@@ -46662,7 +46662,7 @@
       "shellcheck_prs": [],
       "other_prs": [],
       "avg_time_to_first_response_hours": null,
-      "pr_acceptance_rate": 0.0,
+      "pr_acceptance_rate": 1.0,
       "avg_engagement_level": 0.0,
       "behavior_category": "insufficient_data",
       "prs": {
@@ -46675,12 +46675,12 @@
           "title": "Add codespell support with configuration and fixes",
           "author": "yarikoptic",
           "created_at": "2026-08-23T15:18:42+00:00",
-          "updated_at": "2026-08-23T15:18:42+00:00",
-          "merged_at": null,
-          "closed_at": null,
-          "status": "open",
+          "updated_at": "2026-12-18T00:42:20+00:00",
+          "merged_at": "2026-12-18T00:42:19+00:00",
+          "closed_at": "2026-12-18T00:42:20+00:00",
+          "status": "merged",
           "analysis_status": "analyzed",
-          "commit_count": 8,
+          "commit_count": 9,
           "files_changed": 17,
           "automation_types": [
             "github-actions",
@@ -46697,14 +46697,14 @@
           "time_to_first_response_hours": null,
           "days_awaiting_submitter": null,
           "response_status": "no_response",
-          "etag": "W/\"fd3afe1dae87115a105b7bddd2bcc9f883842cbd529cbf66f2a51d14944c02a9\"",
-          "last_fetched_at": "2026-09-04T01:14:45.177973+00:00",
+          "etag": "\"80087b91916b7ea0ab50920a46e2ef1aafacd7ac7bbb5a56a3822e77731d5665\"",
+          "last_fetched_at": "2026-12-18T03:20:51.900009+00:00",
           "last_developer_comment_body": null,
           "has_conflicts": false,
-          "ci_status": "success",
-          "main_branch_ci": "pending",
+          "ci_status": null,
+          "main_branch_ci": null,
           "codespell_workflow_ci": null,
-          "closed_by": null
+          "closed_by": "debanjum"
         }
       }
     },
