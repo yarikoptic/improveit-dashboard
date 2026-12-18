@@ -1,6 +1,6 @@
 """PR discovery orchestration."""
 
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from typing import Any, cast
 
 from improveit_dashboard.controllers.analyzer import (
@@ -18,6 +18,9 @@ from improveit_dashboard.models.repository import Repository
 from improveit_dashboard.utils.logging import get_logger
 
 logger = get_logger(__name__)
+
+# How far before the previous cutoff an incremental search starts
+SEARCH_OVERLAP = timedelta(days=1)
 
 
 def determine_pr_status(pr_data: dict[str, Any]) -> PRStatus:
@@ -74,10 +77,15 @@ def run_discovery(
     repositories, last_run = load_model(config.data_file)
 
     # Determine update cutoff
+    previous_cutoff = None
+    if last_run:
+        previous_cutoff = last_run.search_cutoff or last_run.started_at
     updated_since = None
-    if incremental and last_run and last_run.started_at:
-        updated_since = last_run.started_at
+    if incremental and previous_cutoff:
+        # Overlap guards against search-index lag; re-seen PRs are cheap (ETags).
+        updated_since = previous_cutoff - SEARCH_OVERLAP
         logger.info(f"Incremental mode: fetching PRs updated since {updated_since}")
+    search_failed = False
 
     # Get all keywords for filtering
     all_keywords = config.get_all_keywords()
@@ -107,6 +115,10 @@ def run_discovery(
             error_msg = f"Failed to search PRs for {username}: {e}"
             logger.error(error_msg)
             run.errors.append(error_msg)
+            search_failed = True
+
+    # Keep the old cutoff after a failed search so the next run retries its window
+    run.search_cutoff = previous_cutoff if search_failed else run.started_at
 
     logger.info(f"Found {len(prs_to_process)} PRs to process")
 

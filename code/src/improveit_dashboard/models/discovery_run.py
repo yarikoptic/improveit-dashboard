@@ -31,6 +31,10 @@ class DiscoveryRun:
     # Errors
     errors: list[str] = field(default_factory=list)
 
+    # PRs updated since this moment are not yet known to be discovered.
+    # Advances to started_at only when every user search succeeded.
+    search_cutoff: datetime | None = None
+
     def to_commit_message(self) -> str:
         """Generate git commit message summarizing this run."""
         lines = [
@@ -73,6 +77,7 @@ class DiscoveryRun:
             "api_calls_made": self.api_calls_made,
             "rate_limit_remaining": self.rate_limit_remaining,
             "errors": self.errors,
+            "search_cutoff": self.search_cutoff.isoformat() if self.search_cutoff else None,
         }
 
     @classmethod
@@ -97,4 +102,5 @@ class DiscoveryRun:
             api_calls_made=data.get("api_calls_made", 0),
             rate_limit_remaining=data.get("rate_limit_remaining", 5000),
             errors=data.get("errors", []),
+            search_cutoff=parse_dt(data.get("search_cutoff")),
         )

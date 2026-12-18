@@ -1,6 +1,6 @@
 """GitHub API client for PR discovery and data fetching."""
 
-from datetime import datetime
+from datetime import UTC, datetime
 from typing import Any, Literal
 from urllib.parse import urljoin
 
@@ -112,8 +112,10 @@ class GitHubClient:
         ]
 
         if updated_since:
-            date_str = updated_since.strftime("%Y-%m-%d")
-            query_parts.append(f"updated:>{date_str}")
+            # Full UTC timestamp: a date-only "updated:>DATE" excludes the whole
+            # day of the cutoff, losing PRs when runs happen several times a day.
+            ts = updated_since.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+            query_parts.append(f"updated:>={ts}")
 
         # Include keywords server-side to avoid hitting GitHub's 1000-result cap
         # for prolific contributors. Client-side filtering is kept as a second pass.

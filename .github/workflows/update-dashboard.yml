@@ -11,6 +11,11 @@ on:
         required: false
         default: "false"
         type: boolean
+      full:
+        description: "Search all PRs, not only those updated since the last run (backfill)"
+        required: false
+        default: "false"
+        type: boolean
 
 permissions:
   contents: write
@@ -43,11 +48,14 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if [ "${{ inputs.force }}" = "true" ]; then
-            improveit-dashboard update --force --commit
-          else
-            improveit-dashboard update --incremental --commit
+          args="--incremental"
+          if [ "${{ inputs.full }}" = "true" ]; then
+            args="--full"
           fi
+          if [ "${{ inputs.force }}" = "true" ]; then
+            args="$args --force"
+          fi
+          improveit-dashboard update $args --commit
 
       - name: Push changes
         run: |

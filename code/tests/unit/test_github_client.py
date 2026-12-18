@@ -1,5 +1,6 @@
 """Unit tests for GitHub client (mocked)."""
 
+from datetime import UTC, datetime
 from typing import Any
 from unittest.mock import patch
 
@@ -132,6 +133,20 @@ class TestGitHubClient:
 
         assert len(results) == 1
         assert results[0]["number"] == 1
+
+    @pytest.mark.ai_generated
+    def test_search_prs_uses_full_timestamp(self, client: GitHubClient, mock_response: Any) -> None:
+        """Incremental search must not exclude the rest of the cutoff's day."""
+        response = mock_response(status_code=200, json_data={"total_count": 0, "items": []})
+
+        with patch.object(client.session, "request", return_value=response) as req:
+            client.search_user_prs(
+                username="testuser",
+                updated_since=datetime(2026, 12, 18, 11, 50, 14, tzinfo=UTC),
+            )
+
+        query = req.call_args.kwargs["params"]["q"]
+        assert "updated:>=2026-12-18T11:50:14Z" in query
 
     @pytest.mark.ai_generated
     def test_fetch_comments(
