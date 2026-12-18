@@ -1,75 +1,63 @@
 # PRs by yarikoptic
 
-*Last updated: 2026-12-18 21:29 UTC*
+*Last updated: 2026-12-18 22:09 UTC*
 
 [< Back to Dashboard](../README.md)
 
 ## Summary
 
 - **[Draft](yarikoptic/draft.md)**: 13 PRs
-- **[Open](yarikoptic/open.md)**: 236 PRs
-- **[Merged](yarikoptic/merged.md)**: 530 PRs
-- **[Closed](yarikoptic/closed.md)**: 177 PRs
-- **Total**: 956 PRs
+- **[Open](yarikoptic/open.md)**: 232 PRs
+- **[Merged](yarikoptic/merged.md)**: 549 PRs
+- **[Closed](yarikoptic/closed.md)**: 202 PRs
+- **Total**: 996 PRs
 
 ## Needs Your Response
 
 PRs where maintainers have responded and are waiting for your action:
 
-- [nipy/nipype#3550](https://github.com/nipy/nipype/pull/3550): Add github action to shellcheck master on push and PRs (*waiting 897 days*) [conflicts] [CI failing]
+- [nipy/nipype#3550](https://github.com/nipy/nipype/pull/3550): Add github action to shellcheck master on push and PRs (*waiting 1003 days*) [conflicts]
   > @yarikoptic Reran so you can check the output.
-- [readthedocs/readthedocs.org#11195](https://github.com/readthedocs/readthedocs.org/pull/11195): Add codespell: config + action (to detect new typos) and make it fix a good number of them (*waiting 405 days*) [conflicts] [CI failing]
+- [readthedocs/readthedocs.org#11195](https://github.com/readthedocs/readthedocs.org/pull/11195): Add codespell: config + action (to detect new typos) and make it fix a good number of them (*waiting 511 days*) [CI pending]
   > > There is an odd "variable" `syntaxt` which I didn't fix since seems would require transition and smells like it is on purpose:
 
 This is indeed a typo that I made when I created the model's field `...
-- [ionelmc/pytest-benchmark#254](https://github.com/ionelmc/pytest-benchmark/pull/254): Add codespell support (config, pre-commit), workflow + and make it fix some typos (*waiting 163 days*) [conflicts] [CI pending]
+- [ionelmc/pytest-benchmark#254](https://github.com/ionelmc/pytest-benchmark/pull/254): Add codespell support (config, pre-commit), workflow + and make it fix some typos (*waiting 269 days*) [conflicts] [CI pending]
   > I think `crate-ci/typos` from #304 superseded this?
-- [schuetzgroup/fret-analysis#1](https://github.com/schuetzgroup/fret-analysis/pull/1): Add codespell support (config, workflow to detect/not fix) and make it fix some typos (*waiting 398 days*) [CI pending]
+- [schuetzgroup/fret-analysis#1](https://github.com/schuetzgroup/fret-analysis/pull/1): Add codespell support (config, workflow to detect/not fix) and make it fix some typos (*waiting 504 days*) [CI pending]
   > Is there a reason to run `codespell-problem-matcher` explicitly? From my (limited) understanding it seems like it is integrated into `actions-codespell` anyhow.
-- [singularityhub/singularity-hpc#670](https://github.com/singularityhub/singularity-hpc/pull/670): Add codespell (config, precommit, workflow) and make it fix typos (*waiting 434 days*) [conflicts] [CI pending]
+- [singularityhub/singularity-hpc#670](https://github.com/singularityhub/singularity-hpc/pull/670): Add codespell (config, precommit, workflow) and make it fix typos (*waiting 539 days*) [conflicts] [CI pending]
   > If you have interest! I didn't comment because it's marked as a Draft. Let me know when it's ready for review.
-- [holtzy/The-Python-Graph-Gallery#517](https://github.com/holtzy/The-Python-Graph-Gallery/pull/517): Add codespell support (config, workflow to detect/not fix) and make it fix some typos (*waiting 437 days*) [conflicts] [CI pending]
+- [holtzy/The-Python-Graph-Gallery#517](https://github.com/holtzy/The-Python-Graph-Gallery/pull/517): Add codespell support (config, workflow to detect/not fix) and make it fix some typos (*waiting 543 days*) [conflicts] [CI pending]
   > Very interesting.
 It would be a great way to improve the website. I'll try to find some time to apply this, but probably needs to be applied by bulk of files, progressively.
 Thanks!
-- [EpicGames/lore#68](https://github.com/EpicGames/lore/pull/68): docs: Tune codespell config and fix typos (*waiting 36 days*) [conflicts]
-  > @duncangrist You put codespell in place i think, makes sense to you?
-@ajcarberry Ok with you?
-- [NousResearch/hermes-agent#61101](https://github.com/NousResearch/hermes-agent/pull/61101): Introduce codespell (config + workflow + typo sweep) (*waiting 57 days*) [conflicts] [CI pending]
+- [ietf-wg-jsonpath/draft-ietf-jsonpath-base#517](https://github.com/ietf-wg-jsonpath/draft-ietf-jsonpath-base/pull/517): Add codespell config, workflow to avoid adding typos. Fixed few typos still found (*waiting 98 days*) [CI pending]
+  > > @cabo We could close the PR but not delete it. Or would it be easier for you if it was left open?
+
+The commits for the PR live on the @yarikoptic github account, so we would need Yaroslav to keep ...
+- [NousResearch/hermes-agent#61101](https://github.com/NousResearch/hermes-agent/pull/61101): Introduce codespell (config + workflow + typo sweep) (*waiting 163 days*) [CI pending]
   > > *This was generated by AI during triage.*
 
 Scope note for reviewers: this is mostly a harmless typo/comment sweep + a report-only codespell CI gate, but one change is a functional regression risk. I...
-- [neuroscout/neuroscout#1106](https://github.com/neuroscout/neuroscout/pull/1106): codespell: config, action + typos fixed (*waiting 1159 days*) [CI pending]
+- [neuroscout/neuroscout#1106](https://github.com/neuroscout/neuroscout/pull/1106): codespell: config, action + typos fixed (*waiting 1265 days*) [CI pending]
   > :warning: Please install the !['codecov app svg image'](https://github.com/codecov/engineering-team/assets/152432831/e90313f4-9d3a-4b63-8b54-cfe14e7ec20d) to ensure uploads and comments are reliably p...
-- [napari/napari#7619](https://github.com/napari/napari/pull/7619): Add codespell support (config, workflow to detect/not fix) and make it fix few typos (*waiting 163 days*) [conflicts]
+- [napari/napari#7619](https://github.com/napari/napari/pull/7619): Add codespell support (config, workflow to detect/not fix) and make it fix few typos (*waiting 269 days*) [conflicts] [CI pending]
   > Yeh. If you have time, it is a good moment to rush with this PR.
-- [neuroprismlab/BrainEffeX#33](https://github.com/neuroprismlab/BrainEffeX/pull/33): Add codespell support (config, workflow to detect/not fix) and make it fix some typos (*waiting 105 days*) [conflicts] [CI pending]
+- [neuroprismlab/BrainEffeX#33](https://github.com/neuroprismlab/BrainEffeX/pull/33): Add codespell support (config, workflow to detect/not fix) and make it fix some typos (*waiting 211 days*) [conflicts] [CI pending]
   > Hey @yarikoptic , we are now ready to go! If you feel inspired to update please do so; otherwise we can certainly take a look ourselves. This looks really cool—thanks again for taking the time to poin...
-- [google/styleguide#951](https://github.com/google/styleguide/pull/951): Add codespell support (config, workflow to detect/not fix) and make it fix some typos (*waiting 196 days*) 
-  > i've queued up fixes internally for the various guides and will circle back once they land
-- [kucherenko/jscpd#782](https://github.com/kucherenko/jscpd/pull/782): ci,chore: add codespell support with configuration and fixes (*waiting 149 days*) [conflicts]
-  > > **Rooviewer**  <img width="14" alt="Clock" src="https://app.roocode.com/cloud-agents/github/task-active.png" /> &nbsp;&nbsp;[Follow task](https://app.roocode.com/cloud-jobs/ygD3WIzR?utm_source=githu...
-- [lark-parser/lark#1392](https://github.com/lark-parser/lark/pull/1392): codespell: move and adjust configuration to pyproject.toml, fix few new typos (*waiting 164 days*) 
+- [lark-parser/lark#1392](https://github.com/lark-parser/lark/pull/1392): codespell: move and adjust configuration to pyproject.toml, fix few new typos (*waiting 270 days*) 
   > Honestly I don't remember what it was about, maybe I misunderstood.
 
 Overall I'm leaning towards merging it. I'm not sure about adding the `tomli` dependency, so I might remove that part.
 
 Anyway,...
-- [openjournals/joss#1364](https://github.com/openjournals/joss/pull/1364): Add codespell support (config) and make it fix few typos (*waiting 729 days*) [CI pending]
+- [openjournals/joss#1364](https://github.com/openjournals/joss/pull/1364): Add codespell support (config) and make it fix few typos (*waiting 835 days*) [conflicts] [CI pending]
   > This seems like a minimal maintenance burden thing, and since it is our publicly facing site (rather than correcting typos in code/comments that only programmers would see) it makes sense to me to hav...
-- [pvandyken/rsbids#5](https://github.com/pvandyken/rsbids/pull/5): Add codespell support (config, workflow to detect/not fix) and make it fix few typos (*waiting 813 days*) [CI pending]
+- [pvandyken/rsbids#5](https://github.com/pvandyken/rsbids/pull/5): Add codespell support (config, workflow to detect/not fix) and make it fix few typos (*waiting 918 days*) [CI pending]
   > Thanks, happy to incorporate this! I'll take a closer look next week
-- [isomorphic-git/isomorphic-git#1877](https://github.com/isomorphic-git/isomorphic-git/pull/1877): codespell CI: Remove a single github workflow , move into azure-pipelines.yml (*waiting 908 days*) [CI pending]
+- [isomorphic-git/isomorphic-git#1877](https://github.com/isomorphic-git/isomorphic-git/pull/1877): codespell CI: Remove a single github workflow , move into azure-pipelines.yml (*waiting 1014 days*) [CI pending]
   > Good idea, let's do this after migration to GitHub actions.
-- [ietf-wg-jsonpath/draft-ietf-jsonpath-base#517](https://github.com/ietf-wg-jsonpath/draft-ietf-jsonpath-base/pull/517): Add codespell config, workflow to avoid adding typos. Fixed few typos still found (*waiting 924 days*) [CI pending]
-  > It may be have premature to close the PR. Let's leave it open for consideration.
-- [jonescompneurolab/hnn#339](https://github.com/jonescompneurolab/hnn/pull/339): Add codespell: config, workflow and get it to fix some typos (*waiting 1017 days*) [conflicts] [CI pending]
+- [jonescompneurolab/hnn#339](https://github.com/jonescompneurolab/hnn/pull/339): Add codespell: config, workflow and get it to fix some typos (*waiting 1122 days*) [conflicts] [CI pending]
   > no objection from my end although `hnn-core` may benefit more from this ;-)
-- [pleiszenburg/refuse#36](https://github.com/pleiszenburg/refuse/pull/36): Codespell: config and github action  (*waiting 1204 days*) [CI pending]
-  > Yep, just lack of time. Sry for the delay - give me till this weekend.
-- [expfactory/expfactory#172](https://github.com/expfactory/expfactory/pull/172): codespell: workflow, config + typos fixed (*waiting 1239 days*) [CI pending]
-  > @yarikoptic you have to run black locally (with that version).
-- [gc3pie/gc3pie#673](https://github.com/gc3pie/gc3pie/pull/673): [DATALAD RUNCMD] Fix some of the typos with codespell (*waiting 1333 days*) [CI pending]
-  > # [Codecov](https://codecov.io/gh/gc3pie/gc3pie/pull/673?src=pr&el=h1&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=None) Report
-Base: **55.16**% // Head:...
 

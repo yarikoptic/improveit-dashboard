@@ -1,12 +1,12 @@
 # Selective Repositories
 
-*Last updated: 2026-12-10 12:12 UTC*
+*Last updated: 2026-12-18 22:09 UTC*
 
 [< Back to Dashboard](../../README.md)
 
 **Category**: Selective
 **Description**: Moderate response time, reviews carefully before accepting
-**Count**: 108 repositories
+**Count**: 112 repositories
 
 ## Repositories
 
@@ -21,6 +21,7 @@
 | [benmcollins/libjwt](https://github.com/benmcollins/libjwt) | 2 | 2 | 0 | 100% | - |
 | [bids-standard/bids-specification](https://github.com/bids-standard/bids-specification) | 7 | 6 | 1 | 86% | 21.8d |
 | [bids-standard/pybids](https://github.com/bids-standard/pybids) | 5 | 5 | 0 | 100% | - |
+| [biopragmatics/curies](https://github.com/biopragmatics/curies) | 2 | 1 | 1 | 50% | 6h |
 | [Blosc/c-blosc2](https://github.com/Blosc/c-blosc2) | 12 | 12 | 0 | 100% | 3.5d |
 | [Blosc/python-blosc](https://github.com/Blosc/python-blosc) | 3 | 3 | 0 | 100% | 4.3d |
 | [brainlife/amaretti](https://github.com/brainlife/amaretti) | 2 | 1 | 0 | 100% | - |
@@ -54,6 +55,7 @@
 | [geteduroam/apple-app](https://github.com/geteduroam/apple-app) | 4 | 2 | 1 | 67% | 15h |
 | [hed-standard/hed-specification](https://github.com/hed-standard/hed-specification) | 2 | 2 | 0 | 100% | 6.2d |
 | [imr-framework/pypulseq](https://github.com/imr-framework/pypulseq) | 2 | 1 | 1 | 50% | 25.0d |
+| [ipython/ipython](https://github.com/ipython/ipython) | 2 | 1 | 0 | 100% | 3h |
 | [ismrmrd/ismrmrd](https://github.com/ismrmrd/ismrmrd) | 2 | 1 | 0 | 100% | 127.0d |
 | [isomorphic-git/isomorphic-git](https://github.com/isomorphic-git/isomorphic-git) | 2 | 1 | 0 | 100% | 3h |
 | [jjhelmus/nmrglue](https://github.com/jjhelmus/nmrglue) | 5 | 5 | 0 | 100% | 23.4d |
@@ -68,6 +70,7 @@
 | [lz4/lz4](https://github.com/lz4/lz4) | 2 | 2 | 0 | 100% | - |
 | [malaterre/GDCM](https://github.com/malaterre/GDCM) | 2 | 2 | 0 | 100% | - |
 | [martinblech/xmltodict](https://github.com/martinblech/xmltodict) | 2 | 1 | 1 | 50% | 83.7d |
+| [meta/zstd](https://github.com/meta/zstd) | 6 | 5 | 1 | 83% | 7.0d |
 | [mne-tools/mne-python](https://github.com/mne-tools/mne-python) | 4 | 4 | 0 | 100% | - |
 | [nebari-dev/nebari](https://github.com/nebari-dev/nebari) | 2 | 1 | 1 | 50% | 50.8d |
 | [nektos/act](https://github.com/nektos/act) | 2 | 1 | 0 | 100% | 12h |
@@ -99,6 +102,7 @@
 | [pypa/setuptools](https://github.com/pypa/setuptools) | 8 | 8 | 0 | 100% | 3.0d |
 | [pypa/setuptools-scm](https://github.com/pypa/setuptools-scm) | 3 | 2 | 1 | 67% | 1.4d |
 | [python-poetry/poetry](https://github.com/python-poetry/poetry) | 2 | 2 | 0 | 100% | - |
+| [python/packaging.python.org](https://github.com/python/packaging.python.org) | 2 | 2 | 0 | 100% | 12.0d |
 | [rclone/rclone](https://github.com/rclone/rclone) | 14 | 12 | 1 | 92% | 4.3d |
 | [ReproNim/containers](https://github.com/ReproNim/containers) | 2 | 2 | 0 | 100% | - |
 | [ReproNim/ReproInventory](https://github.com/ReproNim/ReproInventory) | 2 | 2 | 0 | 100% | - |
@@ -108,7 +112,7 @@
 | [rordenlab/dcm2niix](https://github.com/rordenlab/dcm2niix) | 6 | 3 | 3 | 50% | 18h |
 | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 13 | 12 | 0 | 100% | 18.0d |
 | [scipy/scipy](https://github.com/scipy/scipy) | 3 | 2 | 1 | 67% | 1h |
-| [spatialtopology/spacetop-prep](https://github.com/spatialtopology/spacetop-prep) | 2 | 1 | 0 | 100% | - |
+| [spatialtopology/spacetop-prep](https://github.com/spatialtopology/spacetop-prep) | 2 | 2 | 0 | 100% | - |
 | [SpikeInterface/spikeinterface-gui](https://github.com/SpikeInterface/spikeinterface-gui) | 3 | 3 | 0 | 100% | 102.0d |
 | [suyashkumar/dicom](https://github.com/suyashkumar/dicom) | 2 | 2 | 0 | 100% | 184.1d |
 | [talmolab/sleap-io](https://github.com/talmolab/sleap-io) | 2 | 1 | 1 | 50% | - |
@@ -117,7 +121,7 @@
 | [vlaci/openconnect-sso](https://github.com/vlaci/openconnect-sso) | 2 | 1 | 1 | 50% | - |
 | [wtclarke/spec2nii](https://github.com/wtclarke/spec2nii) | 2 | 2 | 0 | 100% | 8.1d |
 | [yarikoptic/improveit](https://github.com/yarikoptic/improveit) | 2 | 2 | 0 | 100% | - |
-| [yuezk/GlobalProtect-openconnect](https://github.com/yuezk/GlobalProtect-openconnect) | 2 | 1 | 0 | 100% | 1.5d |
+| [yuezk/GlobalProtect-openconnect](https://github.com/yuezk/GlobalProtect-openconnect) | 2 | 1 | 1 | 50% | 1.5d |
 | [zarr-developers/zarr-specs](https://github.com/zarr-developers/zarr-specs) | 3 | 3 | 0 | 100% | 4.4d |
 | [zlib-ng/zlib-ng](https://github.com/zlib-ng/zlib-ng) | 4 | 4 | 0 | 100% | - |
 
@@ -125,18 +129,22 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [spatialtopology/spacetop-prep](https://github.com/spatialtopology/spacetop-prep) | [#122](https://github.com/spatialtopology/spacetop-prep/pull/122) | merged | codespell | - | - |
 | [lamyj/odil](https://github.com/lamyj/odil) | [#95](https://github.com/lamyj/odil/pull/95) | closed | codespell | - | - |
+| [biopragmatics/curies](https://github.com/biopragmatics/curies) | [#254](https://github.com/biopragmatics/curies/pull/254) | merged | codespell | 11h | I've cut this PR down to just adding ... |
+| [biopragmatics/curies](https://github.com/biopragmatics/curies) | [#253](https://github.com/biopragmatics/curies/pull/253) | closed | codespell | 0h | Not considering PRs with AI |
+| [nektos/act](https://github.com/nektos/act) | [#5924](https://github.com/nektos/act/pull/5924) | open | codespell | - | - |
+| [nipy/nipype](https://github.com/nipy/nipype) | [#3550](https://github.com/nipy/nipype/pull/3550) | draft | shellcheck | 377.1d | @yarikoptic Reran so you can check th... |
+| [ipython/ipython](https://github.com/ipython/ipython) | [#15399](https://github.com/ipython/ipython/pull/15399) | open | codespell | - | - |
+| [yuezk/GlobalProtect-openconnect](https://github.com/yuezk/GlobalProtect-openconnect) | [#617](https://github.com/yuezk/GlobalProtect-openconnect/pull/617) | closed | codespell | - | - |
 | [obophenotype/uberon](https://github.com/obophenotype/uberon) | [#3762](https://github.com/obophenotype/uberon/pull/3762) | open | codespell | - | - |
 | [obophenotype/uberon](https://github.com/obophenotype/uberon) | [#3759](https://github.com/obophenotype/uberon/pull/3759) | merged | codespell | 1.1d | Thanks @yarikoptic! Still shilling fo... |
 | [pynapple-org/pynapple](https://github.com/pynapple-org/pynapple) | [#624](https://github.com/pynapple-org/pynapple/pull/624) | merged | codespell | 8.0d | Thank you Yaroslav. It looks good. I ... |
-| [nipy/nipype](https://github.com/nipy/nipype) | [#3550](https://github.com/nipy/nipype/pull/3550) | draft | shellcheck | 377.1d | @yarikoptic Reran so you can check th... |
 | [lamyj/dicomifier](https://github.com/lamyj/dicomifier) | [#58](https://github.com/lamyj/dicomifier/pull/58) | closed | codespell | - | - |
 | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | [#33930](https://github.com/scikit-learn/scikit-learn/pull/33930) | open | codespell | 7.1d | Thanks for the PR @DimitriPapadopoulo... |
 | [cea-sec/miasm](https://github.com/cea-sec/miasm) | [#1478](https://github.com/cea-sec/miasm/pull/1478) | closed | codespell | 8.7d | Thanks @DimitriPapadopoulos for your ... |
 | [cea-sec/miasm](https://github.com/cea-sec/miasm) | [#1476](https://github.com/cea-sec/miasm/pull/1476) | closed | codespell | 3.4d | @DimitriPapadopoulos : Can you rebase... |
 | [datalad/datalad-extension-template](https://github.com/datalad/datalad-extension-template) | [#45](https://github.com/datalad/datalad-extension-template/pull/45) | open | codespell | 0h | @matrss Thank you for expressing your... |
-| [yuezk/GlobalProtect-openconnect](https://github.com/yuezk/GlobalProtect-openconnect) | [#617](https://github.com/yuezk/GlobalProtect-openconnect/pull/617) | open | codespell | - | - |
-| [nektos/act](https://github.com/nektos/act) | [#5924](https://github.com/nektos/act/pull/5924) | open | codespell | - | - |
 | [dandi/dandi-cli](https://github.com/dandi/dandi-cli) | [#1853](https://github.com/dandi/dandi-cli/pull/1853) | merged | codespell | - | - |
 | [SpikeInterface/spikeinterface-gui](https://github.com/SpikeInterface/spikeinterface-gui) | [#270](https://github.com/SpikeInterface/spikeinterface-gui/pull/270) | merged | codespell | - | - |
 | [SpikeInterface/spikeinterface-gui](https://github.com/SpikeInterface/spikeinterface-gui) | [#269](https://github.com/SpikeInterface/spikeinterface-gui/pull/269) | merged | codespell | - | - |
@@ -171,10 +179,6 @@
 | [expyriment/expyriment](https://github.com/expyriment/expyriment) | [#228](https://github.com/expyriment/expyriment/pull/228) | merged | codespell | - | - |
 | [ReproNim/repronim.org](https://github.com/ReproNim/repronim.org) | [#290](https://github.com/ReproNim/repronim.org/pull/290) | merged | codespell | - | - |
 | [datalad/datalad](https://github.com/datalad/datalad) | [#7698](https://github.com/datalad/datalad/pull/7698) | merged | codespell | - | - |
-| [datalad/datalad](https://github.com/datalad/datalad) | [#7711](https://github.com/datalad/datalad/pull/7711) | merged | codespell | - | - |
-| [datalad/datalad-fuse](https://github.com/datalad/datalad-fuse) | [#120](https://github.com/datalad/datalad-fuse/pull/120) | merged | codespell | - | - |
-| [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | [#31277](https://github.com/scikit-learn/scikit-learn/pull/31277) | merged | codespell | - | - |
-| [talmolab/sleap-io](https://github.com/talmolab/sleap-io) | [#168](https://github.com/talmolab/sleap-io/pull/168) | merged | codespell | - | - |
 
-*Showing 50 of 331 PRs*
+*Showing 50 of 343 PRs*
 

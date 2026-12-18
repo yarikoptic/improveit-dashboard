@@ -1,14 +1,15 @@
 # Closed PRs by DimitriPapadopoulos
 
-*Last updated: 2026-12-10 12:12 UTC*
+*Last updated: 2026-12-18 22:09 UTC*
 
 [< Back to DimitriPapadopoulos summary](../DimitriPapadopoulos.md) | [< Back to Dashboard](../../README.md)
 
-**Total**: 90 PRs
+**Total**: 93 PRs
 
 | Repository | PR | Title | Tool | Created | Closed | Closed By | Files | Last Comment |
 |------------|----|----|------|---------|--------|----------|-------|--------------|
 | [lamyj/odil](https://github.com/lamyj/odil) | [#95](https://github.com/lamyj/odil/pull/95) | Fix typos found by codespell | codespell | 2024-10-31 | 2026-12-10 | - | 5 | - |
+| [planetmarshall/pillow-jpls](https://github.com/planetmarshall/pillow-jpls) | [#18](https://github.com/planetmarshall/pillow-jpls/pull/18) | Fix typos found by codespell | codespell | 2023-10-13 | 2026-11-04 | - | 2 | - |
 | [ProtonMail/proton-bridge](https://github.com/ProtonMail/proton-bridge) | [#414](https://github.com/ProtonMail/proton-bridge/pull/414) | Fix residual typos found by codespell | codespell | 2023-07-27 | 2026-08-04 | - | 31 | - |
 | [lamyj/dicomifier](https://github.com/lamyj/dicomifier) | [#58](https://github.com/lamyj/dicomifier/pull/58) | Fix typos found by codespell | codespell | 2024-09-23 | 2026-08-04 | - | 3 | - |
 | [renatopp/liac-arff](https://github.com/renatopp/liac-arff) | [#123](https://github.com/renatopp/liac-arff/pull/123) | Fix typos found by codespell | codespell | 2023-05-31 | 2026-07-21 | - | 3 | - |
@@ -46,6 +47,7 @@
 | [madler/zlib](https://github.com/madler/zlib) | [#775](https://github.com/madler/zlib/pull/775) | Fix typos found by codespell | codespell | 2023-02-02 | 2023-08-03 | - | 5 | Merged commit: - https://github.com/madler/zlib... |
 | [openssl/openssl](https://github.com/openssl/openssl) | [#23133](https://github.com/openssl/openssl/pull/23133) | Fix new typos found by codespell | codespell | 2023-12-22 | 2023-12-29 | - | 13 | This pull request is ready to merge |
 | [openssl/openssl](https://github.com/openssl/openssl) | [#23131](https://github.com/openssl/openssl/pull/23131) | Fix typos found by codespell in man p... | codespell | 2023-12-22 | 2023-12-29 | - | 4 | This pull request is ready to merge |
+| [OxCIN-MRS/nifti_mrs_tools](https://github.com/OxCIN-MRS/nifti_mrs_tools) | [#10](https://github.com/OxCIN-MRS/nifti_mrs_tools/pull/10) | Fix typos found by codespell | codespell | 2023-10-01 | 2023-12-06 | - | 8 | - |
 | [wtclarke/nifti_mrs_tools](https://github.com/wtclarke/nifti_mrs_tools) | [#10](https://github.com/wtclarke/nifti_mrs_tools/pull/10) | Fix typos found by codespell | codespell | 2023-10-01 | 2023-12-06 | - | 8 | - |
 | [protobuf-c/protobuf-c](https://github.com/protobuf-c/protobuf-c) | [#684](https://github.com/protobuf-c/protobuf-c/pull/684) | Fix typos found by codespell | codespell | 2023-09-09 | 2023-11-30 | - | 5 | - |
 | [fail2ban/fail2ban](https://github.com/fail2ban/fail2ban) | [#3558](https://github.com/fail2ban/fail2ban/pull/3558) | Clean up typos found by codespell | codespell | 2023-08-16 | 2023-11-22 | - | 48 | dang, @DimitriPapadopoulos we met again -- I mi... |
@@ -81,6 +83,7 @@
 | [sccn/eeglab](https://github.com/sccn/eeglab) | [#540](https://github.com/sccn/eeglab/pull/540) | Fix typos found by codespell | codespell | 2022-10-11 | 2022-10-11 | - | 3 | It is always hard to predict issues. I know fro... |
 | [arthurdejong/python-stdnum](https://github.com/arthurdejong/python-stdnum) | [#333](https://github.com/arthurdejong/python-stdnum/pull/333) | Fix a couple typos found by codespell | codespell | 2022-09-23 | 2022-09-24 | - | 2 | Thanks for providing this fix, merged as eff3f52 |
 | [facebook/zstd](https://github.com/facebook/zstd) | [#3261](https://github.com/facebook/zstd/pull/3261) | Fix typo found by codespell | codespell | 2022-09-09 | 2022-09-11 | - | 11 | It's easier to accept these kind of changes whe... |
+| [meta/zstd](https://github.com/meta/zstd) | [#3261](https://github.com/meta/zstd/pull/3261) | Fix typo found by codespell | codespell | 2022-09-09 | 2022-09-11 | - | 11 | It's easier to accept these kind of changes whe... |
 | [martinblech/xmltodict](https://github.com/martinblech/xmltodict) | [#280](https://github.com/martinblech/xmltodict/pull/280) | Fix typo found by codespell | codespell | 2021-11-21 | 2022-05-08 | - | 1 | Thanks! Closing as duplicate. |
 | [LINCnil/pia](https://github.com/LINCnil/pia) | [#588](https://github.com/LINCnil/pia/pull/588) | Fix typos found by codespell | codespell | 2021-10-08 | 2022-04-19 | - | 26 | @syl-p @kevin-atnos We need to take care of thi... |
 | [nfs-ganesha/nfs-ganesha](https://github.com/nfs-ganesha/nfs-ganesha) | [#788](https://github.com/nfs-ganesha/nfs-ganesha/pull/788) | Fix a couple typos found by codespell... | codespell | 2022-02-02 | 2022-02-02 | - | 2 | - |

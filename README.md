@@ -4,20 +4,20 @@ Tracking improveit tool PRs (codespell, shellcheck) across GitHub repositories.
 
 ## Summary
 
-*Last updated: 2026-12-18 03:20 UTC*
+*Last updated: 2026-12-18 22:09 UTC*
 
-- **Repositories tracked**: 1072
-- **Total PRs**: 1507
-- **Merged**: 969
-- **Open**: 258
+- **Repositories tracked**: 1115
+- **Total PRs**: 1558
+- **Merged**: 997
+- **Open**: 253
 
 ## Contributors
 
 | User | Total | Draft | Open | Merged | Closed |
 |------|-------|-------|------|--------|--------|
-| [DimitriPapadopoulos](https://github.com/DimitriPapadopoulos) | [538](READMEs/DimitriPapadopoulos.md) | 0 | [22](READMEs/DimitriPapadopoulos/open.md) | [426](READMEs/DimitriPapadopoulos/merged.md) | [90](READMEs/DimitriPapadopoulos/closed.md) |
+| [DimitriPapadopoulos](https://github.com/DimitriPapadopoulos) | [549](READMEs/DimitriPapadopoulos.md) | 0 | [21](READMEs/DimitriPapadopoulos/open.md) | [435](READMEs/DimitriPapadopoulos/merged.md) | [93](READMEs/DimitriPapadopoulos/closed.md) |
 | [hartwork](https://github.com/hartwork) | [13](READMEs/hartwork.md) | 0 | 0 | [13](READMEs/hartwork/merged.md) | 0 |
-| [yarikoptic](https://github.com/yarikoptic) | [956](READMEs/yarikoptic.md) | [13](READMEs/yarikoptic/draft.md) | [236](READMEs/yarikoptic/open.md) | [530](READMEs/yarikoptic/merged.md) | [177](READMEs/yarikoptic/closed.md) |
+| [yarikoptic](https://github.com/yarikoptic) | [996](READMEs/yarikoptic.md) | [13](READMEs/yarikoptic/draft.md) | [232](READMEs/yarikoptic/open.md) | [549](READMEs/yarikoptic/merged.md) | [202](READMEs/yarikoptic/closed.md) |
 
 ## Repository Responsiveness
 
@@ -28,10 +28,10 @@ acceptance rate (percentage of PRs merged vs closed without merge).
 | Category | Count | Description |
 |----------|-------|-------------|
 | Welcoming | [65](Summaries/responsiveness/welcoming.md) | Fast response (<48h), high acceptance rate (>70%) |
-| Selective | [108](Summaries/responsiveness/selective.md) | Moderate response time, reviews carefully before accepting |
-| Unresponsive | [21](Summaries/responsiveness/unresponsive.md) | Slow or no response (>7 days average) |
-| Hostile | [4](Summaries/responsiveness/hostile.md) | Quick rejection without engagement |
-| Insufficient Data | [874](Summaries/responsiveness/insufficient_data.md) | Not enough PRs to categorize reliably |
+| Selective | [112](Summaries/responsiveness/selective.md) | Moderate response time, reviews carefully before accepting |
+| Unresponsive | [22](Summaries/responsiveness/unresponsive.md) | Slow or no response (>7 days average) |
+| Hostile | [3](Summaries/responsiveness/hostile.md) | Quick rejection without engagement |
+| Insufficient Data | [913](Summaries/responsiveness/insufficient_data.md) | Not enough PRs to categorize reliably |
 
 ---
 

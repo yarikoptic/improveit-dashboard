@@ -1,10 +1,10 @@
 # Merged PRs by DimitriPapadopoulos
 
-*Last updated: 2026-09-04 01:21 UTC*
+*Last updated: 2026-12-18 22:09 UTC*
 
 [< Back to DimitriPapadopoulos summary](../DimitriPapadopoulos.md) | [< Back to Dashboard](../../README.md)
 
-**Total**: 426 PRs
+**Total**: 435 PRs
 
 | Repository | PR | Title | Tool | Created | Merged | Merged By | Commits | Files | Automation | Last Comment |
 |------------|----|----|------|---------|--------|----------|---------|-------|------------|--------------|
@@ -14,6 +14,7 @@
 | [poldracklab/pydeface](https://github.com/poldracklab/pydeface) | [#61](https://github.com/poldracklab/pydeface/pull/61) | Fix typos found by codespell | codespell | 2026-03-03 | 2026-03-04 | @effigies | 1 | 2 | - | - |
 | [python-poetry/poetry](https://github.com/python-poetry/poetry) | [#10684](https://github.com/python-poetry/poetry/pull/10684) | Fix typos found by codespell | codespell | 2026-01-09 | 2026-01-10 | @radoering | 1 | 2 | - | - |
 | [prettytable/prettytable](https://github.com/prettytable/prettytable) | [#442](https://github.com/prettytable/prettytable/pull/442) | Fix typos found by codespell | codespell | 2026-01-25 | 2026-01-25 | @hugovk | 1 | 1 | - | - |
+| [poetry-in-the-code/pip-licenses](https://github.com/poetry-in-the-code/pip-licenses) | [#259](https://github.com/poetry-in-the-code/pip-licenses/pull/259) | Fix typo found by codespell | codespell | 2026-01-17 | 2026-01-18 | @reactive-firewall | 1 | 1 | - | ## 🛑 Hold 🤔 there is an issue with the python 3... |
 | [raimon49/pip-licenses](https://github.com/raimon49/pip-licenses) | [#259](https://github.com/raimon49/pip-licenses/pull/259) | Fix typo found by codespell | codespell | 2026-01-17 | 2026-01-18 | @reactive-firewall | 1 | 1 | - | ## 🛑 Hold 🤔 there is an issue with the python 3... |
 | [OpenMS/pyopenms_viz](https://github.com/OpenMS/pyopenms_viz) | [#138](https://github.com/OpenMS/pyopenms_viz/pull/138) | Fix typos found by codespell | codespell | 2026-01-16 | 2026-01-17 | @singjc | 2 | 7 | - | - |
 | [kaitai-io/kaitai_struct_formats](https://github.com/kaitai-io/kaitai_struct_formats) | [#726](https://github.com/kaitai-io/kaitai_struct_formats/pull/726) | Fix typos (mostly) found by codespell | codespell | 2026-01-10 | 2026-01-10 | @generalmimon | 3 | 20 | - | @DimitriPapadopoulos: > There are other typos i... |
@@ -60,8 +61,10 @@
 | [Blosc/python-blosc2](https://github.com/Blosc/python-blosc2) | [#341](https://github.com/Blosc/python-blosc2/pull/341) | Fix typo found by codespell | codespell | 2024-12-04 | 2024-12-04 | @FrancescAlted | 1 | 1 | - | Thanks @DimitriPapadopoulos ! |
 | [Cyan4973/FiniteStateEntropy](https://github.com/Cyan4973/FiniteStateEntropy) | [#109](https://github.com/Cyan4973/FiniteStateEntropy/pull/109) | Fix typos found by codespell | codespell | 2022-09-09 | 2022-09-09 | @Cyan4973 | 1 | 4 | - | - |
 | [facebook/zstd](https://github.com/facebook/zstd) | [#4205](https://github.com/facebook/zstd/pull/4205) | Fix new typos found by codespell | codespell | 2024-11-26 | 2024-11-26 | @Cyan4973 | 1 | 2 | - | - |
+| [meta/zstd](https://github.com/meta/zstd) | [#4205](https://github.com/meta/zstd/pull/4205) | Fix new typos found by codespell | codespell | 2024-11-26 | 2024-11-26 | @Cyan4973 | 1 | 2 | - | - |
 | [python/peps](https://github.com/python/peps) | [#2151](https://github.com/python/peps/pull/2151) | Add configuration for running `codesp... | codespell | 2021-11-15 | 2022-01-24 | @AA-Turner | 2 | 5 | codespell-config, pre-commit | Bitten by only adding Sphinx runs to CI recentl... |
 | [facebook/regenerator](https://github.com/facebook/regenerator) | [#679](https://github.com/facebook/regenerator/pull/679) | Fix typos found by codespell | codespell | 2023-07-14 | 2023-08-04 | @benjamn | 1 | 3 | - | - |
+| [meta/regenerator](https://github.com/meta/regenerator) | [#679](https://github.com/meta/regenerator/pull/679) | Fix typos found by codespell | codespell | 2023-07-14 | 2023-08-04 | @benjamn | 1 | 3 | - | - |
 | [pydata/xarray](https://github.com/pydata/xarray) | [#9721](https://github.com/pydata/xarray/pull/9721) | Fix typos found by codespell | codespell | 2024-11-06 | 2024-11-06 | @dcherian | 1 | 9 | - | > Sure, but please understand there will be fal... |
 | [nilearn/nilearn](https://github.com/nilearn/nilearn) | [#4703](https://github.com/nilearn/nilearn/pull/4703) | [DOC] Apply codespell | codespell | 2024-10-31 | 2024-11-04 | @Remi-Gau | 1 | 2 | - | Merging, as this is light and formal. |
 | [Blosc/python-blosc2](https://github.com/Blosc/python-blosc2) | [#295](https://github.com/Blosc/python-blosc2/pull/295) | Fix typos found by codespell | codespell | 2024-10-31 | 2024-11-01 | @FrancescAlted | 1 | 3 | - | Thanks @DimitriPapadopoulos |
@@ -85,6 +88,7 @@
 | [sphinx-doc/sphinx](https://github.com/sphinx-doc/sphinx) | [#12243](https://github.com/sphinx-doc/sphinx/pull/12243) | [docs] Fix a typo newly found by code... | codespell | 2024-04-09 | 2024-04-09 | @chrisjsewell | 1 | 1 | - | - |
 | [numpy/numpy](https://github.com/numpy/numpy) | [#26881](https://github.com/numpy/numpy/pull/26881) | DOC, MAINT: fix typos found by codespell | codespell | 2024-07-06 | 2024-07-06 | @charris | 3 | 24 | - | Thanks @DimitriPapadopoulos . |
 | [facebook/zstd](https://github.com/facebook/zstd) | [#4068](https://github.com/facebook/zstd/pull/4068) | Fix new typos found by codespell | codespell | 2024-06-05 | 2024-06-29 | @Cyan4973 | 2 | 11 | - | the .c, .h, and .cmake files' changes are limit... |
+| [meta/zstd](https://github.com/meta/zstd) | [#4068](https://github.com/meta/zstd/pull/4068) | Fix new typos found by codespell | codespell | 2024-06-05 | 2024-06-29 | @Cyan4973 | 2 | 11 | - | the .c, .h, and .cmake files' changes are limit... |
 | [Blosc/python-blosc2](https://github.com/Blosc/python-blosc2) | [#211](https://github.com/Blosc/python-blosc2/pull/211) | Fix typo found by codespell | codespell | 2024-06-24 | 2024-06-24 | @FrancescAlted | 1 | 1 | - | Thanks @DimitriPapadopoulos ! |
 | [zlib-ng/zlib-ng](https://github.com/zlib-ng/zlib-ng) | [#1746](https://github.com/zlib-ng/zlib-ng/pull/1746) | Fix a couple typos found by codespell | codespell | 2024-06-10 | 2024-06-12 | @Dead2 | 1 | 2 | - | - |
 | [Blosc/c-blosc2](https://github.com/Blosc/c-blosc2) | [#616](https://github.com/Blosc/c-blosc2/pull/616) | Fix typos found by codespell | codespell | 2024-06-10 | 2024-06-11 | @FrancescAlted | 2 | 4 | - | > Update [xxhash](https://github.com/Cyan4973/x... |
@@ -157,6 +161,7 @@
 | [nipreps/smriprep](https://github.com/nipreps/smriprep) | [#378](https://github.com/nipreps/smriprep/pull/378) | DOC: Fix misspelling found by codespell | codespell | 2023-10-13 | 2023-10-13 | @effigies | 1 | 1 | - | - |
 | [wtclarke/spec2nii](https://github.com/wtclarke/spec2nii) | [#93](https://github.com/wtclarke/spec2nii/pull/93) | Fix typos found by codespell | codespell | 2023-09-13 | 2023-10-10 | @wtclarke | 1 | 7 | - | - |
 | [facebook/zstd](https://github.com/facebook/zstd) | [#3771](https://github.com/facebook/zstd/pull/3771) | Fix new typos found by codespell | codespell | 2023-09-23 | 2023-10-08 | @Cyan4973 | 1 | 13 | - | - |
+| [meta/zstd](https://github.com/meta/zstd) | [#3771](https://github.com/meta/zstd/pull/3771) | Fix new typos found by codespell | codespell | 2023-09-23 | 2023-10-08 | @Cyan4973 | 1 | 13 | - | - |
 | [sccn/eeglab](https://github.com/sccn/eeglab) | [#681](https://github.com/sccn/eeglab/pull/681) | fix typos found by codespell | codespell | 2023-10-06 | 2023-10-06 | @arnodelorme | 1 | 39 | - | - |
 | [Blosc/c-blosc](https://github.com/Blosc/c-blosc) | [#375](https://github.com/Blosc/c-blosc/pull/375) | Fix typo newly found by codespell | codespell | 2023-09-21 | 2023-10-03 | @FrancescAlted | 1 | 1 | - | - |
 | [mne-tools/mne-python](https://github.com/mne-tools/mne-python) | [#12021](https://github.com/mne-tools/mne-python/pull/12021) | MAINT: Fix typos found by codespell | codespell | 2023-09-28 | 2023-09-28 | @cbrnr | 1 | 2 | - | - |
@@ -183,6 +188,7 @@
 | [fsspec/filesystem_spec](https://github.com/fsspec/filesystem_spec) | [#1369](https://github.com/fsspec/filesystem_spec/pull/1369) | Fix typo found by codespell | codespell | 2023-09-21 | 2023-09-21 | @martindurant | 1 | 1 | - | - |
 | [dipy/dipy](https://github.com/dipy/dipy) | [#2899](https://github.com/dipy/dipy/pull/2899) | DOC: Fix typos newly found by codespell | codespell | 2023-09-20 | 2023-09-20 | @skoudoro | 1 | 2 | - | - |
 | [pypa/packaging.python.org](https://github.com/pypa/packaging.python.org) | [#1301](https://github.com/pypa/packaging.python.org/pull/1301) | Fix a typo found by codespell | codespell | 2023-09-17 | 2023-09-18 | @bhrutledge | 1 | 1 | - | - |
+| [python/packaging.python.org](https://github.com/python/packaging.python.org) | [#1301](https://github.com/python/packaging.python.org/pull/1301) | Fix a typo found by codespell | codespell | 2023-09-17 | 2023-09-18 | @bhrutledge | 1 | 1 | - | - |
 | [brofield/simpleini](https://github.com/brofield/simpleini) | [#68](https://github.com/brofield/simpleini/pull/68) | Fix typos found by codespell | codespell | 2023-09-17 | 2023-09-17 | @brofield | 1 | 4 | - | - |
 | [dipy/dipy](https://github.com/dipy/dipy) | [#2888](https://github.com/dipy/dipy/pull/2888) | Fix typos newly found by codespell | codespell | 2023-09-14 | 2023-09-14 | @skoudoro | 1 | 6 | - | Hi @DimitriPapadopoulos, Thank you for doing th... |
 | [wolfSSL/wolfssl](https://github.com/wolfSSL/wolfssl) | [#6763](https://github.com/wolfSSL/wolfssl/pull/6763) | Fix residual typos found by codespell | codespell | 2023-09-11 | 2023-09-11 | @JacobBarthelmeh | 1 | 9 | - | Retest this please Jenkins |
@@ -191,6 +197,7 @@
 | [NeuroJSON/jsonlab](https://github.com/NeuroJSON/jsonlab) | [#94](https://github.com/NeuroJSON/jsonlab/pull/94) | Fix typos found by codespell | codespell | 2023-09-08 | 2023-09-08 | @fangq | 1 | 9 | - | > Thanks. Out of curiosity, I couldn't find any... |
 | [Blosc/python-blosc2](https://github.com/Blosc/python-blosc2) | [#129](https://github.com/Blosc/python-blosc2/pull/129) | Fix typo found by codespell | codespell | 2023-09-06 | 2023-09-07 | @FrancescAlted | 1 | 1 | - | Thanks @DimitriPapadopoulos ! |
 | [pypa/packaging.python.org](https://github.com/pypa/packaging.python.org) | [#1275](https://github.com/pypa/packaging.python.org/pull/1275) | Fix typos found by codespell | codespell | 2023-07-17 | 2023-09-06 | @webknjaz | 1 | 6 | - | `cpdespell`? Was that on purpose? |
+| [python/packaging.python.org](https://github.com/python/packaging.python.org) | [#1275](https://github.com/python/packaging.python.org/pull/1275) | Fix typos found by codespell | codespell | 2023-07-17 | 2023-09-06 | @webknjaz | 1 | 6 | - | `cpdespell`? Was that on purpose? |
 | [vlaci/openconnect-sso](https://github.com/vlaci/openconnect-sso) | [#138](https://github.com/vlaci/openconnect-sso/pull/138) | Fix typos found by codespell | codespell | 2023-08-10 | 2023-08-22 | @vlaci | 1 | 2 | - | - |
 | [pypa/packaging](https://github.com/pypa/packaging) | [#706](https://github.com/pypa/packaging/pull/706) | Fix typos found by codespell | codespell | 2023-08-13 | 2023-08-15 | @brettcannon | 1 | 2 | - | Thanks! |
 | [pypa/setuptools](https://github.com/pypa/setuptools) | [#4015](https://github.com/pypa/setuptools/pull/4015) | Fix a couple typos found by codespell | codespell | 2023-08-13 | 2023-08-15 | @abravalheri | 1 | 4 | - | Thank you very much. |
@@ -259,6 +266,7 @@
 | [pwoolvett/flake8_boolean_trap](https://github.com/pwoolvett/flake8_boolean_trap) | [#9](https://github.com/pwoolvett/flake8_boolean_trap/pull/9) | Fix typos found by codespell | codespell | 2023-03-10 | 2023-03-10 | @pwoolvett | 1 | 2 | - | - |
 | [sccn/sccn.github.io](https://github.com/sccn/sccn.github.io) | [#82](https://github.com/sccn/sccn.github.io/pull/82) | Fix typos found by codespell | codespell | 2023-03-04 | 2023-03-04 | @arnodelorme | 1 | 34 | - | Thank you |
 | [facebook/zstd](https://github.com/facebook/zstd) | [#3513](https://github.com/facebook/zstd/pull/3513) | Fix typos found by codespell | codespell | 2023-02-18 | 2023-02-27 | @Cyan4973 | 1 | 7 | github-actions | - |
+| [meta/zstd](https://github.com/meta/zstd) | [#3513](https://github.com/meta/zstd/pull/3513) | Fix typos found by codespell | codespell | 2023-02-18 | 2023-02-27 | @Cyan4973 | 1 | 7 | github-actions | - |
 | [adrienverge/openfortivpn](https://github.com/adrienverge/openfortivpn) | [#1070](https://github.com/adrienverge/openfortivpn/pull/1070) | Fix typo found by codespell | codespell | 2023-02-25 | 2023-02-25 | @DimitriPapadopoulos | 1 | 1 | - | - |
 | [apptainer/apptainer](https://github.com/apptainer/apptainer) | [#1134](https://github.com/apptainer/apptainer/pull/1134) | Fix typos found by codespell | codespell | 2023-02-22 | 2023-02-22 | @DrDaveD | 1 | 19 | - | - |
 | [numpy/numpy](https://github.com/numpy/numpy) | [#23202](https://github.com/numpy/numpy/pull/23202) | DOC: Fix typos found by codespell in ... | codespell | 2023-02-12 | 2023-02-13 | @charris | 1 | 2 | - | Thanks @DimitriPapadopoulos . |
@@ -301,6 +309,7 @@
 | [Blosc/c-blosc2](https://github.com/Blosc/c-blosc2) | [#418](https://github.com/Blosc/c-blosc2/pull/418) | Fix typo found by codespell | codespell | 2022-09-09 | 2022-09-12 | @martaiborra | 1 | 21 | - | - |
 | [dTsitsigkos/Amnesia](https://github.com/dTsitsigkos/Amnesia) | [#16](https://github.com/dTsitsigkos/Amnesia/pull/16) | Codespell | codespell | 2022-09-07 | 2022-09-07 | @Nikoc-dimako | 2 | 19 | - | - |
 | [facebook/zstd](https://github.com/facebook/zstd) | [#3259](https://github.com/facebook/zstd/pull/3259) | Fix typos found by codespell | codespell | 2022-09-08 | 2022-09-09 | @embg | 1 | 2 | - | - |
+| [meta/zstd](https://github.com/meta/zstd) | [#3259](https://github.com/meta/zstd/pull/3259) | Fix typos found by codespell | codespell | 2022-09-08 | 2022-09-09 | @embg | 1 | 2 | - | - |
 | [Cyan4973/xxHash](https://github.com/Cyan4973/xxHash) | [#739](https://github.com/Cyan4973/xxHash/pull/739) | Fix typos found by codespell | codespell | 2022-09-08 | 2022-09-08 | @Cyan4973 | 1 | 2 | - | - |
 | [LINCnil/pia](https://github.com/LINCnil/pia) | [#667](https://github.com/LINCnil/pia/pull/667) | Fix typos found by codespell | codespell | 2022-08-24 | 2022-08-25 | @brunto | 1 | 6 | - | - |
 | [json-c/json-c](https://github.com/json-c/json-c) | [#782](https://github.com/json-c/json-c/pull/782) | Fix typos found by codespell | codespell | 2022-08-13 | 2022-08-13 | @hawicz | 1 | 3 | - | - |

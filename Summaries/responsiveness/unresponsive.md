@@ -1,12 +1,12 @@
 # Unresponsive Repositories
 
-*Last updated: 2026-09-04 01:21 UTC*
+*Last updated: 2026-12-18 22:09 UTC*
 
 [< Back to Dashboard](../../README.md)
 
 **Category**: Unresponsive
 **Description**: Slow or no response (>7 days average)
-**Count**: 21 repositories
+**Count**: 22 repositories
 
 ## Repositories
 
@@ -18,6 +18,7 @@
 | [databrary/datavyu](https://github.com/databrary/datavyu) | 2 | 0 | 0 | - | - |
 | [derailed/k9s](https://github.com/derailed/k9s) | 2 | 0 | 2 | 0% | - |
 | [google/A2UI](https://github.com/google/A2UI) | 2 | 0 | 1 | 0% | 45.1d |
+| [harbor-framework/terminal-bench-science](https://github.com/harbor-framework/terminal-bench-science) | 2 | 0 | 2 | 0% | 41.0d |
 | [jonescompneurolab/hnn](https://github.com/jonescompneurolab/hnn) | 2 | 0 | 0 | - | 11.0d |
 | [koumoul-dev/vuetify-jsonschema-form](https://github.com/koumoul-dev/vuetify-jsonschema-form) | 2 | 0 | 2 | 0% | 2.9d |
 | [madler/zlib](https://github.com/madler/zlib) | 5 | 1 | 4 | 20% | 42.9d |
@@ -38,6 +39,8 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [harbor-framework/terminal-bench-science](https://github.com/harbor-framework/terminal-bench-science) | [#1542](https://github.com/harbor-framework/terminal-bench-science/pull/1542) | closed | codespell | 81.8d | Thanks @yarikoptic. We're not adding ... |
+| [harbor-framework/terminal-bench-science](https://github.com/harbor-framework/terminal-bench-science) | [#919](https://github.com/harbor-framework/terminal-bench-science/pull/919) | closed | codespell | 7h | <!-- BENCHMARK DATA SHOULD NEVER APPE... |
 | [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) | [#822](https://github.com/a2ui-project/a2ui/pull/822) | closed | codespell | - | - |
 | [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt) | [#2229](https://github.com/zylon-ai/private-gpt/pull/2229) | closed | codespell | 1.8d | Thanks for your contributions and eff... |
 | [mermaid-js/mermaid](https://github.com/mermaid-js/mermaid) | [#5294](https://github.com/mermaid-js/mermaid/pull/5294) | closed | shellcheck | 835.8d | Hi @yarikoptic — thank you for this; ... |
@@ -86,8 +89,6 @@
 | [jonescompneurolab/hnn](https://github.com/jonescompneurolab/hnn) | [#340](https://github.com/jonescompneurolab/hnn/pull/340) | open | shellcheck | - | - |
 | [MouseLand/suite2p](https://github.com/MouseLand/suite2p) | [#1015](https://github.com/MouseLand/suite2p/pull/1015) | closed | codespell | 84.1d | We accept contributions which solve s... |
 | [openssl/openssl](https://github.com/openssl/openssl) | [#22098](https://github.com/openssl/openssl/pull/22098) | closed | codespell | 3.6d | Merged, thanks for the corrections. |
-| [openssl/openssl](https://github.com/openssl/openssl) | [#22063](https://github.com/openssl/openssl/pull/22063) | closed | codespell | 1h | repo is frozen, unable to merge. |
-| [openssl/openssl](https://github.com/openssl/openssl) | [#22065](https://github.com/openssl/openssl/pull/22065) | closed | codespell | 1.1d | > oops, repo is frozen can't merge. H... |
 
-*Showing 50 of 75 PRs*
+*Showing 50 of 77 PRs*
 
