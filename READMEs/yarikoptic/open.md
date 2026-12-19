@@ -1,6 +1,6 @@
 # Open PRs by yarikoptic
 
-*Last updated: 2026-12-18 22:09 UTC*
+*Last updated: 2026-12-19 16:19 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
@@ -8,7 +8,7 @@
 
 | Repository | PR | Title | Tool | Created | Files | Comments | Response | CI | Conflicts | Automation | Last Comment |
 |------------|----|----|------|---------|-------|----------|----------|----|-----------|-----------| --------------|
-| [pcodec/pcodec](https://github.com/pcodec/pcodec) | [#439](https://github.com/pcodec/pcodec/pull/439) | Add codespell support with configurat... | codespell | 2026-12-18 | 4 | 0 (0) | No response | CI:... | - | codespell-config, github-actions | - |
+| [pcodec/pcodec](https://github.com/pcodec/pcodec) | [#439](https://github.com/pcodec/pcodec/pull/439) | Add codespell support with configurat... | codespell | 2026-12-18 | 4 | 1 (1) | You (0d) | CI:OK | - | codespell-config, github-actions | Happy to fix these 3 typos, but I'm leaning neg... |
 | [ibm-foundation/AssetOpsBench](https://github.com/ibm-foundation/AssetOpsBench) | [#812](https://github.com/ibm-foundation/AssetOpsBench/pull/812) | chore: add codespell configuration, C... | codespell | 2026-12-17 | 7 | 0 (0) | No response | CI:... | - | github-actions, pre-commit | - |
 | [NAU-CCL/neurolight-workbench](https://github.com/NAU-CCL/neurolight-workbench) | [#160](https://github.com/NAU-CCL/neurolight-workbench/pull/160) | Add codespell support with configurat... | codespell | 2026-12-16 | 4 | 0 (0) | No response | CI:... | - | github-actions | - |
 | [JGuetschow/UNFCCC_non-AnnexI_data](https://github.com/JGuetschow/UNFCCC_non-AnnexI_data) | [#212](https://github.com/JGuetschow/UNFCCC_non-AnnexI_data/pull/212) | Add codespell support with configurat... | codespell | 2026-12-16 | 96 | 0 (0) | No response | CI:... | - | github-actions, pre-commit | - |

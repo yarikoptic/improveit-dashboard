@@ -1,6 +1,6 @@
 # Insufficient Data Repositories
 
-*Last updated: 2026-12-18 22:09 UTC*
+*Last updated: 2026-12-19 16:19 UTC*
 
 [< Back to Dashboard](../../README.md)
 
@@ -692,7 +692,7 @@
 | [paramiko/paramiko](https://github.com/paramiko/paramiko) | 1 | 1 | 0 | 100% | 3.0d |
 | [PASTA-ELN/pasta-eln](https://github.com/PASTA-ELN/pasta-eln) | 1 | 1 | 0 | 100% | 4.6d |
 | [pbatard/rufus](https://github.com/pbatard/rufus) | 1 | 0 | 1 | 0% | 2h |
-| [pcodec/pcodec](https://github.com/pcodec/pcodec) | 1 | 0 | 0 | - | - |
+| [pcodec/pcodec](https://github.com/pcodec/pcodec) | 1 | 0 | 0 | - | 1.0d |
 | [peak/s5cmd](https://github.com/peak/s5cmd) | 1 | 0 | 0 | - | - |
 | [PeerHerholz/BIDSonym](https://github.com/PeerHerholz/BIDSonym) | 1 | 1 | 0 | 100% | 122.0d |
 | [PelicanPlatform/pelican](https://github.com/PelicanPlatform/pelican) | 1 | 0 | 0 | - | - |
@@ -930,8 +930,8 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [pcodec/pcodec](https://github.com/pcodec/pcodec) | [#439](https://github.com/pcodec/pcodec/pull/439) | open | codespell | 1.0d | Happy to fix these 3 typos, but I'm l... |
 | [clevinson/litschema](https://github.com/clevinson/litschema) | [#50](https://github.com/clevinson/litschema/pull/50) | merged | codespell | 15.1d | Thanks! |
-| [pcodec/pcodec](https://github.com/pcodec/pcodec) | [#439](https://github.com/pcodec/pcodec/pull/439) | open | codespell | - | - |
 | [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | [#1411](https://github.com/khoj-ai/khoj/pull/1411) | merged | codespell | - | - |
 | [ibm-foundation/AssetOpsBench](https://github.com/ibm-foundation/AssetOpsBench) | [#812](https://github.com/ibm-foundation/AssetOpsBench/pull/812) | open | codespell | - | - |
 | [NAU-CCL/Epymorph](https://github.com/NAU-CCL/Epymorph) | [#333](https://github.com/NAU-CCL/Epymorph/pull/333) | closed | codespell | 5h | Hello, and thanks for the PR. I think... |
