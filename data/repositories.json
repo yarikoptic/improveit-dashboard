@@ -1,21 +1,21 @@
 {
   "meta": {
     "version": "1.0",
-    "last_updated": "2026-12-21T13:54:28.122201Z",
+    "last_updated": "2026-12-21T23:58:34.258399Z",
     "last_run": {
-      "started_at": "2026-12-21T13:51:25.519776+00:00",
-      "completed_at": "2026-12-21T13:54:28.122077+00:00",
+      "started_at": "2026-12-21T23:55:25.496711+00:00",
+      "completed_at": "2026-12-21T23:58:34.258273+00:00",
       "mode": "normal",
-      "new_repositories": 0,
-      "new_prs": 0,
-      "updated_prs": 0,
+      "new_repositories": 1,
+      "new_prs": 1,
+      "updated_prs": 1,
       "newly_merged_prs": 0,
       "newly_closed_prs": 0,
-      "total_processed": 0,
-      "api_calls_made": 3,
-      "rate_limit_remaining": 29,
+      "total_processed": 2,
+      "api_calls_made": 20,
+      "rate_limit_remaining": 4987,
       "errors": [],
-      "search_cutoff": "2026-12-21T13:51:25.519776+00:00"
+      "search_cutoff": "2026-12-21T23:55:25.496711+00:00"
     }
   },
   "repositories": {
@@ -9503,6 +9503,67 @@
           "has_conflicts": true,
           "ci_status": "pending",
           "main_branch_ci": "pending",
+          "codespell_workflow_ci": null,
+          "closed_by": null
+        }
+      }
+    },
+    "McNamara84/ernie": {
+      "owner": "McNamara84",
+      "name": "ernie",
+      "platform": "github",
+      "full_name": "McNamara84/ernie",
+      "url": "https://github.com/McNamara84/ernie",
+      "accessible": true,
+      "last_checked_at": "2026-12-21T23:58:29.711851+00:00",
+      "repository_updated_at": null,
+      "codespell_prs": [
+        1718
+      ],
+      "shellcheck_prs": [],
+      "other_prs": [],
+      "avg_time_to_first_response_hours": 0.4236111111111111,
+      "pr_acceptance_rate": 0.0,
+      "avg_engagement_level": 1.0,
+      "behavior_category": "insufficient_data",
+      "prs": {
+        "1718": {
+          "number": 1718,
+          "repository": "McNamara84/ernie",
+          "platform": "github",
+          "url": "https://github.com/McNamara84/ernie/pull/1718",
+          "tool": "codespell",
+          "title": "Add codespell support with configuration and fixes",
+          "author": "yarikoptic",
+          "created_at": "2026-12-21T17:00:15+00:00",
+          "updated_at": "2026-12-21T17:25:40+00:00",
+          "merged_at": null,
+          "closed_at": null,
+          "status": "open",
+          "analysis_status": "analyzed",
+          "commit_count": 6,
+          "files_changed": 10,
+          "automation_types": [
+            "codespell-config",
+            "github-actions"
+          ],
+          "adoption_level": "full_automation",
+          "total_comments": 1,
+          "submitter_comments": 0,
+          "maintainer_comments": 1,
+          "bot_comments": 0,
+          "last_comment_author": "McNamara84",
+          "last_comment_is_maintainer": true,
+          "last_maintainer_comment_at": "2026-12-21T17:25:40+00:00",
+          "time_to_first_response_hours": 0.4236111111111111,
+          "days_awaiting_submitter": 0,
+          "response_status": "awaiting_submitter",
+          "etag": "\"cf32459bfee7e40dc02ddc0e7a46f10e1152e3863032a8116cfb1cc72e1a09ac\"",
+          "last_fetched_at": "2026-12-21T23:58:29.711851+00:00",
+          "last_developer_comment_body": "Thx! I will have a look at this soon.",
+          "has_conflicts": false,
+          "ci_status": "success",
+          "main_branch_ci": "success",
           "codespell_workflow_ci": null,
           "closed_by": null
         }
@@ -44305,7 +44366,7 @@
       "full_name": "hedgedoc/hedgedoc",
       "url": "https://github.com/hedgedoc/hedgedoc",
       "accessible": true,
-      "last_checked_at": "2026-12-18T21:55:25.223946+00:00",
+      "last_checked_at": "2026-12-21T23:58:32.018342+00:00",
       "repository_updated_at": null,
       "codespell_prs": [
         6957
@@ -44314,7 +44375,7 @@
       "other_prs": [],
       "avg_time_to_first_response_hours": null,
       "pr_acceptance_rate": 0.0,
-      "avg_engagement_level": 0.0,
+      "avg_engagement_level": 1.0,
       "behavior_category": "insufficient_data",
       "prs": {
         "6957": {
@@ -44326,7 +44387,7 @@
           "title": "Add codespell support with configuration and fixes",
           "author": "yarikoptic",
           "created_at": "2026-11-21T17:49:18+00:00",
-          "updated_at": "2026-11-21T17:49:18+00:00",
+          "updated_at": "2026-12-21T18:58:15+00:00",
           "merged_at": null,
           "closed_at": null,
           "status": "open",
@@ -44338,18 +44399,18 @@
             "github-actions"
           ],
           "adoption_level": "full_automation",
-          "total_comments": 0,
-          "submitter_comments": 0,
+          "total_comments": 1,
+          "submitter_comments": 1,
           "maintainer_comments": 0,
           "bot_comments": 0,
-          "last_comment_author": null,
+          "last_comment_author": "yarikoptic",
           "last_comment_is_maintainer": false,
           "last_maintainer_comment_at": null,
           "time_to_first_response_hours": null,
           "days_awaiting_submitter": null,
-          "response_status": "no_response",
-          "etag": "\"013b983501480a20f991298dc06ff00b869261d3b4e6e66962c7b95ec01a145c\"",
-          "last_fetched_at": "2026-12-18T21:55:25.223946+00:00",
+          "response_status": "awaiting_maintainer",
+          "etag": "\"43c00d90f408ae6ccf2bb696bc5203e0c82789826de79c239dca1b1482b470be\"",
+          "last_fetched_at": "2026-12-21T23:58:32.018342+00:00",
           "last_developer_comment_body": null,
           "has_conflicts": true,
           "ci_status": "success",

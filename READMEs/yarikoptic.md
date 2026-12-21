@@ -1,16 +1,16 @@
 # PRs by yarikoptic
 
-*Last updated: 2026-12-21 13:54 UTC*
+*Last updated: 2026-12-21 23:58 UTC*
 
 [< Back to Dashboard](../README.md)
 
 ## Summary
 
 - **[Draft](yarikoptic/draft.md)**: 13 PRs
-- **[Open](yarikoptic/open.md)**: 232 PRs
+- **[Open](yarikoptic/open.md)**: 233 PRs
 - **[Merged](yarikoptic/merged.md)**: 549 PRs
 - **[Closed](yarikoptic/closed.md)**: 202 PRs
-- **Total**: 996 PRs
+- **Total**: 997 PRs
 
 ## Needs Your Response
 
@@ -32,6 +32,8 @@ This is indeed a typo that I made when I created the model's field `...
   > Very interesting.
 It would be a great way to improve the website. I'll try to find some time to apply this, but probably needs to be applied by bulk of files, progressively.
 Thanks!
+- [McNamara84/ernie#1718](https://github.com/McNamara84/ernie/pull/1718): Add codespell support with configuration and fixes (*waiting 0 days*) 
+  > Thx! I will have a look at this soon.
 - [pcodec/pcodec#439](https://github.com/pcodec/pcodec/pull/439): Add codespell support with configuration and fixes (*waiting 0 days*) 
   > Happy to fix these 3 typos, but I'm leaning negative on adding codespell as a regular check. I'm worried its recall would be low (since it uses a list of disallowed words). An allowlist of 2 elements ...
 - [ietf-wg-jsonpath/draft-ietf-jsonpath-base#517](https://github.com/ietf-wg-jsonpath/draft-ietf-jsonpath-base/pull/517): Add codespell config, workflow to avoid adding typos. Fixed few typos still found (*waiting 98 days*) [CI pending]

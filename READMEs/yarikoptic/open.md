@@ -1,13 +1,15 @@
 # Open PRs by yarikoptic
 
-*Last updated: 2026-12-19 16:19 UTC*
+*Last updated: 2026-12-21 23:58 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
-**Total**: 232 PRs
+**Total**: 233 PRs
 
 | Repository | PR | Title | Tool | Created | Files | Comments | Response | CI | Conflicts | Automation | Last Comment |
 |------------|----|----|------|---------|-------|----------|----------|----|-----------|-----------| --------------|
+| [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) | [#6957](https://github.com/hedgedoc/hedgedoc/pull/6957) | Add codespell support with configurat... | codespell | 2026-11-21 | 23 | 1 (0) | Maintainer | CI:OK | Yes | codespell-config, github-actions | - |
+| [McNamara84/ernie](https://github.com/McNamara84/ernie) | [#1718](https://github.com/McNamara84/ernie/pull/1718) | Add codespell support with configurat... | codespell | 2026-12-21 | 10 | 1 (1) | You (0d) | CI:OK Main:OK | - | codespell-config, github-actions | Thx! I will have a look at this soon. |
 | [pcodec/pcodec](https://github.com/pcodec/pcodec) | [#439](https://github.com/pcodec/pcodec/pull/439) | Add codespell support with configurat... | codespell | 2026-12-18 | 4 | 1 (1) | You (0d) | CI:OK | - | codespell-config, github-actions | Happy to fix these 3 typos, but I'm leaning neg... |
 | [ibm-foundation/AssetOpsBench](https://github.com/ibm-foundation/AssetOpsBench) | [#812](https://github.com/ibm-foundation/AssetOpsBench/pull/812) | chore: add codespell configuration, C... | codespell | 2026-12-17 | 7 | 0 (0) | No response | CI:... | - | github-actions, pre-commit | - |
 | [NAU-CCL/neurolight-workbench](https://github.com/NAU-CCL/neurolight-workbench) | [#160](https://github.com/NAU-CCL/neurolight-workbench/pull/160) | Add codespell support with configurat... | codespell | 2026-12-16 | 4 | 0 (0) | No response | CI:... | - | github-actions | - |
@@ -28,7 +30,6 @@
 | [mlcommons/medperf](https://github.com/mlcommons/medperf) | [#714](https://github.com/mlcommons/medperf/pull/714) | Add codespell support with configurat... | codespell | 2026-11-23 | 65 | 3 (0) | Maintainer | CI:FAIL | - | codespell-config, github-actions | - |
 | [PelicanPlatform/pelican](https://github.com/PelicanPlatform/pelican) | [#4003](https://github.com/PelicanPlatform/pelican/pull/4003) | Add codespell support with configurat... | codespell | 2026-11-23 | 17 | 0 (0) | No response | CI:... | - | codespell-config, github-actions, pre-commit | - |
 | [harbor-framework/adapters](https://github.com/harbor-framework/adapters) | [#131](https://github.com/harbor-framework/adapters/pull/131) | Add codespell support with configurat... | codespell | 2026-11-21 | 16 | 0 (0) | No response | CI:... | - | codespell-config, github-actions | - |
-| [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) | [#6957](https://github.com/hedgedoc/hedgedoc/pull/6957) | Add codespell support with configurat... | codespell | 2026-11-21 | 23 | 0 (0) | No response | CI:OK | Yes | codespell-config, github-actions | - |
 | [cel-expr/cel-spec](https://github.com/cel-expr/cel-spec) | [#541](https://github.com/cel-expr/cel-spec/pull/541) | Add codespell support with configurat... | codespell | 2026-11-05 | 7 | 1 (0) | Maintainer | CI:FAIL | Yes | codespell-config, github-actions | - |
 | [jpanther/congo](https://github.com/jpanther/congo) | [#1155](https://github.com/jpanther/congo/pull/1155) | Add codespell support with configurat... | codespell | 2026-03-05 | 9 | 5 (0) | Maintainer | CI:... | Yes | codespell-config, github-actions | - |
 | [citation-file-format/cffconvert](https://github.com/citation-file-format/cffconvert) | [#425](https://github.com/citation-file-format/cffconvert/pull/425) | Add codespell support with configurat... | codespell | 2026-10-03 | 6 | 1 (0) | Maintainer | CI:FAIL | - | github-actions, pre-commit | - |

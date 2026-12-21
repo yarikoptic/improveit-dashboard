@@ -1,12 +1,12 @@
 # Insufficient Data Repositories
 
-*Last updated: 2026-12-19 16:19 UTC*
+*Last updated: 2026-12-21 23:58 UTC*
 
 [< Back to Dashboard](../../README.md)
 
 **Category**: Insufficient Data
 **Description**: Not enough PRs to categorize reliably
-**Count**: 913 repositories
+**Count**: 914 repositories
 
 ## Repositories
 
@@ -522,6 +522,7 @@
 | [MathOnco/valis](https://github.com/MathOnco/valis) | 1 | 0 | 0 | - | - |
 | [mathworks/MATLAB-support-for-Zarr-files](https://github.com/mathworks/MATLAB-support-for-Zarr-files) | 1 | 1 | 0 | 100% | 18h |
 | [mcandre/unmake](https://github.com/mcandre/unmake) | 1 | 0 | 1 | 0% | 53.9d |
+| [McNamara84/ernie](https://github.com/McNamara84/ernie) | 1 | 0 | 0 | - | 0h |
 | [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) | 1 | 0 | 1 | 0% | 20h |
 | [MEDFormat/MEDC](https://github.com/MEDFormat/MEDC) | 1 | 0 | 0 | - | - |
 | [melissawm/open-source-ai-contribution-policies](https://github.com/melissawm/open-source-ai-contribution-policies) | 1 | 1 | 0 | 100% | - |
@@ -930,6 +931,8 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) | [#6957](https://github.com/hedgedoc/hedgedoc/pull/6957) | open | codespell | - | - |
+| [McNamara84/ernie](https://github.com/McNamara84/ernie) | [#1718](https://github.com/McNamara84/ernie/pull/1718) | open | codespell | 0h | Thx! I will have a look at this soon. |
 | [pcodec/pcodec](https://github.com/pcodec/pcodec) | [#439](https://github.com/pcodec/pcodec/pull/439) | open | codespell | 1.0d | Happy to fix these 3 typos, but I'm l... |
 | [clevinson/litschema](https://github.com/clevinson/litschema) | [#50](https://github.com/clevinson/litschema/pull/50) | merged | codespell | 15.1d | Thanks! |
 | [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | [#1411](https://github.com/khoj-ai/khoj/pull/1411) | merged | codespell | - | - |
@@ -966,7 +969,6 @@
 | [PelicanPlatform/pelican](https://github.com/PelicanPlatform/pelican) | [#4003](https://github.com/PelicanPlatform/pelican/pull/4003) | open | codespell | - | - |
 | [v4l2loopback/v4l2loopback](https://github.com/v4l2loopback/v4l2loopback) | [#650](https://github.com/v4l2loopback/v4l2loopback/pull/650) | merged | codespell | - | - |
 | [harbor-framework/adapters](https://github.com/harbor-framework/adapters) | [#131](https://github.com/harbor-framework/adapters/pull/131) | open | codespell | - | - |
-| [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) | [#6957](https://github.com/hedgedoc/hedgedoc/pull/6957) | open | codespell | - | - |
 | [harbor-framework/harbor](https://github.com/harbor-framework/harbor) | [#2731](https://github.com/harbor-framework/harbor/pull/2731) | closed | codespell | 53.3d | Thanks for the contribution! Harbor h... |
 | [gbook/squirrel](https://github.com/gbook/squirrel) | [#2](https://github.com/gbook/squirrel/pull/2) | closed | codespell | - | - |
 | [zenodo/zenodo-rdm](https://github.com/zenodo/zenodo-rdm) | [#1237](https://github.com/zenodo/zenodo-rdm/pull/1237) | draft | codespell | 430.9d | I don't think we should run a CI just... |
@@ -979,7 +981,6 @@
 | [open-retina/open-retina](https://github.com/open-retina/open-retina) | [#155](https://github.com/open-retina/open-retina/pull/155) | closed | codespell | 415.8d | @yarikoptic thanks for raising this P... |
 | [planetmarshall/pillow-jpls](https://github.com/planetmarshall/pillow-jpls) | [#18](https://github.com/planetmarshall/pillow-jpls/pull/18) | closed | codespell | - | - |
 | [facebookincubator/submitit](https://github.com/facebookincubator/submitit) | [#1815](https://github.com/facebookincubator/submitit/pull/1815) | merged | codespell | 205.2d | Thanks @yarikoptic, and sorry for the... |
-| [datalab-to/marker](https://github.com/datalab-to/marker) | [#961](https://github.com/datalab-to/marker/pull/961) | closed | codespell | 316.8d | Thanks for contributing to Marker! Cl... |
 
-*Showing 50 of 913 PRs*
+*Showing 50 of 914 PRs*
 
