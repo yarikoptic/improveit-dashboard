@@ -1,6 +1,6 @@
 # PRs by yarikoptic
 
-*Last updated: 2026-12-22 13:16 UTC*
+*Last updated: 2026-12-22 22:41 UTC*
 
 [< Back to Dashboard](../README.md)
 
@@ -32,7 +32,7 @@ This is indeed a typo that I made when I created the model's field `...
   > Very interesting.
 It would be a great way to improve the website. I'll try to find some time to apply this, but probably needs to be applied by bulk of files, progressively.
 Thanks!
-- [McNamara84/ernie#1718](https://github.com/McNamara84/ernie/pull/1718): Add codespell support with configuration and fixes (*waiting 0 days*) 
+- [McNamara84/ernie#1718](https://github.com/McNamara84/ernie/pull/1718): Add codespell support with configuration and fixes (*waiting 1 days*) 
   > Thx! I will have a look at this soon.
 - [pcodec/pcodec#439](https://github.com/pcodec/pcodec/pull/439): Add codespell support with configuration and fixes (*waiting 0 days*) 
   > Happy to fix these 3 typos, but I'm leaning negative on adding codespell as a regular check. I'm worried its recall would be low (since it uses a list of disallowed words). An allowlist of 2 elements ...

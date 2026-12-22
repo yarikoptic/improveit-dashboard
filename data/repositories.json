@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": "1.0",
-    "last_updated": "2026-12-22T13:16:15.490205Z",
+    "last_updated": "2026-12-22T22:41:31.296951Z",
     "last_run": {
-      "started_at": "2026-12-22T13:13:07.745682+00:00",
-      "completed_at": "2026-12-22T13:16:15.490064+00:00",
+      "started_at": "2026-12-22T22:38:21.627100+00:00",
+      "completed_at": "2026-12-22T22:41:31.296817+00:00",
       "mode": "normal",
       "new_repositories": 0,
       "new_prs": 0,
@@ -13,9 +13,9 @@
       "newly_closed_prs": 0,
       "total_processed": 2,
       "api_calls_made": 20,
-      "rate_limit_remaining": 4982,
+      "rate_limit_remaining": 4987,
       "errors": [],
-      "search_cutoff": "2026-12-22T13:13:07.745682+00:00"
+      "search_cutoff": "2026-12-22T22:38:21.627100+00:00"
     }
   },
   "repositories": {
@@ -9515,7 +9515,7 @@
       "full_name": "McNamara84/ernie",
       "url": "https://github.com/McNamara84/ernie",
       "accessible": true,
-      "last_checked_at": "2026-12-22T13:16:13.272998+00:00",
+      "last_checked_at": "2026-12-22T22:41:29.081345+00:00",
       "repository_updated_at": null,
       "codespell_prs": [
         1718
@@ -9556,10 +9556,10 @@
           "last_comment_is_maintainer": true,
           "last_maintainer_comment_at": "2026-12-21T17:25:40+00:00",
           "time_to_first_response_hours": 0.4236111111111111,
-          "days_awaiting_submitter": 0,
+          "days_awaiting_submitter": 1,
           "response_status": "awaiting_submitter",
-          "etag": "\"4bd0b916fb64594e833d7987b5712c09c74cd8649e5ff1f3d30ba5e775ea7dbf\"",
-          "last_fetched_at": "2026-12-22T13:16:13.272998+00:00",
+          "etag": "\"26804993a6b341092b28913bc868d4696dc9064a3d98fed0056026bca8a777ef\"",
+          "last_fetched_at": "2026-12-22T22:41:29.081345+00:00",
           "last_developer_comment_body": "Thx! I will have a look at this soon.",
           "has_conflicts": false,
           "ci_status": "success",
@@ -44366,7 +44366,7 @@
       "full_name": "hedgedoc/hedgedoc",
       "url": "https://github.com/hedgedoc/hedgedoc",
       "accessible": true,
-      "last_checked_at": "2026-12-22T13:16:10.716952+00:00",
+      "last_checked_at": "2026-12-22T22:41:25.737097+00:00",
       "repository_updated_at": null,
       "codespell_prs": [
         6957
@@ -44409,8 +44409,8 @@
           "time_to_first_response_hours": null,
           "days_awaiting_submitter": null,
           "response_status": "awaiting_maintainer",
-          "etag": "\"83644bcd7a7738ce462c7dc91536cae70b9ca674ed5836c0bb85b82338ee58e2\"",
-          "last_fetched_at": "2026-12-22T13:16:10.716952+00:00",
+          "etag": "\"d8dc4e071e927ff4dd4fb04188e3e9a5baccbefa1d9bb1264f7ae22001c195cf\"",
+          "last_fetched_at": "2026-12-22T22:41:25.737097+00:00",
           "last_developer_comment_body": null,
           "has_conflicts": true,
           "ci_status": "success",
