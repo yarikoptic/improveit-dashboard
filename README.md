@@ -4,12 +4,12 @@ Tracking improveit tool PRs (codespell, shellcheck) across GitHub repositories.
 
 ## Summary
 
-*Last updated: 2026-12-21 23:58 UTC*
+*Last updated: 2026-12-23 12:56 UTC*
 
-- **Repositories tracked**: 1116
-- **Total PRs**: 1559
+- **Repositories tracked**: 1117
+- **Total PRs**: 1560
 - **Merged**: 997
-- **Open**: 254
+- **Open**: 255
 
 ## Contributors
 
@@ -17,7 +17,7 @@ Tracking improveit tool PRs (codespell, shellcheck) across GitHub repositories.
 |------|-------|-------|------|--------|--------|
 | [DimitriPapadopoulos](https://github.com/DimitriPapadopoulos) | [549](READMEs/DimitriPapadopoulos.md) | 0 | [21](READMEs/DimitriPapadopoulos/open.md) | [435](READMEs/DimitriPapadopoulos/merged.md) | [93](READMEs/DimitriPapadopoulos/closed.md) |
 | [hartwork](https://github.com/hartwork) | [13](READMEs/hartwork.md) | 0 | 0 | [13](READMEs/hartwork/merged.md) | 0 |
-| [yarikoptic](https://github.com/yarikoptic) | [997](READMEs/yarikoptic.md) | [13](READMEs/yarikoptic/draft.md) | [233](READMEs/yarikoptic/open.md) | [549](READMEs/yarikoptic/merged.md) | [202](READMEs/yarikoptic/closed.md) |
+| [yarikoptic](https://github.com/yarikoptic) | [998](READMEs/yarikoptic.md) | [13](READMEs/yarikoptic/draft.md) | [234](READMEs/yarikoptic/open.md) | [549](READMEs/yarikoptic/merged.md) | [202](READMEs/yarikoptic/closed.md) |
 
 ## Repository Responsiveness
 
@@ -31,7 +31,7 @@ acceptance rate (percentage of PRs merged vs closed without merge).
 | Selective | [112](Summaries/responsiveness/selective.md) | Moderate response time, reviews carefully before accepting |
 | Unresponsive | [22](Summaries/responsiveness/unresponsive.md) | Slow or no response (>7 days average) |
 | Hostile | [3](Summaries/responsiveness/hostile.md) | Quick rejection without engagement |
-| Insufficient Data | [914](Summaries/responsiveness/insufficient_data.md) | Not enough PRs to categorize reliably |
+| Insufficient Data | [915](Summaries/responsiveness/insufficient_data.md) | Not enough PRs to categorize reliably |
 
 ---
 

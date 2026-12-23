@@ -1,21 +1,21 @@
 {
   "meta": {
     "version": "1.0",
-    "last_updated": "2026-12-23T04:08:54.178118Z",
+    "last_updated": "2026-12-23T12:56:50.276539Z",
     "last_run": {
-      "started_at": "2026-12-23T04:05:51.254379+00:00",
-      "completed_at": "2026-12-23T04:08:54.178000+00:00",
+      "started_at": "2026-12-23T12:53:45.705479+00:00",
+      "completed_at": "2026-12-23T12:56:50.276413+00:00",
       "mode": "normal",
-      "new_repositories": 0,
-      "new_prs": 0,
+      "new_repositories": 1,
+      "new_prs": 1,
       "updated_prs": 0,
       "newly_merged_prs": 0,
       "newly_closed_prs": 0,
-      "total_processed": 0,
-      "api_calls_made": 3,
-      "rate_limit_remaining": 29,
+      "total_processed": 1,
+      "api_calls_made": 12,
+      "rate_limit_remaining": 4986,
       "errors": [],
-      "search_cutoff": "2026-12-23T04:05:51.254379+00:00"
+      "search_cutoff": "2026-12-23T12:53:45.705479+00:00"
     }
   },
   "repositories": {
@@ -63039,6 +63039,64 @@
           "main_branch_ci": null,
           "codespell_workflow_ci": null,
           "closed_by": "bolinfest"
+        }
+      }
+    },
+    "openatx/uiautomator2": {
+      "owner": "openatx",
+      "name": "uiautomator2",
+      "platform": "github",
+      "full_name": "openatx/uiautomator2",
+      "url": "https://github.com/openatx/uiautomator2",
+      "accessible": true,
+      "last_checked_at": "2026-12-23T12:56:48.465713+00:00",
+      "repository_updated_at": null,
+      "codespell_prs": [
+        1276
+      ],
+      "shellcheck_prs": [],
+      "other_prs": [],
+      "avg_time_to_first_response_hours": 0.0030555555555555557,
+      "pr_acceptance_rate": 0.0,
+      "avg_engagement_level": 5.0,
+      "behavior_category": "insufficient_data",
+      "prs": {
+        "1276": {
+          "number": 1276,
+          "repository": "openatx/uiautomator2",
+          "platform": "github",
+          "url": "https://github.com/openatx/uiautomator2/pull/1276",
+          "tool": "codespell",
+          "title": "Add codespell support with configuration and fixes",
+          "author": "yarikoptic",
+          "created_at": "2026-12-23T06:11:32+00:00",
+          "updated_at": "2026-12-23T07:00:32+00:00",
+          "merged_at": null,
+          "closed_at": null,
+          "status": "open",
+          "analysis_status": "analyzed",
+          "commit_count": 7,
+          "files_changed": 21,
+          "automation_types": [],
+          "adoption_level": "typo_fixes",
+          "total_comments": 5,
+          "submitter_comments": 0,
+          "maintainer_comments": 4,
+          "bot_comments": 1,
+          "last_comment_author": "codeskyblue-agent",
+          "last_comment_is_maintainer": true,
+          "last_maintainer_comment_at": "2026-12-23T07:00:32+00:00",
+          "time_to_first_response_hours": 0.0030555555555555557,
+          "days_awaiting_submitter": 0,
+          "response_status": "awaiting_submitter",
+          "etag": "\"2057d017874d5011021d25a44018988053aa52fb99cb2806b71a30b6dc069c86\"",
+          "last_fetched_at": "2026-12-23T12:56:48.465713+00:00",
+          "last_developer_comment_body": "### 🤖 Review posted\n\nAdd 👍 to this comment to accept the findings; I will fix the PR, run the tests and merge it once the checks pass. Close the PR before it merges to stop that.\n\n<!-- issuekiller:agent -->",
+          "has_conflicts": false,
+          "ci_status": "pending",
+          "main_branch_ci": "success",
+          "codespell_workflow_ci": null,
+          "closed_by": null
         }
       }
     },

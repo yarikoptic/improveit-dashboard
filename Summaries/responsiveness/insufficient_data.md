@@ -1,12 +1,12 @@
 # Insufficient Data Repositories
 
-*Last updated: 2026-12-21 23:58 UTC*
+*Last updated: 2026-12-23 12:56 UTC*
 
 [< Back to Dashboard](../../README.md)
 
 **Category**: Insufficient Data
 **Description**: Not enough PRs to categorize reliably
-**Count**: 914 repositories
+**Count**: 915 repositories
 
 ## Repositories
 
@@ -656,6 +656,7 @@
 | [open-retina/open-retina](https://github.com/open-retina/open-retina) | 1 | 0 | 1 | 0% | 415.8d |
 | [open-webui/docs](https://github.com/open-webui/docs) | 1 | 0 | 1 | 0% | - |
 | [openai/codex](https://github.com/openai/codex) | 1 | 1 | 0 | 100% | 1.9d |
+| [openatx/uiautomator2](https://github.com/openatx/uiautomator2) | 1 | 0 | 0 | - | 0h |
 | [opencitations/website](https://github.com/opencitations/website) | 1 | 0 | 0 | - | - |
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 1 | 0 | 1 | 0% | 6.4d |
 | [OpenMAO/OpenMAO](https://github.com/OpenMAO/OpenMAO) | 1 | 0 | 0 | - | - |
@@ -931,6 +932,7 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [openatx/uiautomator2](https://github.com/openatx/uiautomator2) | [#1276](https://github.com/openatx/uiautomator2/pull/1276) | open | codespell | 0h | ### 🤖 Review posted Add 👍 to this com... |
 | [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) | [#6957](https://github.com/hedgedoc/hedgedoc/pull/6957) | open | codespell | - | - |
 | [McNamara84/ernie](https://github.com/McNamara84/ernie) | [#1718](https://github.com/McNamara84/ernie/pull/1718) | open | codespell | 0h | Thx! I will have a look at this soon. |
 | [pcodec/pcodec](https://github.com/pcodec/pcodec) | [#439](https://github.com/pcodec/pcodec/pull/439) | open | codespell | 1.0d | Happy to fix these 3 typos, but I'm l... |
@@ -980,7 +982,6 @@
 | [cel-expr/cel-spec](https://github.com/cel-expr/cel-spec) | [#541](https://github.com/cel-expr/cel-spec/pull/541) | open | codespell | - | - |
 | [open-retina/open-retina](https://github.com/open-retina/open-retina) | [#155](https://github.com/open-retina/open-retina/pull/155) | closed | codespell | 415.8d | @yarikoptic thanks for raising this P... |
 | [planetmarshall/pillow-jpls](https://github.com/planetmarshall/pillow-jpls) | [#18](https://github.com/planetmarshall/pillow-jpls/pull/18) | closed | codespell | - | - |
-| [facebookincubator/submitit](https://github.com/facebookincubator/submitit) | [#1815](https://github.com/facebookincubator/submitit/pull/1815) | merged | codespell | 205.2d | Thanks @yarikoptic, and sorry for the... |
 
-*Showing 50 of 914 PRs*
+*Showing 50 of 915 PRs*
 
