@@ -1,6 +1,6 @@
 # Closed PRs by yarikoptic
 
-*Last updated: 2026-12-18 22:09 UTC*
+*Last updated: 2026-12-23 22:28 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
@@ -8,8 +8,9 @@
 
 | Repository | PR | Title | Tool | Created | Closed | Closed By | Files | Last Comment |
 |------------|----|----|------|---------|--------|----------|-------|--------------|
-| [NAU-CCL/Epymorph](https://github.com/NAU-CCL/Epymorph) | [#333](https://github.com/NAU-CCL/Epymorph/pull/333) | Add codespell support with configurat... | codespell | 2026-12-16 | 2026-12-16 | - | 22 | Hello, and thanks for the PR. I think adopting ... |
+| [PyAV-Org/PyAV](https://github.com/PyAV-Org/PyAV) | [#2201](https://github.com/PyAV-Org/PyAV/pull/2201) | Add codespell support with configurat... | codespell | 2026-03-16 | 2026-03-16 | - | 4 | See #2202 |
 | [boyter/lc](https://github.com/boyter/lc) | [#53](https://github.com/boyter/lc/pull/53) | Add codespell support with configurat... | codespell | 2026-10-20 | 2026-12-13 | - | 8 | Thank you, and sorry it sat so long. 2.0 replac... |
+| [NAU-CCL/Epymorph](https://github.com/NAU-CCL/Epymorph) | [#333](https://github.com/NAU-CCL/Epymorph/pull/333) | Add codespell support with configurat... | codespell | 2026-12-16 | 2026-12-16 | - | 22 | Hello, and thanks for the PR. I think adopting ... |
 | [fradav/quarto-revealjs-animate](https://github.com/fradav/quarto-revealjs-animate) | [#4](https://github.com/fradav/quarto-revealjs-animate/pull/4) | Add codespell support (config, workfl... | codespell | 2025-02-17 | 2026-12-12 | - | 3 | Out of scope, but thanks for the typo. |
 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | [#10683](https://github.com/mlflow/mlflow/pull/10683) | Add codespell support and make it fix... | codespell | 2023-12-13 | 2026-12-12 | - | 109 | - |
 | [EpicGames/lore](https://github.com/EpicGames/lore) | [#68](https://github.com/EpicGames/lore/pull/68) | docs: Tune codespell config and fix t... | codespell | 2026-06-24 | 2026-12-08 | - | 11 | Thanks @duncangrist and @mjansson. I rebased on... |
@@ -72,7 +73,6 @@
 | [authelia/authelia](https://github.com/authelia/authelia) | [#11607](https://github.com/authelia/authelia/pull/11607) | Add codespell support with configurat... | codespell | 2026-04-01 | 2026-04-01 | - | 19 | Given the need for updates upstream in our CI n... |
 | [readthedocs/common](https://github.com/readthedocs/common) | [#212](https://github.com/readthedocs/common/pull/212) | Pre-commit configuration for codespell | codespell | 2024-03-08 | 2026-04-01 | - | 1 | - |
 | [cmd-ntrf/jupyter-lmod](https://github.com/cmd-ntrf/jupyter-lmod) | [#84](https://github.com/cmd-ntrf/jupyter-lmod/pull/84) | Add codespell support (config, workfl... | codespell | 2025-06-21 | 2026-03-27 | - | 5 | - |
-| [PyAV-Org/PyAV](https://github.com/PyAV-Org/PyAV) | [#2201](https://github.com/PyAV-Org/PyAV/pull/2201) | Add codespell support with configurat... | codespell | 2026-03-16 | 2026-03-16 | - | 4 | See #2202 |
 | [Old-Man-Programmer/tree](https://github.com/Old-Man-Programmer/tree) | [#27](https://github.com/Old-Man-Programmer/tree/pull/27) | chore: add codespell support (config,... | codespell | 2026-01-12 | 2026-03-16 | - | 3 | I appreciate the effort, but I don't really use... |
 | [chaoss/grimoirelab](https://github.com/chaoss/grimoirelab) | [#830](https://github.com/chaoss/grimoirelab/pull/830) | Add codespell support with configurat... | codespell | 2026-03-13 | 2026-03-13 | - | 27 | Thanks but we aren't interested on adding this ... |
 | [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) | [#546](https://github.com/a2ui-project/a2ui/pull/546) | chore: add codespell support (config,... | codespell | 2026-01-25 | 2026-03-11 | - | 8 | Closing — this has gone stale with merge confli... |
