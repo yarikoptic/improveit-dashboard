@@ -1,6 +1,6 @@
 # PRs by yarikoptic
 
-*Last updated: 2026-12-23 22:28 UTC*
+*Last updated: 2026-12-24 04:15 UTC*
 
 [< Back to Dashboard](../README.md)
 
@@ -8,9 +8,9 @@
 
 - **[Draft](yarikoptic/draft.md)**: 13 PRs
 - **[Open](yarikoptic/open.md)**: 234 PRs
-- **[Merged](yarikoptic/merged.md)**: 549 PRs
+- **[Merged](yarikoptic/merged.md)**: 550 PRs
 - **[Closed](yarikoptic/closed.md)**: 202 PRs
-- **Total**: 998 PRs
+- **Total**: 999 PRs
 
 ## Needs Your Response
 
@@ -32,12 +32,6 @@ This is indeed a typo that I made when I created the model's field `...
   > Very interesting.
 It would be a great way to improve the website. I'll try to find some time to apply this, but probably needs to be applied by bulk of files, progressively.
 Thanks!
-- [openatx/uiautomator2#1276](https://github.com/openatx/uiautomator2/pull/1276): Add codespell support with configuration and fixes (*waiting 0 days*) [CI pending]
-  > ### 🤖 Review posted
-
-Add 👍 to this comment to accept the findings; I will fix the PR, run the tests and merge it once the checks pass. Close the PR before it merges to stop that.
-
-<!-- issuekiller:age...
 - [McNamara84/ernie#1718](https://github.com/McNamara84/ernie/pull/1718): Add codespell support with configuration and fixes (*waiting 1 days*) 
   > Thx! I will have a look at this soon.
 - [pcodec/pcodec#439](https://github.com/pcodec/pcodec/pull/439): Add codespell support with configuration and fixes (*waiting 0 days*) 
