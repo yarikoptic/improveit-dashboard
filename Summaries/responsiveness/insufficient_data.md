@@ -1,12 +1,12 @@
 # Insufficient Data Repositories
 
-*Last updated: 2026-12-24 04:15 UTC*
+*Last updated: 2026-12-26 12:11 UTC*
 
 [< Back to Dashboard](../../README.md)
 
 **Category**: Insufficient Data
 **Description**: Not enough PRs to categorize reliably
-**Count**: 916 repositories
+**Count**: 917 repositories
 
 ## Repositories
 
@@ -761,6 +761,7 @@
 | [pyinfra-dev/pyinfra](https://github.com/pyinfra-dev/pyinfra) | 1 | 0 | 1 | 0% | 302.8d |
 | [pyinvoke/invoke](https://github.com/pyinvoke/invoke) | 1 | 0 | 0 | - | - |
 | [pyiron/pysqa](https://github.com/pyiron/pysqa) | 1 | 0 | 1 | 0% | - |
+| [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | 1 | 0 | 0 | - | - |
 | [pyout/pyout](https://github.com/pyout/pyout) | 1 | 1 | 0 | 100% | - |
 | [pypa/abi3audit](https://github.com/pypa/abi3audit) | 1 | 1 | 0 | 100% | - |
 | [pypa/distutils](https://github.com/pypa/distutils) | 1 | 1 | 0 | 100% | - |
@@ -933,6 +934,7 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | [#5390](https://github.com/pymupdf/PyMuPDF/pull/5390) | open | codespell | - | - |
 | [hargata/lubelog](https://github.com/hargata/lubelog) | [#1534](https://github.com/hargata/lubelog/pull/1534) | open | codespell | - | - |
 | [openatx/uiautomator2](https://github.com/openatx/uiautomator2) | [#1276](https://github.com/openatx/uiautomator2/pull/1276) | merged | codespell | 0h | thx |
 | [PyAV-Org/PyAV](https://github.com/PyAV-Org/PyAV) | [#2201](https://github.com/PyAV-Org/PyAV/pull/2201) | closed | codespell | 4h | See #2202 |
@@ -982,7 +984,6 @@
 | [postmanlabs/httpbin](https://github.com/postmanlabs/httpbin) | [#695](https://github.com/postmanlabs/httpbin/pull/695) | closed | codespell | 1362.2d | Thank you. This duplicates #580, whic... |
 | [Leaflet/Leaflet](https://github.com/Leaflet/Leaflet) | [#10021](https://github.com/Leaflet/Leaflet/pull/10021) | closed | codespell | 323.7d | Thanks and apologies for not respondi... |
 | [rave-ieeg/ravecore](https://github.com/rave-ieeg/ravecore) | [#2](https://github.com/rave-ieeg/ravecore/pull/2) | closed | codespell | 76.7d | Thanks for proposing the PR! Currentl... |
-| [cel-expr/cel-spec](https://github.com/cel-expr/cel-spec) | [#541](https://github.com/cel-expr/cel-spec/pull/541) | open | codespell | - | - |
 
-*Showing 50 of 916 PRs*
+*Showing 50 of 917 PRs*
 

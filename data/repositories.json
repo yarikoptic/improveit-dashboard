@@ -1,21 +1,21 @@
 {
   "meta": {
     "version": "1.0",
-    "last_updated": "2026-12-26T03:57:09.872951Z",
+    "last_updated": "2026-12-26T12:11:52.235464Z",
     "last_run": {
-      "started_at": "2026-12-26T03:54:05.921570+00:00",
-      "completed_at": "2026-12-26T03:57:09.872859+00:00",
+      "started_at": "2026-12-26T12:08:47.123641+00:00",
+      "completed_at": "2026-12-26T12:11:52.235327+00:00",
       "mode": "normal",
-      "new_repositories": 0,
-      "new_prs": 0,
+      "new_repositories": 1,
+      "new_prs": 1,
       "updated_prs": 0,
       "newly_merged_prs": 0,
       "newly_closed_prs": 0,
-      "total_processed": 0,
-      "api_calls_made": 3,
-      "rate_limit_remaining": 29,
+      "total_processed": 1,
+      "api_calls_made": 11,
+      "rate_limit_remaining": 4990,
       "errors": [],
-      "search_cutoff": "2026-12-26T03:54:05.921570+00:00"
+      "search_cutoff": "2026-12-26T12:08:47.123641+00:00"
     }
   },
   "repositories": {
@@ -70440,6 +70440,66 @@
           "has_conflicts": false,
           "ci_status": null,
           "main_branch_ci": null,
+          "codespell_workflow_ci": null,
+          "closed_by": null
+        }
+      }
+    },
+    "pymupdf/PyMuPDF": {
+      "owner": "pymupdf",
+      "name": "PyMuPDF",
+      "platform": "github",
+      "full_name": "pymupdf/PyMuPDF",
+      "url": "https://github.com/pymupdf/PyMuPDF",
+      "accessible": true,
+      "last_checked_at": "2026-12-26T12:11:50.664004+00:00",
+      "repository_updated_at": null,
+      "codespell_prs": [
+        5390
+      ],
+      "shellcheck_prs": [],
+      "other_prs": [],
+      "avg_time_to_first_response_hours": null,
+      "pr_acceptance_rate": 0.0,
+      "avg_engagement_level": 0.0,
+      "behavior_category": "insufficient_data",
+      "prs": {
+        "5390": {
+          "number": 5390,
+          "repository": "pymupdf/PyMuPDF",
+          "platform": "github",
+          "url": "https://github.com/pymupdf/PyMuPDF/pull/5390",
+          "tool": "codespell",
+          "title": "Add codespell CI workflow and centralize its configuration",
+          "author": "yarikoptic",
+          "created_at": "2026-12-26T05:06:51+00:00",
+          "updated_at": "2026-12-26T07:16:23+00:00",
+          "merged_at": null,
+          "closed_at": null,
+          "status": "open",
+          "analysis_status": "analyzed",
+          "commit_count": 3,
+          "files_changed": 3,
+          "automation_types": [
+            "github-actions"
+          ],
+          "adoption_level": "full_automation",
+          "total_comments": 0,
+          "submitter_comments": 0,
+          "maintainer_comments": 0,
+          "bot_comments": 0,
+          "last_comment_author": null,
+          "last_comment_is_maintainer": false,
+          "last_maintainer_comment_at": null,
+          "time_to_first_response_hours": null,
+          "days_awaiting_submitter": null,
+          "response_status": "no_response",
+          "etag": "\"89be9a10b1e3ead1e4bdd409407e561cbde1e2bedbd87073506f2143fe67cdc1\"",
+          "last_fetched_at": "2026-12-26T12:11:50.664004+00:00",
+          "last_developer_comment_body": null,
+          "has_conflicts": false,
+          "ci_status": "pending",
+          "main_branch_ci": "pending",
           "codespell_workflow_ci": null,
           "closed_by": null
         }
