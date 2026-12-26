@@ -1,6 +1,6 @@
 # Insufficient Data Repositories
 
-*Last updated: 2026-12-26 12:11 UTC*
+*Last updated: 2026-12-26 21:17 UTC*
 
 [< Back to Dashboard](../../README.md)
 
@@ -387,7 +387,7 @@
 | [hakimel/reveal.js](https://github.com/hakimel/reveal.js) | 1 | 1 | 0 | 100% | 354.6d |
 | [harbor-framework/adapters](https://github.com/harbor-framework/adapters) | 1 | 0 | 0 | - | - |
 | [harbor-framework/harbor](https://github.com/harbor-framework/harbor) | 1 | 0 | 1 | 0% | 53.3d |
-| [hargata/lubelog](https://github.com/hargata/lubelog) | 1 | 0 | 0 | - | - |
+| [hargata/lubelog](https://github.com/hargata/lubelog) | 1 | 0 | 1 | 0% | 2.5d |
 | [HarmonizedMRI/PulCeq](https://github.com/HarmonizedMRI/PulCeq) | 1 | 1 | 0 | 100% | 829.0d |
 | [hartwork/fetchcommandwrapper](https://github.com/hartwork/fetchcommandwrapper) | 1 | 1 | 0 | 100% | - |
 | [hartwork/git-delete-merged-branches](https://github.com/hartwork/git-delete-merged-branches) | 1 | 1 | 0 | 100% | 0h |
@@ -934,8 +934,8 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [hargata/lubelog](https://github.com/hargata/lubelog) | [#1534](https://github.com/hargata/lubelog/pull/1534) | closed | codespell | 2.5d | no. |
 | [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | [#5390](https://github.com/pymupdf/PyMuPDF/pull/5390) | open | codespell | - | - |
-| [hargata/lubelog](https://github.com/hargata/lubelog) | [#1534](https://github.com/hargata/lubelog/pull/1534) | open | codespell | - | - |
 | [openatx/uiautomator2](https://github.com/openatx/uiautomator2) | [#1276](https://github.com/openatx/uiautomator2/pull/1276) | merged | codespell | 0h | thx |
 | [PyAV-Org/PyAV](https://github.com/PyAV-Org/PyAV) | [#2201](https://github.com/PyAV-Org/PyAV/pull/2201) | closed | codespell | 4h | See #2202 |
 | [boyter/lc](https://github.com/boyter/lc) | [#53](https://github.com/boyter/lc/pull/53) | closed | codespell | 54.0d | Thank you, and sorry it sat so long. ... |

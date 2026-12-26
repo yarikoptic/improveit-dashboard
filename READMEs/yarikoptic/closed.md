@@ -1,13 +1,14 @@
 # Closed PRs by yarikoptic
 
-*Last updated: 2026-12-23 22:28 UTC*
+*Last updated: 2026-12-26 21:17 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
-**Total**: 202 PRs
+**Total**: 203 PRs
 
 | Repository | PR | Title | Tool | Created | Closed | Closed By | Files | Last Comment |
 |------------|----|----|------|---------|--------|----------|-------|--------------|
+| [hargata/lubelog](https://github.com/hargata/lubelog) | [#1534](https://github.com/hargata/lubelog/pull/1534) | Add codespell support with configurat... | codespell | 2026-12-24 | 2026-12-26 | - | 8 | no. |
 | [PyAV-Org/PyAV](https://github.com/PyAV-Org/PyAV) | [#2201](https://github.com/PyAV-Org/PyAV/pull/2201) | Add codespell support with configurat... | codespell | 2026-03-16 | 2026-03-16 | - | 4 | See #2202 |
 | [boyter/lc](https://github.com/boyter/lc) | [#53](https://github.com/boyter/lc/pull/53) | Add codespell support with configurat... | codespell | 2026-10-20 | 2026-12-13 | - | 8 | Thank you, and sorry it sat so long. 2.0 replac... |
 | [NAU-CCL/Epymorph](https://github.com/NAU-CCL/Epymorph) | [#333](https://github.com/NAU-CCL/Epymorph/pull/333) | Add codespell support with configurat... | codespell | 2026-12-16 | 2026-12-16 | - | 22 | Hello, and thanks for the PR. I think adopting ... |
