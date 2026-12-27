@@ -1,13 +1,14 @@
 # Open PRs by yarikoptic
 
-*Last updated: 2026-12-27 03:36 UTC*
+*Last updated: 2026-12-27 12:25 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
-**Total**: 233 PRs
+**Total**: 234 PRs
 
 | Repository | PR | Title | Tool | Created | Files | Comments | Response | CI | Conflicts | Automation | Last Comment |
 |------------|----|----|------|---------|-------|----------|----------|----|-----------|-----------| --------------|
+| [nipy/nipype](https://github.com/nipy/nipype) | [#3854](https://github.com/nipy/nipype/pull/3854) | STY: codespell - check hidden files, ... | codespell | 2026-12-27 | 5 | 1 (0) | Maintainer | CI:OK Main:OK | - | codespell-config | - |
 | [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | [#5390](https://github.com/pymupdf/PyMuPDF/pull/5390) | Add codespell CI workflow and central... | codespell | 2026-12-26 | 3 | 0 (0) | No response | CI:... | - | github-actions | - |
 | [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) | [#6957](https://github.com/hedgedoc/hedgedoc/pull/6957) | Add codespell support with configurat... | codespell | 2026-11-21 | 23 | 1 (0) | Maintainer | CI:OK | Yes | codespell-config, github-actions | - |
 | [McNamara84/ernie](https://github.com/McNamara84/ernie) | [#1718](https://github.com/McNamara84/ernie/pull/1718) | Add codespell support with configurat... | codespell | 2026-12-21 | 10 | 1 (1) | You (1d) | CI:OK Main:OK | - | codespell-config, github-actions | Thx! I will have a look at this soon. |

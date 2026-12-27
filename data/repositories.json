@@ -1,21 +1,21 @@
 {
   "meta": {
     "version": "1.0",
-    "last_updated": "2026-12-27T03:36:34.473324Z",
+    "last_updated": "2026-12-27T12:25:58.905746Z",
     "last_run": {
-      "started_at": "2026-12-27T03:33:27.316468+00:00",
-      "completed_at": "2026-12-27T03:36:34.473174+00:00",
+      "started_at": "2026-12-27T12:22:48.138380+00:00",
+      "completed_at": "2026-12-27T12:25:58.905612+00:00",
       "mode": "normal",
       "new_repositories": 0,
-      "new_prs": 0,
+      "new_prs": 1,
       "updated_prs": 3,
       "newly_merged_prs": 0,
-      "newly_closed_prs": 1,
-      "total_processed": 3,
-      "api_calls_made": 17,
-      "rate_limit_remaining": 4990,
+      "newly_closed_prs": 0,
+      "total_processed": 4,
+      "api_calls_made": 26,
+      "rate_limit_remaining": 4979,
       "errors": [],
-      "search_cutoff": "2026-12-27T03:33:27.316468+00:00"
+      "search_cutoff": "2026-12-27T12:22:48.138380+00:00"
     }
   },
   "repositories": {
@@ -30335,7 +30335,7 @@
       "full_name": "cruft/cruft",
       "url": "https://github.com/cruft/cruft",
       "accessible": true,
-      "last_checked_at": "2026-12-27T03:36:33.873480+00:00",
+      "last_checked_at": "2026-12-27T12:25:54.798593+00:00",
       "repository_updated_at": null,
       "codespell_prs": [
         336
@@ -30377,8 +30377,8 @@
           "time_to_first_response_hours": null,
           "days_awaiting_submitter": null,
           "response_status": "no_response",
-          "etag": "\"a7f17cd0b80195f3ef67b691a5a00facdd4d268075bcc830885963b20d2b4ae1\"",
-          "last_fetched_at": "2026-12-27T03:36:33.873480+00:00",
+          "etag": "\"8c7ca5a180a3868f6c17c53b24f08f13b7161de3c5ffb43d9e5cb65c0c18b35e\"",
+          "last_fetched_at": "2026-12-27T12:25:54.798593+00:00",
           "last_developer_comment_body": null,
           "has_conflicts": false,
           "ci_status": null,
@@ -43536,7 +43536,7 @@
       "full_name": "hargata/lubelog",
       "url": "https://github.com/hargata/lubelog",
       "accessible": true,
-      "last_checked_at": "2026-12-27T03:36:30.823511+00:00",
+      "last_checked_at": "2026-12-27T12:25:55.946513+00:00",
       "repository_updated_at": null,
       "codespell_prs": [
         1534
@@ -43579,8 +43579,8 @@
           "time_to_first_response_hours": 59.60805555555555,
           "days_awaiting_submitter": 0,
           "response_status": "awaiting_submitter",
-          "etag": "\"4fb1fe89745be5147992d5f96184a6b3c3c3b0909a940612ee5ddd13fb1d0ece\"",
-          "last_fetched_at": "2026-12-27T03:36:30.823511+00:00",
+          "etag": "\"8e59c55497740bd6e92714d417fe26dc217d31122f8551a4d629d4e2b527efca\"",
+          "last_fetched_at": "2026-12-27T12:25:55.946513+00:00",
           "last_developer_comment_body": "no.",
           "has_conflicts": false,
           "ci_status": null,
@@ -59732,21 +59732,22 @@
       "full_name": "nipy/nipype",
       "url": "https://github.com/nipy/nipype",
       "accessible": true,
-      "last_checked_at": "2026-12-18T21:56:51.424202+00:00",
+      "last_checked_at": "2026-12-27T12:25:52.215121+00:00",
       "repository_updated_at": null,
       "codespell_prs": [
         3672,
         3549,
         3606,
-        3512
+        3512,
+        3854
       ],
       "shellcheck_prs": [
         3550
       ],
       "other_prs": [],
       "avg_time_to_first_response_hours": 9049.833055555555,
-      "pr_acceptance_rate": 0.8,
-      "avg_engagement_level": 1.2,
+      "pr_acceptance_rate": 0.6666666666666666,
+      "avg_engagement_level": 1.1666666666666667,
       "behavior_category": "selective",
       "prs": {
         "3550": {
@@ -59940,6 +59941,45 @@
           "main_branch_ci": null,
           "codespell_workflow_ci": null,
           "closed_by": "effigies"
+        },
+        "3854": {
+          "number": 3854,
+          "repository": "nipy/nipype",
+          "platform": "github",
+          "url": "https://github.com/nipy/nipype/pull/3854",
+          "tool": "codespell",
+          "title": "STY: codespell - check hidden files, skip local venvs, fix new typos",
+          "author": "yarikoptic",
+          "created_at": "2026-12-27T04:24:35+00:00",
+          "updated_at": "2026-12-27T04:27:46+00:00",
+          "merged_at": null,
+          "closed_at": null,
+          "status": "open",
+          "analysis_status": "analyzed",
+          "commit_count": 3,
+          "files_changed": 5,
+          "automation_types": [
+            "codespell-config"
+          ],
+          "adoption_level": "config_only",
+          "total_comments": 1,
+          "submitter_comments": 0,
+          "maintainer_comments": 0,
+          "bot_comments": 1,
+          "last_comment_author": "codecov[bot]",
+          "last_comment_is_maintainer": false,
+          "last_maintainer_comment_at": null,
+          "time_to_first_response_hours": null,
+          "days_awaiting_submitter": null,
+          "response_status": "awaiting_maintainer",
+          "etag": "\"0694a5c6635dd9b3060c5ec4a663fa519d301ac89eb5716cc930d02924bbe7cb\"",
+          "last_fetched_at": "2026-12-27T12:25:52.215121+00:00",
+          "last_developer_comment_body": null,
+          "has_conflicts": false,
+          "ci_status": "success",
+          "main_branch_ci": "success",
+          "codespell_workflow_ci": null,
+          "closed_by": null
         }
       }
     },
@@ -70452,7 +70492,7 @@
       "full_name": "pymupdf/PyMuPDF",
       "url": "https://github.com/pymupdf/PyMuPDF",
       "accessible": true,
-      "last_checked_at": "2026-12-27T03:36:31.827184+00:00",
+      "last_checked_at": "2026-12-27T12:25:57.059108+00:00",
       "repository_updated_at": null,
       "codespell_prs": [
         5390
@@ -70494,8 +70534,8 @@
           "time_to_first_response_hours": null,
           "days_awaiting_submitter": null,
           "response_status": "no_response",
-          "etag": "\"eb7056d3899e18ee5abe130d79f9b0d648ae3b89bb16dd444e43842fdad85189\"",
-          "last_fetched_at": "2026-12-27T03:36:31.827184+00:00",
+          "etag": "\"083958c337a8c9d753df3ba24706b7f61eff8ea07a9c74ede65bb8f569667165\"",
+          "last_fetched_at": "2026-12-27T12:25:57.059108+00:00",
           "last_developer_comment_body": null,
           "has_conflicts": false,
           "ci_status": "pending",

@@ -1,6 +1,6 @@
 # Selective Repositories
 
-*Last updated: 2026-12-18 22:09 UTC*
+*Last updated: 2026-12-27 12:25 UTC*
 
 [< Back to Dashboard](../../README.md)
 
@@ -82,7 +82,7 @@
 | [nipreps/fmriprep](https://github.com/nipreps/fmriprep) | 2 | 2 | 0 | 100% | - |
 | [nipreps/niworkflows](https://github.com/nipreps/niworkflows) | 2 | 2 | 0 | 100% | - |
 | [nipy/heudiconv](https://github.com/nipy/heudiconv) | 6 | 6 | 0 | 100% | - |
-| [nipy/nipype](https://github.com/nipy/nipype) | 5 | 4 | 0 | 100% | 377.1d |
+| [nipy/nipype](https://github.com/nipy/nipype) | 6 | 4 | 0 | 100% | 377.1d |
 | [obophenotype/uberon](https://github.com/obophenotype/uberon) | 2 | 1 | 0 | 100% | 1.1d |
 | [OHDSI/CommonDataModel](https://github.com/OHDSI/CommonDataModel) | 2 | 1 | 1 | 50% | 256.8d |
 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 2 | 1 | 1 | 50% | 1h |
@@ -129,6 +129,7 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [nipy/nipype](https://github.com/nipy/nipype) | [#3854](https://github.com/nipy/nipype/pull/3854) | open | codespell | - | - |
 | [spatialtopology/spacetop-prep](https://github.com/spatialtopology/spacetop-prep) | [#122](https://github.com/spatialtopology/spacetop-prep/pull/122) | merged | codespell | - | - |
 | [lamyj/odil](https://github.com/lamyj/odil) | [#95](https://github.com/lamyj/odil/pull/95) | closed | codespell | - | - |
 | [biopragmatics/curies](https://github.com/biopragmatics/curies) | [#254](https://github.com/biopragmatics/curies/pull/254) | merged | codespell | 11h | I've cut this PR down to just adding ... |
@@ -178,7 +179,6 @@
 | [jshttp/mime-db](https://github.com/jshttp/mime-db) | [#302](https://github.com/jshttp/mime-db/pull/302) | merged | codespell | 685.3d | Ah probably. I'll merge now but don't... |
 | [expyriment/expyriment](https://github.com/expyriment/expyriment) | [#228](https://github.com/expyriment/expyriment/pull/228) | merged | codespell | - | - |
 | [ReproNim/repronim.org](https://github.com/ReproNim/repronim.org) | [#290](https://github.com/ReproNim/repronim.org/pull/290) | merged | codespell | - | - |
-| [datalad/datalad](https://github.com/datalad/datalad) | [#7698](https://github.com/datalad/datalad/pull/7698) | merged | codespell | - | - |
 
-*Showing 50 of 343 PRs*
+*Showing 50 of 344 PRs*
 
