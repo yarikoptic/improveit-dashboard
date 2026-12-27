@@ -1,6 +1,6 @@
 # Insufficient Data Repositories
 
-*Last updated: 2026-12-26 21:17 UTC*
+*Last updated: 2026-12-27 03:36 UTC*
 
 [< Back to Dashboard](../../README.md)
 
@@ -204,7 +204,7 @@
 | [CPernet/metaprivBIDS](https://github.com/CPernet/metaprivBIDS) | 1 | 1 | 0 | 100% | 3.4d |
 | [criteo/ocserv-exporter](https://github.com/criteo/ocserv-exporter) | 1 | 1 | 0 | 100% | 0h |
 | [cronie-crond/cronie](https://github.com/cronie-crond/cronie) | 1 | 1 | 0 | 100% | 2h |
-| [cruft/cruft](https://github.com/cruft/cruft) | 1 | 0 | 0 | - | - |
+| [cruft/cruft](https://github.com/cruft/cruft) | 1 | 0 | 1 | 0% | - |
 | [cryptnono/cryptnono](https://github.com/cryptnono/cryptnono) | 1 | 0 | 0 | - | 24.0d |
 | [cryptpad/cryptpad](https://github.com/cryptpad/cryptpad) | 1 | 0 | 1 | 0% | - |
 | [cryptpad/documentation](https://github.com/cryptpad/documentation) | 1 | 0 | 1 | 0% | 79.1d |
@@ -934,6 +934,7 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [cruft/cruft](https://github.com/cruft/cruft) | [#336](https://github.com/cruft/cruft/pull/336) | closed | codespell | - | - |
 | [hargata/lubelog](https://github.com/hargata/lubelog) | [#1534](https://github.com/hargata/lubelog/pull/1534) | closed | codespell | 2.5d | no. |
 | [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | [#5390](https://github.com/pymupdf/PyMuPDF/pull/5390) | open | codespell | - | - |
 | [openatx/uiautomator2](https://github.com/openatx/uiautomator2) | [#1276](https://github.com/openatx/uiautomator2/pull/1276) | merged | codespell | 0h | thx |
@@ -983,7 +984,6 @@
 | [dbpedia/databus](https://github.com/dbpedia/databus) | [#174](https://github.com/dbpedia/databus/pull/174) | closed | codespell | 1.1d | Thanks for contributing. Looks like a... |
 | [postmanlabs/httpbin](https://github.com/postmanlabs/httpbin) | [#695](https://github.com/postmanlabs/httpbin/pull/695) | closed | codespell | 1362.2d | Thank you. This duplicates #580, whic... |
 | [Leaflet/Leaflet](https://github.com/Leaflet/Leaflet) | [#10021](https://github.com/Leaflet/Leaflet/pull/10021) | closed | codespell | 323.7d | Thanks and apologies for not respondi... |
-| [rave-ieeg/ravecore](https://github.com/rave-ieeg/ravecore) | [#2](https://github.com/rave-ieeg/ravecore/pull/2) | closed | codespell | 76.7d | Thanks for proposing the PR! Currentl... |
 
 *Showing 50 of 917 PRs*
 

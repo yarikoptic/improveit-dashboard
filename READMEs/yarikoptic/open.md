@@ -1,10 +1,10 @@
 # Open PRs by yarikoptic
 
-*Last updated: 2026-12-26 21:17 UTC*
+*Last updated: 2026-12-27 03:36 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
-**Total**: 234 PRs
+**Total**: 233 PRs
 
 | Repository | PR | Title | Tool | Created | Files | Comments | Response | CI | Conflicts | Automation | Last Comment |
 |------------|----|----|------|---------|-------|----------|----------|----|-----------|-----------| --------------|
@@ -138,7 +138,6 @@
 | [open-ephys-plugins/nwb-format](https://github.com/open-ephys-plugins/nwb-format) | [#2](https://github.com/open-ephys-plugins/nwb-format/pull/2) | codespell: config, workflow and a few... | codespell | 2023-07-17 | 55 | 0 (0) | No response | CI:... | - | codespell-config, github-actions | - |
 | [TimeleapLabs/ghostfs](https://github.com/TimeleapLabs/ghostfs) | [#23](https://github.com/TimeleapLabs/ghostfs/pull/23) | Add codespell support (config, workfl... | codespell | 2025-06-10 | 3 | 0 (0) | No response | CI:... | - | codespell-config, github-actions | - |
 | [marmotgraph/marmotgraph-core](https://github.com/marmotgraph/marmotgraph-core) | [#8](https://github.com/marmotgraph/marmotgraph-core/pull/8) | Add codespell support (config, workfl... | codespell | 2025-06-10 | 3 | 0 (0) | No response | CI:... | - | codespell-config, github-actions | - |
-| [cruft/cruft](https://github.com/cruft/cruft) | [#336](https://github.com/cruft/cruft/pull/336) | Add codespell support (config, workfl... | codespell | 2025-05-20 | 4 | 0 (0) | No response | CI:... | - | github-actions | - |
 | [oconnor663/duct.py](https://github.com/oconnor663/duct.py) | [#59](https://github.com/oconnor663/duct.py/pull/59) | Add codespell support (config, workfl... | codespell | 2024-04-18 | 4 | 0 (0) | No response | CI:... | - | codespell-config, github-actions | - |
 | [CBICA/niCHART](https://github.com/CBICA/niCHART) | [#246](https://github.com/CBICA/niCHART/pull/246) | codespell: add config and action to c... | codespell | 2023-07-28 | 6 | 1 (0) | Maintainer | CI:... | - | github-actions | - |
 | [silphendio/vr-media-player](https://github.com/silphendio/vr-media-player) | [#13](https://github.com/silphendio/vr-media-player/pull/13) | Add codespell support (config, workfl... | codespell | 2025-05-02 | 7 | 0 (0) | No response | CI:... | - | codespell-config, github-actions | - |

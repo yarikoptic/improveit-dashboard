@@ -1,13 +1,14 @@
 # Closed PRs by yarikoptic
 
-*Last updated: 2026-12-26 21:17 UTC*
+*Last updated: 2026-12-27 03:36 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
-**Total**: 203 PRs
+**Total**: 204 PRs
 
 | Repository | PR | Title | Tool | Created | Closed | Closed By | Files | Last Comment |
 |------------|----|----|------|---------|--------|----------|-------|--------------|
+| [cruft/cruft](https://github.com/cruft/cruft) | [#336](https://github.com/cruft/cruft/pull/336) | Add codespell support (config, workfl... | codespell | 2025-05-20 | 2026-12-27 | - | 4 | - |
 | [hargata/lubelog](https://github.com/hargata/lubelog) | [#1534](https://github.com/hargata/lubelog/pull/1534) | Add codespell support with configurat... | codespell | 2026-12-24 | 2026-12-26 | - | 8 | no. |
 | [PyAV-Org/PyAV](https://github.com/PyAV-Org/PyAV) | [#2201](https://github.com/PyAV-Org/PyAV/pull/2201) | Add codespell support with configurat... | codespell | 2026-03-16 | 2026-03-16 | - | 4 | See #2202 |
 | [boyter/lc](https://github.com/boyter/lc) | [#53](https://github.com/boyter/lc/pull/53) | Add codespell support with configurat... | codespell | 2026-10-20 | 2026-12-13 | - | 8 | Thank you, and sorry it sat so long. 2.0 replac... |
