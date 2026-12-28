@@ -1,6 +1,6 @@
 # Open PRs by yarikoptic
 
-*Last updated: 2026-12-27 12:25 UTC*
+*Last updated: 2026-12-28 15:12 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
@@ -8,10 +8,10 @@
 
 | Repository | PR | Title | Tool | Created | Files | Comments | Response | CI | Conflicts | Automation | Last Comment |
 |------------|----|----|------|---------|-------|----------|----------|----|-----------|-----------| --------------|
+| [McNamara84/ernie](https://github.com/McNamara84/ernie) | [#1718](https://github.com/McNamara84/ernie/pull/1718) | Add codespell support with configurat... | codespell | 2026-12-21 | 10 | 2 (1) | Maintainer | CI:FAIL CS:OK Main:OK | - | codespell-config, github-actions | Thx! I will have a look at this soon. |
 | [nipy/nipype](https://github.com/nipy/nipype) | [#3854](https://github.com/nipy/nipype/pull/3854) | STY: codespell - check hidden files, ... | codespell | 2026-12-27 | 5 | 1 (0) | Maintainer | CI:OK Main:OK | - | codespell-config | - |
 | [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | [#5390](https://github.com/pymupdf/PyMuPDF/pull/5390) | Add codespell CI workflow and central... | codespell | 2026-12-26 | 3 | 0 (0) | No response | CI:... | - | github-actions | - |
 | [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) | [#6957](https://github.com/hedgedoc/hedgedoc/pull/6957) | Add codespell support with configurat... | codespell | 2026-11-21 | 23 | 1 (0) | Maintainer | CI:OK | Yes | codespell-config, github-actions | - |
-| [McNamara84/ernie](https://github.com/McNamara84/ernie) | [#1718](https://github.com/McNamara84/ernie/pull/1718) | Add codespell support with configurat... | codespell | 2026-12-21 | 10 | 1 (1) | You (1d) | CI:OK Main:OK | - | codespell-config, github-actions | Thx! I will have a look at this soon. |
 | [pcodec/pcodec](https://github.com/pcodec/pcodec) | [#439](https://github.com/pcodec/pcodec/pull/439) | Add codespell support with configurat... | codespell | 2026-12-18 | 4 | 1 (1) | You (0d) | CI:OK | - | codespell-config, github-actions | Happy to fix these 3 typos, but I'm leaning neg... |
 | [ibm-foundation/AssetOpsBench](https://github.com/ibm-foundation/AssetOpsBench) | [#812](https://github.com/ibm-foundation/AssetOpsBench/pull/812) | chore: add codespell configuration, C... | codespell | 2026-12-17 | 7 | 0 (0) | No response | CI:... | - | github-actions, pre-commit | - |
 | [NAU-CCL/neurolight-workbench](https://github.com/NAU-CCL/neurolight-workbench) | [#160](https://github.com/NAU-CCL/neurolight-workbench/pull/160) | Add codespell support with configurat... | codespell | 2026-12-16 | 4 | 0 (0) | No response | CI:... | - | github-actions | - |

@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": "1.0",
-    "last_updated": "2026-12-28T04:00:28.736487Z",
+    "last_updated": "2026-12-28T15:12:54.793245Z",
     "last_run": {
-      "started_at": "2026-12-28T03:57:24.792890+00:00",
-      "completed_at": "2026-12-28T04:00:28.736342+00:00",
+      "started_at": "2026-12-28T15:09:46.527772+00:00",
+      "completed_at": "2026-12-28T15:12:54.793074+00:00",
       "mode": "normal",
       "new_repositories": 0,
       "new_prs": 0,
@@ -12,10 +12,10 @@
       "newly_merged_prs": 0,
       "newly_closed_prs": 0,
       "total_processed": 2,
-      "api_calls_made": 5,
-      "rate_limit_remaining": 5000,
+      "api_calls_made": 20,
+      "rate_limit_remaining": 4987,
       "errors": [],
-      "search_cutoff": "2026-12-28T03:57:24.792890+00:00"
+      "search_cutoff": "2026-12-28T15:09:46.527772+00:00"
     }
   },
   "repositories": {
@@ -9515,7 +9515,7 @@
       "full_name": "McNamara84/ernie",
       "url": "https://github.com/McNamara84/ernie",
       "accessible": true,
-      "last_checked_at": "2026-12-22T22:41:29.081345+00:00",
+      "last_checked_at": "2026-12-28T15:12:52.731059+00:00",
       "repository_updated_at": null,
       "codespell_prs": [
         1718
@@ -9524,7 +9524,7 @@
       "other_prs": [],
       "avg_time_to_first_response_hours": 0.4236111111111111,
       "pr_acceptance_rate": 0.0,
-      "avg_engagement_level": 1.0,
+      "avg_engagement_level": 2.0,
       "behavior_category": "insufficient_data",
       "prs": {
         "1718": {
@@ -9536,7 +9536,7 @@
           "title": "Add codespell support with configuration and fixes",
           "author": "yarikoptic",
           "created_at": "2026-12-21T17:00:15+00:00",
-          "updated_at": "2026-12-21T17:25:40+00:00",
+          "updated_at": "2026-12-28T05:16:18+00:00",
           "merged_at": null,
           "closed_at": null,
           "status": "open",
@@ -9548,23 +9548,23 @@
             "github-actions"
           ],
           "adoption_level": "full_automation",
-          "total_comments": 1,
+          "total_comments": 2,
           "submitter_comments": 0,
           "maintainer_comments": 1,
-          "bot_comments": 0,
-          "last_comment_author": "McNamara84",
-          "last_comment_is_maintainer": true,
+          "bot_comments": 1,
+          "last_comment_author": "codecov[bot]",
+          "last_comment_is_maintainer": false,
           "last_maintainer_comment_at": "2026-12-21T17:25:40+00:00",
           "time_to_first_response_hours": 0.4236111111111111,
-          "days_awaiting_submitter": 1,
-          "response_status": "awaiting_submitter",
-          "etag": "\"26804993a6b341092b28913bc868d4696dc9064a3d98fed0056026bca8a777ef\"",
-          "last_fetched_at": "2026-12-22T22:41:29.081345+00:00",
+          "days_awaiting_submitter": null,
+          "response_status": "awaiting_maintainer",
+          "etag": "\"f52fbe309c4df7032707d459a80474042e5078fd366695f649e6a923802fd2c5\"",
+          "last_fetched_at": "2026-12-28T15:12:52.731059+00:00",
           "last_developer_comment_body": "Thx! I will have a look at this soon.",
           "has_conflicts": false,
-          "ci_status": "success",
+          "ci_status": "failure",
           "main_branch_ci": "success",
-          "codespell_workflow_ci": null,
+          "codespell_workflow_ci": "success",
           "closed_by": null
         }
       }
@@ -59732,7 +59732,7 @@
       "full_name": "nipy/nipype",
       "url": "https://github.com/nipy/nipype",
       "accessible": true,
-      "last_checked_at": "2026-12-27T21:45:35.201000+00:00",
+      "last_checked_at": "2026-12-28T15:12:50.138877+00:00",
       "repository_updated_at": null,
       "codespell_prs": [
         3672,
@@ -59972,8 +59972,8 @@
           "time_to_first_response_hours": null,
           "days_awaiting_submitter": null,
           "response_status": "awaiting_maintainer",
-          "etag": "\"b53fe4c519cfecc2db224e4e56e0a9fb57967d1cd2f6377f347a9f0648297145\"",
-          "last_fetched_at": "2026-12-27T21:45:35.201000+00:00",
+          "etag": "\"56b3a2cc5cb8ce2ac00ff4eb9c1f3f0e01f3ed7d7420ee150007690941d7ae3f\"",
+          "last_fetched_at": "2026-12-28T15:12:50.138877+00:00",
           "last_developer_comment_body": null,
           "has_conflicts": false,
           "ci_status": "success",
