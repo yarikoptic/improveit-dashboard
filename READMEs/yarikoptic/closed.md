@@ -1,13 +1,15 @@
 # Closed PRs by yarikoptic
 
-*Last updated: 2026-12-27 03:36 UTC*
+*Last updated: 2026-12-29 14:18 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
-**Total**: 204 PRs
+**Total**: 206 PRs
 
 | Repository | PR | Title | Tool | Created | Closed | Closed By | Files | Last Comment |
 |------------|----|----|------|---------|--------|----------|-------|--------------|
+| [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | [#5390](https://github.com/pymupdf/PyMuPDF/pull/5390) | Add codespell CI workflow and central... | codespell | 2026-12-26 | 2026-12-29 | - | 3 | Thanks for this. I think it's simpler to leave ... |
+| [McNamara84/ernie](https://github.com/McNamara84/ernie) | [#1718](https://github.com/McNamara84/ernie/pull/1718) | Add codespell support with configurat... | codespell | 2026-12-21 | 2026-12-29 | - | 10 | Not needed here, sorry. |
 | [cruft/cruft](https://github.com/cruft/cruft) | [#336](https://github.com/cruft/cruft/pull/336) | Add codespell support (config, workfl... | codespell | 2025-05-20 | 2026-12-27 | - | 4 | - |
 | [hargata/lubelog](https://github.com/hargata/lubelog) | [#1534](https://github.com/hargata/lubelog/pull/1534) | Add codespell support with configurat... | codespell | 2026-12-24 | 2026-12-26 | - | 8 | no. |
 | [PyAV-Org/PyAV](https://github.com/PyAV-Org/PyAV) | [#2201](https://github.com/PyAV-Org/PyAV/pull/2201) | Add codespell support with configurat... | codespell | 2026-03-16 | 2026-03-16 | - | 4 | See #2202 |

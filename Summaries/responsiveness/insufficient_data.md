@@ -1,6 +1,6 @@
 # Insufficient Data Repositories
 
-*Last updated: 2026-12-28 15:12 UTC*
+*Last updated: 2026-12-29 14:18 UTC*
 
 [< Back to Dashboard](../../README.md)
 
@@ -523,7 +523,7 @@
 | [MathOnco/valis](https://github.com/MathOnco/valis) | 1 | 0 | 0 | - | - |
 | [mathworks/MATLAB-support-for-Zarr-files](https://github.com/mathworks/MATLAB-support-for-Zarr-files) | 1 | 1 | 0 | 100% | 18h |
 | [mcandre/unmake](https://github.com/mcandre/unmake) | 1 | 0 | 1 | 0% | 53.9d |
-| [McNamara84/ernie](https://github.com/McNamara84/ernie) | 1 | 0 | 0 | - | 0h |
+| [McNamara84/ernie](https://github.com/McNamara84/ernie) | 1 | 0 | 1 | 0% | 0h |
 | [mcp-use/mcp-use](https://github.com/mcp-use/mcp-use) | 1 | 0 | 1 | 0% | 20h |
 | [MEDFormat/MEDC](https://github.com/MEDFormat/MEDC) | 1 | 0 | 0 | - | - |
 | [melissawm/open-source-ai-contribution-policies](https://github.com/melissawm/open-source-ai-contribution-policies) | 1 | 1 | 0 | 100% | - |
@@ -761,7 +761,7 @@
 | [pyinfra-dev/pyinfra](https://github.com/pyinfra-dev/pyinfra) | 1 | 0 | 1 | 0% | 302.8d |
 | [pyinvoke/invoke](https://github.com/pyinvoke/invoke) | 1 | 0 | 0 | - | - |
 | [pyiron/pysqa](https://github.com/pyiron/pysqa) | 1 | 0 | 1 | 0% | - |
-| [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | 1 | 0 | 0 | - | - |
+| [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | 1 | 0 | 1 | 0% | 3.2d |
 | [pyout/pyout](https://github.com/pyout/pyout) | 1 | 1 | 0 | 100% | - |
 | [pypa/abi3audit](https://github.com/pypa/abi3audit) | 1 | 1 | 0 | 100% | - |
 | [pypa/distutils](https://github.com/pypa/distutils) | 1 | 1 | 0 | 100% | - |
@@ -934,10 +934,10 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
-| [McNamara84/ernie](https://github.com/McNamara84/ernie) | [#1718](https://github.com/McNamara84/ernie/pull/1718) | open | codespell | 0h | Thx! I will have a look at this soon. |
+| [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | [#5390](https://github.com/pymupdf/PyMuPDF/pull/5390) | closed | codespell | 3.2d | Thanks for this. I think it's simpler... |
+| [McNamara84/ernie](https://github.com/McNamara84/ernie) | [#1718](https://github.com/McNamara84/ernie/pull/1718) | closed | codespell | 0h | Not needed here, sorry. |
 | [cruft/cruft](https://github.com/cruft/cruft) | [#336](https://github.com/cruft/cruft/pull/336) | closed | codespell | - | - |
 | [hargata/lubelog](https://github.com/hargata/lubelog) | [#1534](https://github.com/hargata/lubelog/pull/1534) | closed | codespell | 2.5d | no. |
-| [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | [#5390](https://github.com/pymupdf/PyMuPDF/pull/5390) | open | codespell | - | - |
 | [openatx/uiautomator2](https://github.com/openatx/uiautomator2) | [#1276](https://github.com/openatx/uiautomator2/pull/1276) | merged | codespell | 0h | thx |
 | [PyAV-Org/PyAV](https://github.com/PyAV-Org/PyAV) | [#2201](https://github.com/PyAV-Org/PyAV/pull/2201) | closed | codespell | 4h | See #2202 |
 | [boyter/lc](https://github.com/boyter/lc) | [#53](https://github.com/boyter/lc/pull/53) | closed | codespell | 54.0d | Thank you, and sorry it sat so long. ... |
