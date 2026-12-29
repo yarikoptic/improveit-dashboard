@@ -1,21 +1,21 @@
 {
   "meta": {
     "version": "1.0",
-    "last_updated": "2026-12-29T14:18:51.198809Z",
+    "last_updated": "2026-12-29T22:59:57.825907Z",
     "last_run": {
-      "started_at": "2026-12-29T14:15:44.292675+00:00",
-      "completed_at": "2026-12-29T14:18:51.198673+00:00",
+      "started_at": "2026-12-29T22:56:51.422050+00:00",
+      "completed_at": "2026-12-29T22:59:57.825756+00:00",
       "mode": "normal",
       "new_repositories": 0,
       "new_prs": 0,
       "updated_prs": 2,
       "newly_merged_prs": 0,
-      "newly_closed_prs": 2,
+      "newly_closed_prs": 0,
       "total_processed": 2,
       "api_calls_made": 9,
       "rate_limit_remaining": 4996,
       "errors": [],
-      "search_cutoff": "2026-12-29T14:15:44.292675+00:00"
+      "search_cutoff": "2026-12-29T22:56:51.422050+00:00"
     }
   },
   "repositories": {
@@ -9515,7 +9515,7 @@
       "full_name": "McNamara84/ernie",
       "url": "https://github.com/McNamara84/ernie",
       "accessible": true,
-      "last_checked_at": "2026-12-29T14:18:48.950555+00:00",
+      "last_checked_at": "2026-12-29T22:59:57.222610+00:00",
       "repository_updated_at": null,
       "codespell_prs": [
         1718
@@ -9558,8 +9558,8 @@
           "time_to_first_response_hours": 0.4236111111111111,
           "days_awaiting_submitter": 0,
           "response_status": "awaiting_submitter",
-          "etag": "\"31a310d786712b6864002bdb1536bbb9bfe7426dd098674bfbd517896f2413ce\"",
-          "last_fetched_at": "2026-12-29T14:18:48.950555+00:00",
+          "etag": "\"1f736277299f26fc4f2c0927440d35415e6c88d30cb148309c1230c723820cba\"",
+          "last_fetched_at": "2026-12-29T22:59:57.222610+00:00",
           "last_developer_comment_body": "Not needed here, sorry.",
           "has_conflicts": false,
           "ci_status": null,
@@ -70492,7 +70492,7 @@
       "full_name": "pymupdf/PyMuPDF",
       "url": "https://github.com/pymupdf/PyMuPDF",
       "accessible": true,
-      "last_checked_at": "2026-12-29T14:18:50.662823+00:00",
+      "last_checked_at": "2026-12-29T22:59:55.768014+00:00",
       "repository_updated_at": null,
       "codespell_prs": [
         5390
@@ -70534,8 +70534,8 @@
           "time_to_first_response_hours": 77.34388888888888,
           "days_awaiting_submitter": 0,
           "response_status": "awaiting_submitter",
-          "etag": "\"884f07b124fb6cd0f20f912b9cb6af25a284a2a7a5c8f3e48f847f1c8d255ddd\"",
-          "last_fetched_at": "2026-12-29T14:18:50.662823+00:00",
+          "etag": "\"ed66c6444540f4a641984a4b1c1647938254927c18c01e359a9a0dbd7704779b\"",
+          "last_fetched_at": "2026-12-29T22:59:55.768014+00:00",
           "last_developer_comment_body": "Thanks for this.\r\n\r\nI think it's simpler to leave things as they are.\r\n\r\nI think Codespell is no different from any other test really, so giving it a dedicated workflow and moving config into pyproject.toml doesn't feel right.\r\n\r\n[By the way, thanks for mentioning `--builtin`, i wasn't aware of it before. I've added an item to my todo list to try this out.]\r\n",
           "has_conflicts": false,
           "ci_status": null,
