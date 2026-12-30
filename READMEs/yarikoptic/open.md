@@ -1,6 +1,6 @@
 # Open PRs by yarikoptic
 
-*Last updated: 2026-12-29 14:18 UTC*
+*Last updated: 2026-12-30 13:29 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
@@ -8,6 +8,7 @@
 
 | Repository | PR | Title | Tool | Created | Files | Comments | Response | CI | Conflicts | Automation | Last Comment |
 |------------|----|----|------|---------|-------|----------|----------|----|-----------|-----------| --------------|
+| [nektos/act](https://github.com/nektos/act) | [#5924](https://github.com/nektos/act/pull/5924) | Add codespell-problem-matcher into co... | codespell | 2025-09-08 | 1 | 3 (0) | Maintainer | CI:OK Main:OK | Yes | github-actions | - |
 | [nipy/nipype](https://github.com/nipy/nipype) | [#3854](https://github.com/nipy/nipype/pull/3854) | STY: codespell - check hidden files, ... | codespell | 2026-12-27 | 5 | 1 (0) | Maintainer | CI:OK Main:OK | - | codespell-config | - |
 | [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) | [#6957](https://github.com/hedgedoc/hedgedoc/pull/6957) | Add codespell support with configurat... | codespell | 2026-11-21 | 23 | 1 (0) | Maintainer | CI:OK | Yes | codespell-config, github-actions | - |
 | [pcodec/pcodec](https://github.com/pcodec/pcodec) | [#439](https://github.com/pcodec/pcodec/pull/439) | Add codespell support with configurat... | codespell | 2026-12-18 | 4 | 1 (1) | You (0d) | CI:OK | - | codespell-config, github-actions | Happy to fix these 3 typos, but I'm leaning neg... |
@@ -34,7 +35,6 @@
 | [jpanther/congo](https://github.com/jpanther/congo) | [#1155](https://github.com/jpanther/congo/pull/1155) | Add codespell support with configurat... | codespell | 2026-03-05 | 9 | 5 (0) | Maintainer | CI:... | Yes | codespell-config, github-actions | - |
 | [citation-file-format/cffconvert](https://github.com/citation-file-format/cffconvert) | [#425](https://github.com/citation-file-format/cffconvert/pull/425) | Add codespell support with configurat... | codespell | 2026-10-03 | 6 | 1 (0) | Maintainer | CI:FAIL | - | github-actions, pre-commit | - |
 | [dipterix/three-brain-js](https://github.com/dipterix/three-brain-js) | [#3](https://github.com/dipterix/three-brain-js/pull/3) | Add codespell support with configurat... | codespell | 2026-10-28 | 21 | 0 (0) | No response | CI:... | - | codespell-config, github-actions | - |
-| [nektos/act](https://github.com/nektos/act) | [#5924](https://github.com/nektos/act/pull/5924) | Add codespell-problem-matcher into co... | codespell | 2025-09-08 | 1 | 2 (0) | Maintainer | CI:OK Main:OK | Yes | github-actions | - |
 | [dattalab/moseq2-viz](https://github.com/dattalab/moseq2-viz) | [#183](https://github.com/dattalab/moseq2-viz/pull/183) | codespell: action, config + some typo... | codespell | 2023-08-31 | 10 | 0 (0) | No response | CI:... | Yes | codespell-config, github-actions | - |
 | [ipython/ipython](https://github.com/ipython/ipython) | [#15399](https://github.com/ipython/ipython/pull/15399) | Add codespell support with configurat... | codespell | 2026-09-17 | 16 | 0 (0) | No response | CI:FAIL | - | github-actions, pre-commit | - |
 | [jupyter-book/jupyter-book](https://github.com/jupyter-book/jupyter-book) | [#2681](https://github.com/jupyter-book/jupyter-book/pull/2681) | Add codespell support with configurat... | codespell | 2026-10-19 | 4 | 0 (0) | No response | CI:OK | - | github-actions | - |

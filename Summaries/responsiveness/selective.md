@@ -1,6 +1,6 @@
 # Selective Repositories
 
-*Last updated: 2026-12-27 12:25 UTC*
+*Last updated: 2026-12-30 13:29 UTC*
 
 [< Back to Dashboard](../../README.md)
 
@@ -129,12 +129,12 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [nektos/act](https://github.com/nektos/act) | [#5924](https://github.com/nektos/act/pull/5924) | open | codespell | - | - |
 | [nipy/nipype](https://github.com/nipy/nipype) | [#3854](https://github.com/nipy/nipype/pull/3854) | open | codespell | - | - |
 | [spatialtopology/spacetop-prep](https://github.com/spatialtopology/spacetop-prep) | [#122](https://github.com/spatialtopology/spacetop-prep/pull/122) | merged | codespell | - | - |
 | [lamyj/odil](https://github.com/lamyj/odil) | [#95](https://github.com/lamyj/odil/pull/95) | closed | codespell | - | - |
 | [biopragmatics/curies](https://github.com/biopragmatics/curies) | [#254](https://github.com/biopragmatics/curies/pull/254) | merged | codespell | 11h | I've cut this PR down to just adding ... |
 | [biopragmatics/curies](https://github.com/biopragmatics/curies) | [#253](https://github.com/biopragmatics/curies/pull/253) | closed | codespell | 0h | Not considering PRs with AI |
-| [nektos/act](https://github.com/nektos/act) | [#5924](https://github.com/nektos/act/pull/5924) | open | codespell | - | - |
 | [nipy/nipype](https://github.com/nipy/nipype) | [#3550](https://github.com/nipy/nipype/pull/3550) | draft | shellcheck | 377.1d | @yarikoptic Reran so you can check th... |
 | [ipython/ipython](https://github.com/ipython/ipython) | [#15399](https://github.com/ipython/ipython/pull/15399) | open | codespell | - | - |
 | [yuezk/GlobalProtect-openconnect](https://github.com/yuezk/GlobalProtect-openconnect) | [#617](https://github.com/yuezk/GlobalProtect-openconnect/pull/617) | closed | codespell | - | - |
