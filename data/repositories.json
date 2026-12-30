@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": "1.0",
-    "last_updated": "2026-12-29T22:59:57.825907Z",
+    "last_updated": "2026-12-30T04:17:43.190705Z",
     "last_run": {
-      "started_at": "2026-12-29T22:56:51.422050+00:00",
-      "completed_at": "2026-12-29T22:59:57.825756+00:00",
+      "started_at": "2026-12-30T04:14:38.407684+00:00",
+      "completed_at": "2026-12-30T04:17:43.190563+00:00",
       "mode": "normal",
       "new_repositories": 0,
       "new_prs": 0,
@@ -12,10 +12,10 @@
       "newly_merged_prs": 0,
       "newly_closed_prs": 0,
       "total_processed": 2,
-      "api_calls_made": 9,
-      "rate_limit_remaining": 4996,
+      "api_calls_made": 7,
+      "rate_limit_remaining": 4995,
       "errors": [],
-      "search_cutoff": "2026-12-29T22:56:51.422050+00:00"
+      "search_cutoff": "2026-12-30T04:14:38.407684+00:00"
     }
   },
   "repositories": {
@@ -70492,7 +70492,7 @@
       "full_name": "pymupdf/PyMuPDF",
       "url": "https://github.com/pymupdf/PyMuPDF",
       "accessible": true,
-      "last_checked_at": "2026-12-29T22:59:55.768014+00:00",
+      "last_checked_at": "2026-12-30T04:17:41.981281+00:00",
       "repository_updated_at": null,
       "codespell_prs": [
         5390
@@ -70534,8 +70534,8 @@
           "time_to_first_response_hours": 77.34388888888888,
           "days_awaiting_submitter": 0,
           "response_status": "awaiting_submitter",
-          "etag": "\"ed66c6444540f4a641984a4b1c1647938254927c18c01e359a9a0dbd7704779b\"",
-          "last_fetched_at": "2026-12-29T22:59:55.768014+00:00",
+          "etag": "\"4851b5d3a5e2f520df30601e55d8eb778b2dd08d75e8e75abdfb2172cde857d1\"",
+          "last_fetched_at": "2026-12-30T04:17:41.981281+00:00",
           "last_developer_comment_body": "Thanks for this.\r\n\r\nI think it's simpler to leave things as they are.\r\n\r\nI think Codespell is no different from any other test really, so giving it a dedicated workflow and moving config into pyproject.toml doesn't feel right.\r\n\r\n[By the way, thanks for mentioning `--builtin`, i wasn't aware of it before. I've added an item to my todo list to try this out.]\r\n",
           "has_conflicts": false,
           "ci_status": null,
