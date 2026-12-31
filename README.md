@@ -4,12 +4,12 @@ Tracking improveit tool PRs (codespell, shellcheck) across GitHub repositories.
 
 ## Summary
 
-*Last updated: 2026-12-29 14:18 UTC*
+*Last updated: 2026-12-31 13:44 UTC*
 
 - **Repositories tracked**: 1119
 - **Total PRs**: 1563
 - **Merged**: 998
-- **Open**: 253
+- **Open**: 252
 
 ## Contributors
 
@@ -17,7 +17,7 @@ Tracking improveit tool PRs (codespell, shellcheck) across GitHub repositories.
 |------|-------|-------|------|--------|--------|
 | [DimitriPapadopoulos](https://github.com/DimitriPapadopoulos) | [549](READMEs/DimitriPapadopoulos.md) | 0 | [21](READMEs/DimitriPapadopoulos/open.md) | [435](READMEs/DimitriPapadopoulos/merged.md) | [93](READMEs/DimitriPapadopoulos/closed.md) |
 | [hartwork](https://github.com/hartwork) | [13](READMEs/hartwork.md) | 0 | 0 | [13](READMEs/hartwork/merged.md) | 0 |
-| [yarikoptic](https://github.com/yarikoptic) | [1001](READMEs/yarikoptic.md) | [13](READMEs/yarikoptic/draft.md) | [232](READMEs/yarikoptic/open.md) | [550](READMEs/yarikoptic/merged.md) | [206](READMEs/yarikoptic/closed.md) |
+| [yarikoptic](https://github.com/yarikoptic) | [1001](READMEs/yarikoptic.md) | [13](READMEs/yarikoptic/draft.md) | [231](READMEs/yarikoptic/open.md) | [550](READMEs/yarikoptic/merged.md) | [207](READMEs/yarikoptic/closed.md) |
 
 ## Repository Responsiveness
 

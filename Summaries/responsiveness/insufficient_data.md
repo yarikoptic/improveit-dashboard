@@ -1,6 +1,6 @@
 # Insufficient Data Repositories
 
-*Last updated: 2026-12-29 14:18 UTC*
+*Last updated: 2026-12-31 13:44 UTC*
 
 [< Back to Dashboard](../../README.md)
 
@@ -695,7 +695,7 @@
 | [paramiko/paramiko](https://github.com/paramiko/paramiko) | 1 | 1 | 0 | 100% | 3.0d |
 | [PASTA-ELN/pasta-eln](https://github.com/PASTA-ELN/pasta-eln) | 1 | 1 | 0 | 100% | 4.6d |
 | [pbatard/rufus](https://github.com/pbatard/rufus) | 1 | 0 | 1 | 0% | 2h |
-| [pcodec/pcodec](https://github.com/pcodec/pcodec) | 1 | 0 | 0 | - | 1.0d |
+| [pcodec/pcodec](https://github.com/pcodec/pcodec) | 1 | 0 | 1 | 0% | 1.0d |
 | [peak/s5cmd](https://github.com/peak/s5cmd) | 1 | 0 | 0 | - | - |
 | [PeerHerholz/BIDSonym](https://github.com/PeerHerholz/BIDSonym) | 1 | 1 | 0 | 100% | 122.0d |
 | [PelicanPlatform/pelican](https://github.com/PelicanPlatform/pelican) | 1 | 0 | 0 | - | - |
@@ -934,6 +934,7 @@
 
 | Repository | PR | Status | Tool | Response Time | Last Comment |
 |------------|----|--------|------|---------------|--------------|
+| [pcodec/pcodec](https://github.com/pcodec/pcodec) | [#439](https://github.com/pcodec/pcodec/pull/439) | closed | codespell | 1.0d | Will fix the typos in https://github.... |
 | [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | [#5390](https://github.com/pymupdf/PyMuPDF/pull/5390) | closed | codespell | 3.2d | Thanks for this. I think it's simpler... |
 | [McNamara84/ernie](https://github.com/McNamara84/ernie) | [#1718](https://github.com/McNamara84/ernie/pull/1718) | closed | codespell | 0h | Not needed here, sorry. |
 | [cruft/cruft](https://github.com/cruft/cruft) | [#336](https://github.com/cruft/cruft/pull/336) | closed | codespell | - | - |
@@ -942,7 +943,6 @@
 | [PyAV-Org/PyAV](https://github.com/PyAV-Org/PyAV) | [#2201](https://github.com/PyAV-Org/PyAV/pull/2201) | closed | codespell | 4h | See #2202 |
 | [boyter/lc](https://github.com/boyter/lc) | [#53](https://github.com/boyter/lc/pull/53) | closed | codespell | 54.0d | Thank you, and sorry it sat so long. ... |
 | [hedgedoc/hedgedoc](https://github.com/hedgedoc/hedgedoc) | [#6957](https://github.com/hedgedoc/hedgedoc/pull/6957) | open | codespell | - | - |
-| [pcodec/pcodec](https://github.com/pcodec/pcodec) | [#439](https://github.com/pcodec/pcodec/pull/439) | open | codespell | 1.0d | Happy to fix these 3 typos, but I'm l... |
 | [clevinson/litschema](https://github.com/clevinson/litschema) | [#50](https://github.com/clevinson/litschema/pull/50) | merged | codespell | 15.1d | Thanks! |
 | [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | [#1411](https://github.com/khoj-ai/khoj/pull/1411) | merged | codespell | - | - |
 | [ibm-foundation/AssetOpsBench](https://github.com/ibm-foundation/AssetOpsBench) | [#812](https://github.com/ibm-foundation/AssetOpsBench/pull/812) | open | codespell | - | - |

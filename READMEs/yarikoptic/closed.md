@@ -1,13 +1,14 @@
 # Closed PRs by yarikoptic
 
-*Last updated: 2026-12-29 14:18 UTC*
+*Last updated: 2026-12-31 13:44 UTC*
 
 [< Back to yarikoptic summary](../yarikoptic.md) | [< Back to Dashboard](../../README.md)
 
-**Total**: 206 PRs
+**Total**: 207 PRs
 
 | Repository | PR | Title | Tool | Created | Closed | Closed By | Files | Last Comment |
 |------------|----|----|------|---------|--------|----------|-------|--------------|
+| [pcodec/pcodec](https://github.com/pcodec/pcodec) | [#439](https://github.com/pcodec/pcodec/pull/439) | Add codespell support with configurat... | codespell | 2026-12-18 | 2026-12-31 | - | 4 | Will fix the typos in https://github.com/pcodec... |
 | [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) | [#5390](https://github.com/pymupdf/PyMuPDF/pull/5390) | Add codespell CI workflow and central... | codespell | 2026-12-26 | 2026-12-29 | - | 3 | Thanks for this. I think it's simpler to leave ... |
 | [McNamara84/ernie](https://github.com/McNamara84/ernie) | [#1718](https://github.com/McNamara84/ernie/pull/1718) | Add codespell support with configurat... | codespell | 2026-12-21 | 2026-12-29 | - | 10 | Not needed here, sorry. |
 | [cruft/cruft](https://github.com/cruft/cruft) | [#336](https://github.com/cruft/cruft/pull/336) | Add codespell support (config, workfl... | codespell | 2025-05-20 | 2026-12-27 | - | 4 | - |
